@@ -1,50 +1,13 @@
 {
-  "opdrachten": 929,
+  "opdrachten": 933,
   "bronpublicaties_onderzocht": 964,
   "gekoppelde_gunningspublicaties": 524,
   "opdrachten_met_bronkoppeling": 523,
   "opdrachten_met_ander_gunningskenmerk": 104,
   "voor_met_winnaar": 544,
   "na_met_winnaar": 544,
-  "gewijzigde_opdrachten": 110,
+  "gewijzigde_opdrachten": 104,
   "wijzigingen": [
-    {
-      "record_id": "409586",
-      "titel": "Onderzoek prevalentie en triggerfactoren antisemitisme",
-      "oude_status": "gegund",
-      "nieuwe_status": "gegund",
-      "oude_winnaars": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken"
-      ],
-      "nieuwe_winnaars": [
-        "Dr. Hilda Verwey-Jonker Instituut"
-      ],
-      "toegevoegd": [
-        "Dr. Hilda Verwey-Jonker Instituut"
-      ],
-      "verwijderd": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken"
-      ],
-      "koppelingen": [
-        {
-          "gunning_publicatie_id": "434794",
-          "gunning_kenmerk": "568133",
-          "methoden": [
-            "publicatie_id",
-            "procedure_uuid",
-            "bronverwijzing",
-            "tenderned_kenmerk"
-          ],
-          "procedure_uuid": "c3356110-a981-4014-9c6e-9c446e11fa70",
-          "referentie_nummer": "201865005.011.095",
-          "project_sleutel": "",
-          "record_id": "409586",
-          "publicatiedatum": "2026-07-28",
-          "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
-          "bron_sha256": "f834554fafccd2042717c32431a4fab77e186c231d07c5e32f60163ff8f49a8f"
-        }
-      ]
-    },
     {
       "record_id": "408855",
       "titel": "Rivierkreeftenmonitoring",
@@ -1137,17 +1100,13 @@
       "oude_status": "gegund",
       "nieuwe_status": "gegund",
       "oude_winnaars": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken"
+        "Dr. Hilda Verwey-Jonker Instituut"
       ],
       "nieuwe_winnaars": [
         "Dr. Hilda Verwey-Jonker Instituut"
       ],
-      "toegevoegd": [
-        "Dr. Hilda Verwey-Jonker Instituut"
-      ],
-      "verwijderd": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken"
-      ],
+      "toegevoegd": [],
+      "verwijderd": [],
       "koppelingen": [
         {
           "gunning_publicatie_id": "383657",
@@ -2643,8 +2602,8 @@
       "oude_status": "gegund",
       "nieuwe_status": "gegund",
       "oude_winnaars": [
-        "Ferro Explore B.V.",
-        "Mare Holland B.V.",
+        "Ferro Explore BV",
+        "MARE Holland B.V.",
         "Motivaction"
       ],
       "nieuwe_winnaars": [
@@ -2928,17 +2887,13 @@
       "oude_status": "gegund",
       "nieuwe_status": "gegund",
       "oude_winnaars": [
-        "Dutch Cochrane Centre / Universitair Medisch Centrum Utrecht"
+        "Universitair Medisch Centrum Utrecht"
       ],
       "nieuwe_winnaars": [
         "Universitair Medisch Centrum Utrecht"
       ],
-      "toegevoegd": [
-        "Universitair Medisch Centrum Utrecht"
-      ],
-      "verwijderd": [
-        "Dutch Cochrane Centre / Universitair Medisch Centrum Utrecht"
-      ],
+      "toegevoegd": [],
+      "verwijderd": [],
       "koppelingen": [
         {
           "gunning_publicatie_id": "346850",
@@ -3289,7 +3244,7 @@
       "oude_status": "gegund",
       "nieuwe_status": "gegund",
       "oude_winnaars": [
-        "MarketResponse Nederland B.V.",
+        "Marketresponse Nederland B.V.",
         "Blauw Research B.V.",
         "Miles Research"
       ],
@@ -3497,17 +3452,13 @@
       "oude_status": "gegund",
       "nieuwe_status": "gegund",
       "oude_winnaars": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken"
+        "Dr. Hilda Verwey-Jonker Instituut"
       ],
       "nieuwe_winnaars": [
         "Dr. Hilda Verwey-Jonker Instituut"
       ],
-      "toegevoegd": [
-        "Dr. Hilda Verwey-Jonker Instituut"
-      ],
-      "verwijderd": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken"
-      ],
+      "toegevoegd": [],
+      "verwijderd": [],
       "koppelingen": [
         {
           "gunning_publicatie_id": "348286",
@@ -3723,291 +3674,6 @@
           "project_sleutel": "eu-supply:pid:379918",
           "record_id": "310763",
           "publicatiedatum": "2024-02-16",
-          "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
-          "bron_sha256": "f834554fafccd2042717c32431a4fab77e186c231d07c5e32f60163ff8f49a8f"
-        }
-      ]
-    },
-    {
-      "record_id": "280895",
-      "titel": "Raamovereenkomst beleidsgericht onderzoek onderwijs (BGGO)",
-      "oude_status": "gegund",
-      "nieuwe_status": "gegund",
-      "oude_winnaars": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken",
-        "Andersson Elffers Felix (AEF)",
-        "KBA Nijmegen",
-        "ResearchNed",
-        "Expertisecentrum Nederlands BV",
-        "ResearchNed B.V.",
-        "Kohnstamm Instituut UvA B.V.",
-        "Oberon",
-        "Universiteit Twente",
-        "CINOP B.V.",
-        "Maastricht University",
-        "Regioplan Beleidsonderzoek B.V.",
-        "Stichting Centerdata",
-        "MOOZ Maatschap voor Onderwijs OnderZoek (MOOZ)",
-        "Stichting Centrum voor Arbeidsverhoudingen Overheidspersoneel (CAOP)",
-        "Rijksuniversiteit Groningen",
-        "Stichting SEO Economisch Onderzoek",
-        "Stichting Sardes",
-        "Berenschot B.V.",
-        "Dialogic Innovatie & Interactie",
-        "Oberon B.V."
-      ],
-      "nieuwe_winnaars": [
-        "Dr. Hilda Verwey-Jonker Instituut",
-        "Andersson Elffers Felix (AEF)",
-        "KBA Nijmegen",
-        "ResearchNed",
-        "Expertisecentrum Nederlands BV",
-        "ResearchNed B.V.",
-        "Kohnstamm Instituut UvA B.V.",
-        "Oberon",
-        "Universiteit Twente",
-        "CINOP B.V.",
-        "Maastricht University",
-        "Regioplan Beleidsonderzoek B.V.",
-        "Stichting Centerdata",
-        "MOOZ Maatschap voor Onderwijs OnderZoek (MOOZ)",
-        "Stichting Centrum voor Arbeidsverhoudingen Overheidspersoneel (CAOP)",
-        "Rijksuniversiteit Groningen",
-        "Stichting SEO Economisch Onderzoek",
-        "Stichting Sardes",
-        "Berenschot B.V.",
-        "Dialogic Innovatie & Interactie",
-        "Oberon B.V."
-      ],
-      "toegevoegd": [
-        "Dr. Hilda Verwey-Jonker Instituut"
-      ],
-      "verwijderd": [
-        "Stichting dr. Hilda Verwey-Jonker Instituut, Instituut voor Onderzoek van Maatschappelijke Vraagstukken"
-      ],
-      "koppelingen": [
-        {
-          "gunning_publicatie_id": "280895",
-          "gunning_kenmerk": "358664",
-          "methoden": [
-            "publicatie_id",
-            "bronverwijzing",
-            "tenderned_kenmerk",
-            "referentie_en_project"
-          ],
-          "procedure_uuid": "",
-          "referentie_nummer": "BD-EURAAN-RD-IUCN22010112",
-          "project_sleutel": "eu-supply:pid:324482",
-          "record_id": "280895",
-          "publicatiedatum": "2022-11-30",
-          "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
-          "bron_sha256": "f834554fafccd2042717c32431a4fab77e186c231d07c5e32f60163ff8f49a8f"
-        }
-      ]
-    },
-    {
-      "record_id": "265327",
-      "titel": "SZW EA Monitor van (randvoorwaarden voor) gelijke kansen en evenredige posities op de arbeidsmarkt, ongeacht migratieachtergrond: “outcome” metingen 2022-2025 en dashboard",
-      "oude_status": "gegund",
-      "nieuwe_status": "gegund",
-      "oude_winnaars": [
-        "Significant Groep bv"
-      ],
-      "nieuwe_winnaars": [
-        "Significant Public B.V."
-      ],
-      "toegevoegd": [
-        "Significant Public B.V."
-      ],
-      "verwijderd": [
-        "Significant Groep bv"
-      ],
-      "koppelingen": [
-        {
-          "gunning_publicatie_id": "265327",
-          "gunning_kenmerk": "349672",
-          "methoden": [
-            "publicatie_id",
-            "bronverwijzing",
-            "tenderned_kenmerk",
-            "referentie_en_project"
-          ],
-          "procedure_uuid": "",
-          "referentie_nummer": "201865005.011.039",
-          "project_sleutel": "eu-supply:pid:324840",
-          "record_id": "265327",
-          "publicatiedatum": "2022-06-25",
-          "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
-          "bron_sha256": "f834554fafccd2042717c32431a4fab77e186c231d07c5e32f60163ff8f49a8f"
-        }
-      ]
-    },
-    {
-      "record_id": "268777",
-      "titel": "Effectonderzoek kansrijke interventies in het po en vo",
-      "oude_status": "gegund",
-      "nieuwe_status": "gegund",
-      "oude_winnaars": [
-        "ITTA UvA",
-        "Universiteit van Amsterdam",
-        "Erasmus Universiteit Rotterdam (EUR) - ESHPM",
-        "Expertisecentrum Nederlands BV",
-        "Freihov B.V.",
-        "Stichting Radboud Universiteit Nijmegen",
-        "Universiteit Utrecht",
-        "KBA Nijmegen",
-        "Praktikon BV",
-        "Stichting Vrije Universiteit",
-        "Kohnstamm Instituut UvA B.V.",
-        "Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek TNO",
-        "Oberon B.V.",
-        "Universiteit Twente"
-      ],
-      "nieuwe_winnaars": [
-        "ITTA UvA",
-        "Universiteit van Amsterdam",
-        "Erasmus Universiteit Rotterdam",
-        "Expertisecentrum Nederlands BV",
-        "Freihov B.V.",
-        "Stichting Radboud Universiteit Nijmegen",
-        "Universiteit Utrecht",
-        "KBA Nijmegen",
-        "Praktikon BV",
-        "Stichting Vrije Universiteit",
-        "Kohnstamm Instituut UvA B.V.",
-        "Nederlandse Organisatie voor toegepast-natuurwetenschappelijk onderzoek TNO",
-        "Oberon B.V.",
-        "Universiteit Twente"
-      ],
-      "toegevoegd": [
-        "Erasmus Universiteit Rotterdam"
-      ],
-      "verwijderd": [
-        "Erasmus Universiteit Rotterdam (EUR) - ESHPM"
-      ],
-      "koppelingen": [
-        {
-          "gunning_publicatie_id": "268777",
-          "gunning_kenmerk": "353786",
-          "methoden": [
-            "publicatie_id",
-            "bronverwijzing",
-            "tenderned_kenmerk",
-            "referentie_en_project"
-          ],
-          "procedure_uuid": "",
-          "referentie_nummer": "202122",
-          "project_sleutel": "negometrix:tender:196599",
-          "record_id": "268777",
-          "publicatiedatum": "2022-07-31",
-          "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
-          "bron_sha256": "f834554fafccd2042717c32431a4fab77e186c231d07c5e32f60163ff8f49a8f"
-        }
-      ]
-    },
-    {
-      "record_id": "225195",
-      "titel": "Onderzoeks- en adviesdiensten voor digitale infrastructuur op het gebied van techniek en maatschappij",
-      "oude_status": "gegund",
-      "nieuwe_status": "gegund",
-      "oude_winnaars": [
-        "Bluemark Innovations B.V.",
-        "Dialogic Innovatie & Interactie",
-        "Stratix B.V.",
-        "Strict Consultancy B.V.",
-        "Universiteit Antwerpen",
-        "Technische Universiteit Eindhoven"
-      ],
-      "nieuwe_winnaars": [
-        "Bluemark Innovations B.V.",
-        "Dialogic Innovatie & Interactie",
-        "Stratix B.V.",
-        "Strict bv",
-        "Universiteit Antwerpen",
-        "Technische Universiteit Eindhoven"
-      ],
-      "toegevoegd": [
-        "Strict bv"
-      ],
-      "verwijderd": [
-        "Strict Consultancy B.V."
-      ],
-      "koppelingen": [
-        {
-          "gunning_publicatie_id": "225195",
-          "gunning_kenmerk": "287211",
-          "methoden": [
-            "publicatie_id",
-            "bronverwijzing",
-            "tenderned_kenmerk"
-          ],
-          "procedure_uuid": "",
-          "referentie_nummer": "",
-          "project_sleutel": "",
-          "record_id": "225195",
-          "publicatiedatum": "2021-04-15",
-          "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
-          "bron_sha256": "f834554fafccd2042717c32431a4fab77e186c231d07c5e32f60163ff8f49a8f"
-        }
-      ]
-    },
-    {
-      "record_id": "238698",
-      "titel": "Evaluations of international programs RVO",
-      "oude_status": "gegund",
-      "nieuwe_status": "gegund",
-      "oude_winnaars": [
-        "ADE s.a.",
-        "Erasmus Universiteit Rotterdam (EUR) - ESHPM",
-        "Itad Ltd",
-        "KIT Royal Tropical Institute",
-        "Mannheimer Zentrum für Evaluation und Entwicklungsforschung gGmbH",
-        "Particip GmbH",
-        "PricewaterhouseCoopers Advisory N.V.",
-        "University of Greenwich Natural Resources Institute",
-        "Dialogic Innovatie & Interactie",
-        "Edburgh Consultants B.V.",
-        "MDF Training & Consultancy",
-        "Sayara International",
-        "Technopolis B.V.",
-        "Transition International B.V."
-      ],
-      "nieuwe_winnaars": [
-        "ADE s.a.",
-        "Erasmus Universiteit Rotterdam",
-        "Itad Ltd",
-        "KIT Royal Tropical Institute",
-        "Mannheimer Zentrum für Evaluation und Entwicklungsforschung gGmbH",
-        "Particip GmbH",
-        "PricewaterhouseCoopers Advisory N.V.",
-        "University of Greenwich Natural Resources Institute",
-        "Dialogic Innovatie & Interactie",
-        "Edburgh Consultants B.V.",
-        "MDF Training & Consultancy",
-        "Sayara International",
-        "Technopolis B.V.",
-        "Transition International B.V."
-      ],
-      "toegevoegd": [
-        "Erasmus Universiteit Rotterdam"
-      ],
-      "verwijderd": [
-        "Erasmus Universiteit Rotterdam (EUR) - ESHPM"
-      ],
-      "koppelingen": [
-        {
-          "gunning_publicatie_id": "238698",
-          "gunning_kenmerk": "261605",
-          "methoden": [
-            "publicatie_id",
-            "bronverwijzing",
-            "tenderned_kenmerk"
-          ],
-          "procedure_uuid": "",
-          "referentie_nummer": "202002031",
-          "project_sleutel": "",
-          "record_id": "238698",
-          "publicatiedatum": "2021-09-19",
           "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
           "bron_sha256": "f834554fafccd2042717c32431a4fab77e186c231d07c5e32f60163ff8f49a8f"
         }
@@ -6058,7 +5724,7 @@
   },
   "zonder_koppeling": 438,
   "toelichting_zonder_koppeling": "Bronpublicaties kunnen buiten de dataset vallen; titels zijn geen bewijs.",
-  "gecontroleerd_op": "2026-11-09T15:14:16.510931+00:00",
+  "gecontroleerd_op": "2026-11-30T09:06:27.410692+00:00",
   "bronbestanden": [
     "tenderned-dcf16f1e52e35736.xlsx"
   ]

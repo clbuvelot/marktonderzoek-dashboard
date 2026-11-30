@@ -1,5 +1,345 @@
 [
   {
+    "id": "451278",
+    "tenderned_kenmerk": "626931",
+    "bron": "tenderned",
+    "publicatie_type": "lopend",
+    "type_publicatie_code": "AAO",
+    "type_publicatie_omschrijving": "Aankondiging opdracht",
+    "publicatiecode_code": "EF16",
+    "publicatiecode_omschrijving": "Aankondiging van een opdracht - algemene richtlijn, standaardregeling",
+    "publicatiestatus": "PUB",
+    "is_vroegtijdige_beeindiging": false,
+    "is_eforms_wijziging": false,
+    "digitaal": true,
+    "europees": true,
+    "titel": "Actualisatie zwemwaterprofielen",
+    "omschrijving": "Dit project betreft het actualiseren van zwemwaterprofielen, niet het opstellen van nieuwe zwemwaterprofielen. \nDeze opdracht betreft het actualiseren van jaarlijks tenminste 30 en ten hoogste 40 bestaande \nzwemwaterprofielen. De te actualiseren zwemwaterprofielen worden jaarlijks voor de start van het badseizoen \ndoor de opdrachtgever Rijkswaterstaat WVL in overleg met de regio’s van Rijkswaterstaat geselecteerd. De opdracht loopt 4 jaar",
+    "aanbestedende_dienst": "Rijkswaterstaat Water, Verkeer en Leefomgeving",
+    "type_opdracht_code": "D",
+    "type_opdracht_omschrijving": "Diensten",
+    "procedure_type": "Openbaar",
+    "procedure_code": "OPE",
+    "publicatiedatum": "2026-11-29",
+    "gunningsdatum": "",
+    "sluitingsdatum": "2027-01-18T09:00:00",
+    "gunningswaarde": null,
+    "winnaar": "",
+    "cpv_codes": [
+      "72313000",
+      "73200000"
+    ],
+    "url": "https://www.tenderned.nl/aankondigingen/overzicht/451278",
+    "tsender_link": "https://www.tenderned.nl/aankondigingen/overzicht/451278",
+    "documenten_geladen": true,
+    "classificatie": {
+      "opdrachtprofiel": {
+        "vraag": "Jaarlijks actualiseren van 30-40 bestaande zwemwaterprofielen volgens wettelijke eisen en landelijke richtlijnen",
+        "object": "Zwemwaterprofielen van zwemwaterlocaties (Rijkswaterstaat WVL), looptijd 4 jaar",
+        "producten": [
+          "Geactualiseerde uniforme zwemwaterprofielen"
+        ]
+      },
+      "units_afwegingen": [
+        {
+          "unit": "Resilient Economies",
+          "oordeel": "niet_passend",
+          "reden": "Geen economisch of regulatoir beleidsonderzoek; technisch-milieukundige profielactualisatie.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Social and Health",
+          "oordeel": "niet_passend",
+          "reden": "Zwemwaterkwaliteit-profielen zijn geen zorg-, sociaal- of arbeidsmarktonderzoek.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Natural Resources",
+          "oordeel": "niet_passend",
+          "reden": "Geen warmte, circulaire klimaatmaatregelen of elektriciteitszekerheid; milieukundige inventarisatie van verontreinigingsbronnen.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Regions & cities",
+          "oordeel": "niet_passend",
+          "reden": "Inventarisatie en beoordeling van verontreinigingsbronnen is geen economische of beleidsstudie.",
+          "bewijs": ""
+        },
+        {
+          "unit": "TIM",
+          "oordeel": "niet_passend",
+          "reden": "Geen transport- of mobiliteitsonderwerp.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Security & Justice",
+          "oordeel": "niet_passend",
+          "reden": "Geen migratie-, justitie- of veiligheidsvraag.",
+          "bewijs": ""
+        }
+      ],
+      "teams_afwegingen": [
+        {
+          "team": "Evaluaties",
+          "oordeel": "niet_passend",
+          "reden": "Geen evaluatie van beleid of uitvoering; actualisatie van profielen.",
+          "bewijs": ""
+        },
+        {
+          "team": "Brede Welvaart",
+          "oordeel": "niet_passend",
+          "reden": "Geen maatschappelijke afweging, MKBA of regionale keuzes.",
+          "bewijs": ""
+        },
+        {
+          "team": "Sustainable Transitions",
+          "oordeel": "niet_passend",
+          "reden": "Geen transitie- of energiebeleidsvraag; waterkwaliteitsrisico-inventarisatie.",
+          "bewijs": ""
+        },
+        {
+          "team": "Visitaties",
+          "oordeel": "niet_passend",
+          "reden": "Geen woningcorporatie of visitatie.",
+          "bewijs": ""
+        }
+      ],
+      "teams_toelichting": "Technisch-milieukundige actualisatie van zwemwaterprofielen zonder evaluatie-, welvaarts-, transitie- of corporatievraag; geen aansluiting bij de vier teams.",
+      "thema": "Overig / onduidelijk",
+      "thema_betrouwbaarheid": 0.6,
+      "subthema": "Zwemwaterprofielen actualiseren",
+      "methodiek": "Onduidelijk / niet gespecificeerd",
+      "methodiek_betrouwbaarheid": 0.6,
+      "methodiek_kwantitatief": false,
+      "skills": [
+        "Literatuuronderzoek / meta-analyse"
+      ],
+      "skills_betrouwbaarheid": 0.4,
+      "evaluatiefase": "Monitor / periodieke meting",
+      "evaluatiefase_betrouwbaarheid": 0.4,
+      "databronnen": [
+        "Administratieve data (niet nader gespecificeerd)"
+      ],
+      "databronnen_betrouwbaarheid": 0.6,
+      "opdrachtgrootte": "Middel (€50k - €200k)",
+      "opdrachtgrootte_betrouwbaarheid": 0.3,
+      "gunningscriterium": "Beste prijs-kwaliteitverhouding (BPKV)",
+      "looptijd_maanden": 48,
+      "causaliteitsvraag": false,
+      "herhalingskans": "hoog",
+      "consortiumkans": false,
+      "toelichting": "Jaarlijkse actualisatie van 30-40 zwemwaterprofielen door Rijkswaterstaat; BPKV-gunning, vierjarige looptijd; geen beleidsonderzoek.",
+      "teams": [],
+      "teams_matches": [],
+      "teams_status": "buiten_scope",
+      "units": [],
+      "units_matches": [],
+      "units_status": "buiten_scope",
+      "teams_versie": "teams-v4-189b9e99ce73",
+      "betrouwbaarheid": 0.53
+    },
+    "koppeling_metadata": {
+      "publicatie_id": "451278",
+      "http_status": 200,
+      "geraadpleegd_op": "2026-11-30T08:55:51.398905+00:00",
+      "kenmerk": "626931",
+      "referentie_nummer": "31222196",
+      "project_sleutel": "",
+      "project_url": "",
+      "titel": "Actualisatie zwemwaterprofielen",
+      "opdrachtgever": "Rijkswaterstaat Water, Verkeer en Leefomgeving",
+      "publicatiedatum": "2026-11-29T08:46:03.304197",
+      "cpv_codes": [
+        "72313000",
+        "73200000"
+      ],
+      "publicatie_type_bron": "Aankondiging van een opdracht - algemene richtlijn, standaardregeling",
+      "vroegtijdig_beeindigd": false,
+      "procedure_uuid": "095c08f6-72f7-43b5-a016-f7ae64dbfeb7",
+      "voornemen": false
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
+  },
+  {
+    "id": "450130",
+    "tenderned_kenmerk": "622921",
+    "bron": "tenderned",
+    "publicatie_type": "lopend",
+    "type_publicatie_code": "AAO",
+    "type_publicatie_omschrijving": "Aankondiging opdracht",
+    "publicatiecode_code": "EF16",
+    "publicatiecode_omschrijving": "Aankondiging van een opdracht - algemene richtlijn, standaardregeling",
+    "publicatiestatus": "PUB",
+    "is_vroegtijdige_beeindiging": false,
+    "is_eforms_wijziging": false,
+    "digitaal": true,
+    "europees": true,
+    "titel": "Nationale Annex biologisch teeltmateriaal 2027-2031",
+    "omschrijving": "Het doel van deze aanbesteding is het sluiten van een meerjarige dienstverleningsovereenkomst, (hierna; Overeenkomst) met één de Opdrachtnemer voor de jaarlijkse uitvoering en de benodigde tussentijdse werkzaamheden. De opdracht draagt bij aan een actuele en onderbouwde categorie-indeling en sluit aan bij de beleidsambitie van LVVN om het aanbod en gebruik van biologisch teeltmateriaal te stimuleren. Deze opdracht ondersteunt PAV bij de jaarlijkse besluitvorming over de Nationale Annex. De maximale waarde van de Overeenkomst bedraagt € 450.000,- exclusief btw, ofwel € 544.500,- inclusief 21% btw. Dit bedrag geldt voor de maximale looptijd van zes jaar, inclusief beide optionele verlengingsjaren.",
+    "aanbestedende_dienst": "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur",
+    "type_opdracht_code": "D",
+    "type_opdracht_omschrijving": "Diensten",
+    "procedure_type": "Openbaar",
+    "procedure_code": "OPE",
+    "publicatiedatum": "2026-11-20",
+    "gunningsdatum": "",
+    "sluitingsdatum": "2027-01-18T12:00:00",
+    "gunningswaarde": null,
+    "winnaar": "",
+    "cpv_codes": [
+      "77100000",
+      "79419000"
+    ],
+    "url": "https://www.tenderned.nl/aankondigingen/overzicht/450130",
+    "tsender_link": "https://www.tenderned.nl/aankondigingen/overzicht/450130",
+    "documenten_geladen": true,
+    "classificatie": {
+      "opdrachtprofiel": {
+        "vraag": "Jaarlijks onderbouwd adviseren over categorie-indeling van biologisch teeltmateriaal (Nationale Annex) via expertgroepen",
+        "object": "Nationale Annex biologisch teeltmateriaal 2027-2031 voor LVVN/PAV",
+        "producten": [
+          "Jaarlijkse uitvoeringsplanning",
+          "Aanbodlijst en categorie-indeling",
+          "Concept- en definitief advies",
+          "Notulen expertgroepen",
+          "Jaarrapportage",
+          "Overdrachtsdossier"
+        ]
+      },
+      "units_afwegingen": [
+        {
+          "unit": "Resilient Economies",
+          "oordeel": "niet_passend",
+          "reden": "Geen economisch of regulatoir onderzoek; sectoradvies over teeltmateriaal.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Social and Health",
+          "oordeel": "niet_passend",
+          "reden": "Geen zorg-, sociaal- of arbeidsmarktonderwerp.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Natural Resources",
+          "oordeel": "niet_passend",
+          "reden": "Geen warmte, circulair klimaat of elektriciteitszekerheid; teeltmateriaal valt buiten referenties.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Regions & cities",
+          "oordeel": "passend",
+          "reden": "Landbouw- en natuurbeleid: onderbouwd beleidsadvies over biologisch teeltmateriaal in de keten.",
+          "bewijs": "De opdracht draagt bij aan een actuele en onderbouwde categorie-indeling en sluit aan bij de beleidsambitie van LVVN om het aanbod en gebruik van biologisch teeltmateriaal te stimuleren."
+        },
+        {
+          "unit": "TIM",
+          "oordeel": "niet_passend",
+          "reden": "Geen transport- of mobiliteitsonderwerp.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Security & Justice",
+          "oordeel": "niet_passend",
+          "reden": "Geen veiligheid- of justitieonderwerp.",
+          "bewijs": ""
+        }
+      ],
+      "teams_afwegingen": [
+        {
+          "team": "Evaluaties",
+          "oordeel": "niet_passend",
+          "reden": "Adviesproces over indeling, geen evaluatie van werking of effecten.",
+          "bewijs": ""
+        },
+        {
+          "team": "Brede Welvaart",
+          "oordeel": "niet_passend",
+          "reden": "Geen MKBA, impactanalyse of regionale afweging.",
+          "bewijs": ""
+        },
+        {
+          "team": "Sustainable Transitions",
+          "oordeel": "onduidelijk",
+          "reden": "Beleidsadvies over biologisch teeltmateriaal; verduurzaming landbouw maar geen energie-, klimaat- of circulaire vraag.",
+          "bewijs": ""
+        },
+        {
+          "team": "Visitaties",
+          "oordeel": "niet_passend",
+          "reden": "Geen woningcorporatie.",
+          "bewijs": ""
+        }
+      ],
+      "teams_toelichting": "Landbouwbeleidsadvies past bij unit Regions & cities, maar geen van de vier teams sluit duidelijk aan; Sustainable Transitions is hooguit marginaal.",
+      "thema": "Economie & innovatie",
+      "thema_betrouwbaarheid": 0.5,
+      "subthema": "Biologisch teeltmateriaal Nationale Annex",
+      "methodiek": "Onduidelijk / niet gespecificeerd",
+      "methodiek_betrouwbaarheid": 0.6,
+      "methodiek_kwantitatief": false,
+      "skills": [
+        "Interviews / kwalitatief"
+      ],
+      "skills_betrouwbaarheid": 0.6,
+      "evaluatiefase": "Monitor / periodieke meting",
+      "evaluatiefase_betrouwbaarheid": 0.5,
+      "databronnen": [
+        "Administratieve data (niet nader gespecificeerd)",
+        "Interviews / kwalitatief veldwerk"
+      ],
+      "databronnen_betrouwbaarheid": 0.7,
+      "opdrachtgrootte": "Middel (€50k - €200k)",
+      "opdrachtgrootte_betrouwbaarheid": 0.5,
+      "gunningscriterium": "Onduidelijk",
+      "looptijd_maanden": 72,
+      "causaliteitsvraag": false,
+      "herhalingskans": "hoog",
+      "consortiumkans": false,
+      "toelichting": "Jaarlijks expertgroepenproces en advies voor LVVN, max €450.000 over zes jaar (€75.000 per jaar); gunningscriterium niet vermeld in fragmenten.",
+      "teams": [],
+      "teams_matches": [],
+      "teams_status": "onduidelijk",
+      "units": [
+        "Regions & cities"
+      ],
+      "units_matches": [
+        {
+          "unit": "Regions & cities",
+          "reden": "Landbouw- en natuurbeleid: onderbouwd beleidsadvies over biologisch teeltmateriaal in de keten.",
+          "bewijs": "De opdracht draagt bij aan een actuele en onderbouwde categorie-indeling en sluit aan bij de beleidsambitie van LVVN om het aanbod en gebruik van biologisch teeltmateriaal te stimuleren."
+        }
+      ],
+      "units_status": "passend",
+      "teams_versie": "teams-v4-189b9e99ce73",
+      "betrouwbaarheid": 0.53
+    },
+    "koppeling_metadata": {
+      "publicatie_id": "450130",
+      "http_status": 200,
+      "geraadpleegd_op": "2026-11-30T08:55:51.433547+00:00",
+      "kenmerk": "622921",
+      "referentie_nummer": "IUC202608065",
+      "project_sleutel": "",
+      "project_url": "",
+      "titel": "Nationale Annex biologisch teeltmateriaal 2027-2031",
+      "opdrachtgever": "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "publicatiedatum": "2026-11-20T06:53:29.043895",
+      "cpv_codes": [
+        "77100000",
+        "79419000"
+      ],
+      "publicatie_type_bron": "Aankondiging van een opdracht - algemene richtlijn, standaardregeling",
+      "vroegtijdig_beeindigd": false,
+      "procedure_uuid": "1e695929-9c5d-4db6-b514-d7ba68e680df",
+      "voornemen": false
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
+  },
+  {
     "id": "448266",
     "tenderned_kenmerk": "621640",
     "bron": "tenderned",
@@ -5372,7 +5712,7 @@
     "id": "437193",
     "tenderned_kenmerk": "607989",
     "bron": "tenderned",
-    "publicatie_type": "lopend",
+    "publicatie_type": "gegund",
     "type_publicatie_code": "AAO",
     "type_publicatie_omschrijving": "Aankondiging opdracht",
     "publicatiecode_code": "EF16",
@@ -5390,7 +5730,7 @@
     "procedure_type": "Openbaar",
     "procedure_code": "OPE",
     "publicatiedatum": "2026-08-26",
-    "gunningsdatum": "",
+    "gunningsdatum": "2026-11-28",
     "sluitingsdatum": "2026-10-09T12:00:00",
     "gunningswaarde": null,
     "winnaar": "",
@@ -5534,7 +5874,29 @@
     },
     "winnende_organisaties": [],
     "winnaars": [],
-    "extra_winnaars": []
+    "extra_winnaars": [],
+    "gunning_publicatie_ids": [
+      "451193"
+    ],
+    "gekoppelde_kenmerken": [
+      "627663"
+    ],
+    "gunning_koppelingen": [
+      {
+        "gunning_publicatie_id": "451193",
+        "gunning_kenmerk": "627663",
+        "methoden": [
+          "procedure_uuid"
+        ],
+        "procedure_uuid": "4b4e21e3-6362-4ffe-8a86-2e4936ef4783",
+        "referentie_nummer": "03f73f2b-ef4b-4f0a-b49c-1b9d5b6d1876",
+        "project_sleutel": "",
+        "record_id": "437193",
+        "publicatiedatum": "2026-11-28",
+        "bron": "TenderNed API"
+      }
+    ],
+    "gunning_publicatie_id": "451193"
   },
   {
     "id": "437161",
@@ -62216,7 +62578,7 @@
     "koppeling_metadata": {
       "publicatie_id": "284996",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:55.343526+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:43.116244+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -74300,7 +74662,7 @@
     "koppeling_metadata": {
       "publicatie_id": "227229",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:55.334533+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:43.099748+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -75000,7 +75362,7 @@
     "koppeling_metadata": {
       "publicatie_id": "226690",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:55.318861+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:43.080823+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -75171,7 +75533,7 @@
     "koppeling_metadata": {
       "publicatie_id": "225195",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:54.609790+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:42.439506+00:00"
     },
     "winnende_organisaties": [
       {
@@ -75578,7 +75940,7 @@
     "koppeling_metadata": {
       "publicatie_id": "224512",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:54.240518+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:42.121501+00:00"
     },
     "winnende_organisaties": [
       {
@@ -76139,7 +76501,7 @@
     "koppeling_metadata": {
       "publicatie_id": "223973",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:54.242943+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:42.088276+00:00"
     },
     "winnende_organisaties": [
       {
@@ -76354,7 +76716,7 @@
     "koppeling_metadata": {
       "publicatie_id": "223586",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:54.208139+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:42.085420+00:00"
     },
     "winnende_organisaties": [
       {
@@ -76967,7 +77329,7 @@
     "koppeling_metadata": {
       "publicatie_id": "221780",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:53.501858+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:41.462332+00:00"
     },
     "winnende_organisaties": [
       {
@@ -77422,7 +77784,7 @@
     "koppeling_metadata": {
       "publicatie_id": "219922",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:53.135467+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:41.102908+00:00"
     },
     "winnende_organisaties": [
       {
@@ -77674,7 +78036,7 @@
     "koppeling_metadata": {
       "publicatie_id": "218200",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:52.416269+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:40.463669+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -77813,7 +78175,7 @@
     "koppeling_metadata": {
       "publicatie_id": "216940",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:52.030430+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:40.107419+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -77960,7 +78322,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214541",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:51.278095+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:39.431675+00:00"
     },
     "winnende_organisaties": [
       {
@@ -78174,7 +78536,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213527",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:50.910108+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:39.074063+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -78321,7 +78683,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213251",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:50.902090+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:39.064440+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -78869,7 +79231,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213056",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:50.550495+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:38.770825+00:00"
     },
     "winnende_organisaties": [
       {
@@ -79108,7 +79470,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212964",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:50.533710+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:38.768973+00:00"
     },
     "winnende_organisaties": [
       {
@@ -79323,7 +79685,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212360",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:50.533122+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:38.738093+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -79626,7 +79988,7 @@
     "koppeling_metadata": {
       "publicatie_id": "210784",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:50.157172+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:38.408611+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -80041,7 +80403,7 @@
     "koppeling_metadata": {
       "publicatie_id": "209860",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:49.816054+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:38.085214+00:00"
     },
     "winnende_organisaties": [
       {
@@ -81241,7 +81603,7 @@
     "koppeling_metadata": {
       "publicatie_id": "216660",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:52.026012+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:40.109863+00:00"
     },
     "winnende_organisaties": [
       {
@@ -81458,7 +81820,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214691",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:51.652447+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:39.760429+00:00"
     },
     "winnende_organisaties": [
       {
@@ -81677,7 +82039,7 @@
     "koppeling_metadata": {
       "publicatie_id": "210554",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:49.805174+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:38.081648+00:00"
     },
     "winnende_organisaties": [
       {
@@ -82510,7 +82872,7 @@
     "koppeling_metadata": {
       "publicatie_id": "195524",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:49.790372+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:38.078897+00:00"
     },
     "winnende_organisaties": [
       {
@@ -83320,7 +83682,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214717",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-14T12:55:51.669867+00:00"
+      "geraadpleegd_op": "2026-11-30T08:55:39.784984+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],

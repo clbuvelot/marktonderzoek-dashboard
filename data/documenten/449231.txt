@@ -1,0 +1,2323 @@
+=== Document: tender document 202604115 ===
+Tender Document 
+ 
+Invitation to tender in accordance 
+with the European open procedure for 
+the procurement and execution of a 
+bilateral NL-UK quantum technology 
+End-user engagement programme 
+ 
+ 
+ 
+ 
+Publication date:  12 November 2026 
+Status:   Definitive 
+Reference:   202604115  
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 2 of 38 
+ 
+Contents 
+ 
+1. Introduction .................................................................................................................................... 7 
+1.1 Tendering Authority Netherlands Enterprise Agency (RVO) and IUC EZK/LVVN .................... 7 
+1.2 Reason for this invitation to tender ........................................................................................ 7 
+1.3 Time schedule ......................................................................................................................... 8 
+2. Description of assignment .............................................................................................................. 9 
+2.1 Background information ......................................................................................................... 9 
+2.2 Description of the assignment and objectives ........................................................................ 9 
+2.3 Expected outputs and deliverables ....................................................................................... 10 
+2.4 Expected outcomes ............................................................................................................... 13 
+2.5 Contribution to Longer-Term Objectives .............................................................................. 13 
+2.6 Merging and lots ................................................................................................................... 14 
+2.7 Contract Period ..................................................................................................................... 14 
+2.8 Scope of the assignment ....................................................................................................... 14 
+3. Requirements to this assignment ................................................................................................. 16 
+3.1 Team composition and governance ...................................................................................... 16 
+3.2 Sustainability requirements .................................................................................................. 16 
+3.3 Requirements relating to the budget: prices, rates and costs .............................................. 17 
+3.4  Tax-related requirements .................................................................................................... 17 
+3.5 Invoicing, cost justification and audit rights ......................................................................... 18 
+3.6 Mandatory Non-Disclosure Agreement ................................................................................ 19 
+4. Requirements concerning the Tenderer ....................................................................................... 20 
+4.1 Introduction .......................................................................................................................... 20 
+4.2 Exclusion Grounds ................................................................................................................. 20 
+4.3  Suitability Requirements ....................................................................................................... 20 
+4.3.1 Financial and economic standing ...................................................................................... 21 
+4.3.2 Technical qualifications (reference data) .......................................................................... 21 
+4.4 Professional/trade register extract ....................................................................................... 22 
+5. Award criteria and assessment ..................................................................................................... 24 
+5.1  Introduction ......................................................................................................................... 24 
+5.2 Quality criteria ...................................................................................................................... 24 
+5.2.1  Award criterion: Application of Quantum Technology expertise and ecosystem access 
+(max. number of points: 30, minimum quality threshold: 18 points) .............................................. 25 
+5.2.2  Award criterion: Programme design and development of Bilateral use cases (max. 
+number of points: 30, minimum quality threshold: 18 points) ........................................................ 26 
+5.2.3  Award criterion: programme organisation, implementation and governance (max. 
+number of points: 20, minimum quality threshold: 12 points) ........................................................ 27 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 3 of 38 
+ 
+5.2.4  Award criteria relating to: Programme monitoring, evaluation and sustainability of 
+outcomes (max. number of points: 20, minimum quality threshold: 12 points) ............................. 27 
+5.3 Assessment method for qualitative award criteria .............................................................. 28 
+5.4 Award criteria relating to: prices/rates................................................................................. 29 
+6. Assessment of the Tender ............................................................................................................ 30 
+6.1 Assessment of the Tender’s completeness and legal validity .............................................. 30 
+6.2 Assessment of requirements relating to the assignment ..................................................... 30 
+6.3 Assessment of award criteria relating to the assignment .................................................... 30 
+6.4 Determination of definitive total score ................................................................................ 30 
+6.5 Assessment of evidence ........................................................................................................ 30 
+7. Submission procedure for Tenders ............................................................................................... 32 
+7.1 Statement of agreement ....................................................................................................... 32 
+7.2 Schedule ................................................................................................................................ 32 
+7.3 General procedure ................................................................................................................ 32 
+7.3.1  Communication ................................................................................................................ 32 
+7.3.2  eHerkenning ..................................................................................................................... 32 
+7.3.3  Questions and additional information/changes .............................................................. 32 
+7.3.4  Validity period and submission of Tender ........................................................................ 33 
+7.3.5  Variants on Tender ........................................................................................................... 33 
+7.3.6  Costs of submitting a Tender............................................................................................ 33 
+7.3.7  Termination of tendering process .................................................................................... 33 
+7.3.8  Order of precedence of documents .................................................................................. 33 
+7.3.9  Information about the Tenderer’s obligations ................................................................. 33 
+7.3.10 Guide Information security and Privacy for suppliers ....................................................... 34 
+7.3.11 Inconsistencies and objections .......................................................................................... 34 
+7.3.12 Complaints procedure ....................................................................................................... 34 
+7.3.13 Dispute resolution ............................................................................................................. 34 
+7.3.14 Submission of the Tender .................................................................................................. 34 
+7.3.15 Structure and content of the Tender ................................................................................. 34 
+7.3.16 Legally binding signature .................................................................................................. 35 
+7.3.17 Submission of a Tender in collaboration with other organisations .................................. 35 
+7.3.18 Single Tender ..................................................................................................................... 36 
+7.3.19 Violation of the fundamental principles of procurement law and restriction of fair 
+competition ....................................................................................................................................... 36 
+7.3.20 Communication and language .......................................................................................... 36 
+7.3.21 General terms and conditions ........................................................................................... 36 
+7.3.22 Contract conditions ........................................................................................................... 36 
+7.3.23 Explanation and verification of the Tender ...................................................................... 37 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 4 of 38 
+ 
+7.3.24 Request for supplementary information concerning the Tender ...................................... 37 
+7.3.25 Announcement of the award of the Contract ................................................................... 37 
+7.3.26 Use of AI (Including generative AI) .................................................................................... 37 
+Annexes ................................................................................................................................................. 38 
+ 
+ 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 5 of 38 
+ 
+Definition of terms 
+ 
+Tendering authority Netherlands Enterprise Agency, on behalf of Department of Innovation 
+and Knowledge, within the Ministry of Economic Affairs and Climate 
+Policy. 
+ 
+Tender Document This document and all of its annexes. 
+ 
+Public Procurement Act The Public Procurement Act 2012 (Aanbestedingswet 2012, wetten.nl - 
+Regeling - Aanbestedingswet 2012 - BWBR0032203) 
+ 
+General Government Terms and  General Government Terms and Conditions for Public Service Contracts 
+Conditions 2025 (ARVODI-2025: Algemene Rijksvoorwaarden voor het verstrekken 
+van Opdrachten tot het verrichten van Diensten) 
+ 
+Most Economically Advantageous  The Tender that achieves the lowes ‘weighted price per point’ score based 
+Tender on the best price-quality ratio. 
+ 
+Suitability requirements The requirements with which Tenderers must comply in order to be 
+eligible to win the tender.  
+ 
+Tenderer An profit- or non-profit organisation who have submitted a Tender or 
+is/are planning to submit a Tender. In this document, the word ‘you’ is 
+taken to mean the Tenderer. 
+ 
+Tender A quotation submitted by the Tenderer in response to this Tender 
+Document. 
+ 
+IUC EZK/LVVN The Procurement Office (IUC) – part of the Netherlands Enterprise Agency 
+(RVO), which in turn is part of the Ministry of Economic Affairs and 
+Climate Policy (EZK) – will serve as process manager during this tendering 
+process. 
+ 
+Memorandum of Information A document containing all questions asked and answers given, in 
+anonymised form and, if applicable, additional information. This includes 
+the questions and answers submitted via TenderNed. 
+ 
+Contracting Authority Netherlands Enterprise Agency, on behalf of Department of Innovation 
+and Knowledge, within the Ministry of Economic Affairs and Climate 
+Policy.  
+ 
+Contractor The party with whom the Contracting Authority concludes the Contract. 
+ 
+Contract The written agreement between the Contracting Authority and the 
+Contractor in which the conditions of the assignment are recorded. 
+ 
+Exclusion Ground A circumstance applicable to the Tenderer or a person affiliated with the 
+Tenderer that results in exclusion of the Tenderer from participating in 
+the tendering process.  
+ 
+European Single Procurement  A statement in which the Tenderer declares his compliance with the 
+Document requirements specified in this document. 
+ 
+Data processing Agreement An agreement signed by the Contracting Authority and the Contractor 
+concerning the processing of personal data by the Contractor. When a 
+Contract is awarded on the basis of the ARVODI, the Contract may require 
+the Contractor to process Personal Data on behalf of the Contracting 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 6 of 38 
+ 
+Authority. If so, the Parties must conclude a Data Processing Agreement 
+under article 28, paragraph 3 of the General Data Protection Regulation 
+(‘the Regulation’). In a Data Processing Agreement the Contracting 
+Authority and the Contractor make agreements on the Processing of 
+Personal Data in the context of the Contract. 
+ 
+Definition of terms specific to the assignment 
+ 
+Bilateral use case A specific End-user challenge or need and a potential application of 
+quantum technology to address it, explored through collaboration 
+between End-users and Quantum Technology Providers from the 
+Netherlands and the United Kingdom. A Bilateral use case describes the 
+potential application, the relevant technological capabilities and 
+expertise, key technical, organisational and practical constraints, and 
+recommended next steps, as appropriate to its stage of development. 
+ 
+End-users End-users are Participating organisations or companies seeking to 
+explore, test and/or apply quantum technologies to address their own 
+business or operational challenges, with the aim of assessing or realising 
+potential benefits from their application. End-users are expected to have 
+relevant personnel and the capacity to actively participate in the 
+Programme and contribute to the identification and development of 
+potential Bilateral use cases. 
+ 
+Participating organisations Organisations selected to participate in the Programme by the Contractor 
+in consultation with the Contracting authority, comprising Quantum 
+technology providers and End-users from the Netherlands and the United 
+Kingdom, who actively contribute to the Programme's activities and the 
+identification, exploration, development and assessment of potential 
+Bilateral use cases. Where relevant, Participating organisations may also 
+include research organisations and other organisations from the 
+Netherlands and the United Kingdom directly involved in Programme 
+activities or contributing to the exploration, development or assessment 
+of potential applications of quantum technologies. 
+ 
+Programme The bilateral Netherlands–UK Quantum Technology End-User 
+Engagement Programme to be designed, established and delivered by the 
+Contractor under the Contract, as further described in this Tender 
+Document.  
+ 
+Quantum technology providers Participating companies that develop, supply, or commercialise quantum 
+technologies, products, software, hardware, platforms, or specialist 
+services, and provide the technical capabilities, expertise, or 
+infrastructure required to enable other organisations to access, explore, 
+develop, test, and apply quantum technologies in practical Bilateral use 
+cases. 
+ 
+ 
+ 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 7 of 38 
+ 
+1.  Introduction 
+ 
+The Tender Document at hand contains information regarding this invitation to tender conducted in accordance with the 
+European open procedure for the following: design and execution of a bilateral NL-UK quantum technology End-user 
+engagement programme. 
+ 
+You are hereby invited to submit a Tender based on this Tender Document.  
+ 
+1.1 Tendering Authority Netherlands Enterprise Agency (RVO) and IUC EZK/LVVN 
+This tendering process is being conducted on the instructions of the Department of Innovation and Knowledge (I&K), 
+within the Dutch Ministry of Economic Affairs and Climate Policy (EZK). IUC EZK/LVVN will act as process manager during 
+this tendering process. 
+ 
+Tendering Authority 
+The International Innovation & Cooperation department within the Netherlands Enterprise Agency (RVO) is the executive 
+organisation of the Ministry of Economic Affairs and Climate Policy and is responsible for the management, 
+implementation and monitoring of the TechBridge programme, including the TechBridge Quantum Technology United 
+Kingdom track, of which this assignment forms part. RVO will be the main point of contact for the Contractor and will be 
+responsible for the day-to-day management, administration, and oversight of the Contract. 
+ 
+The Netherlands Innovation Network (NIN) is the international innovation network of the Ministry of EZK. The network 
+consists of Innovation Attachés and innovation officers based at Dutch embassies, consulates, and representative offices 
+around the world. The network supports the Ministry's innovation and internationalisation objectives by identifying 
+opportunities, facilitating strategic partnerships, and promoting the Dutch innovation ecosystem abroad. The Netherlands 
+Innovation Network has its home base within RVO. The Netherlands Innovation Network in London, United Kingdom, will 
+support RVO in its role as Contracting authority. In this role, NIN London contributes its local market knowledge, network, 
+and expertise to support the delivery and success of the Programme and this assignment. 
+ 
+RVO and the NIN in London, both acting on behalf of the Ministry of EZK, are responsible for managing the procurement 
+procedure and for the implementation and day-to-day management of the Programme resulting from this Tender. 
+ 
+1.2 Reason for this invitation to tender 
+In November 2025, the Netherlands and the United Kingdom signed an Innovation Partnership, in which both countries 
+reaffirmed their intention to stimulate and deepen collaboration between their respective science, innovation and 
+technology communities. This Innovation Partnership builds on a longstanding relationship and existing initiatives, such as 
+the Memorandum of Understanding (MoU)1 on cooperation in the field of quantum science and technology signed in 2023. 
+As part of this MoU, both countries committed to supporting (new) initiatives that remove barriers to international 
+collaboration and to explore the potential establishment of joint funding schemes to support collaborative projects 
+between startups and research organisations from both countries. In addition, they agreed to jointly explore potential 
+applications. 
+ 
+Following the signing of the MoU, a concrete work plan has been developed to ensure that the intentions set out in the 
+MoU translate into strengthened cooperation between the Netherlands and the United Kingdom on a number of 
+specifically identified themes. One of the key areas within this work plan is stimulating end-user engagement, with the aim 
+of jointly exploring potential applications and carrying out demonstration projects at a higher Technology Readiness Level 
+(TRL). 
+ 
+EZK has made multi-year funding available through the TechBridge programme to further develop this bilateral 
+cooperation. On the one hand, this funding is intended for the establishment of calls for bilateral innovation collaboration 
+projects in the form of project grants, implemented jointly by the RVO and Innovate UK (www.rvo.nl/techbridge). On the 
+other hand, the funding is intended for the establishment of a bilateral NL-UK Quantum Technology End-User Engagement 
+Programme, which will be delivered by a third party. This procurement document concerns the European procurement 
+procedure for selecting this implementing third party. 
+ 
+ 
+1 UK-Netherlands cooperation in quantum science and technologies: memorandum of understanding - GOV.UK  
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 8 of 38 
+ 
+1.3 Time schedule    
+The schedule below applies to this tendering process. 
+ 
+12 November 2026 Issuing of publication, start of tendering period. 
+25 November 2026, 13:00 PM 
+CET 
+Closure of round of questions: deadline for the Tenderer to submit 
+questions regarding this Tender Document, the Data Processing 
+Agreement and the Contract (including the general terms and conditions) 
+and/or proposals for textual amendments to the draft Contract (including 
+the general terms and conditions). 
+9 December  2026 Issuing of Memorandum of Information 
+4 January 2027, 10:00 AM CET Deadline for the receipt of Tenders. 
+4 January 2027 up to and 
+including  1 February 2027 
+Assessment of Tenders.  
+1 February 2027 Announcement of the award of the Contract. 
+22 February 2027 Deadline for asking questions and/or filing an application for a preliminary 
+injunction in relation to the announcement of the award of the Contract. 
+22 February 2027 Deadline for the winning Tenderer to provide the evidence requested by 
+the Tendering Authority. 
+1 March 2027 Starting date of Contract. 
+ 
+If – in the opinion of the Tendering Authority – circumstances provide cause to do so, the Tendering Authority is entitled to 
+amend the specified period(s). In such a case, timely notification of the new period(s) will be provided digitally. 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 9 of 38 
+ 
+2.  Description of assignment 
+ 
+2.1 Background information 
+To accelerate the development and adoption of quantum technologies, it is important to involve potential End-users at an 
+early stage. In practice, however, identifying relevant application opportunities and gaining access to technological 
+expertise and infrastructure, such as research and testing facilities, can be challenging, particularly in cross-border 
+collaborations. 
+ 
+Both the United Kingdom and the Netherlands have well-developed quantum technology ecosystems with strong research 
+and development capabilities. Both countries also have established networks connecting research organisations, industry 
+and government. Nevertheless, barriers remain in accessing bilateral funding opportunities, identifying suitable 
+collaboration partners and facilitating access to relevant expertise and infrastructure across national borders. 
+ 
+Against this background, interested Tenderers are invited to design and deliver a bilateral Netherlands–UK Quantum 
+Technology End-User Engagement Programme (also: Programme). The Programme shall help Participating organisations 
+develop their understanding of quantum technologies, identify potential applications and explore opportunities for 
+collaboration. 
+ 
+Activities may include knowledge sharing, exchanges between Quantum technology providers and potential End-users, 
+access to relevant expertise and technology, engagement with research and testing facilities, and the development of 
+bilateral collaboration opportunities. 
+ 
+The Programme may focus on specific areas of quantum technology. The selection of focus areas shall be informed by the 
+development needs, strategic priorities and opportunities of the Dutch quantum technology ecosystem, as identified in 
+consultation with the Contracting Authority. The selected focus areas shall also reflect the needs, interests and potential 
+application opportunities of Participating organisations from both the Netherlands and the United Kingdom, and provide 
+opportunities for meaningful bilateral collaboration. The selection shall take into account the availability of relevant 
+expertise, technological capabilities and research and testing infrastructure in both countries. 
+ 
+2.2 Description of the assignment and objectives 
+EZK has made funding available through the TechBridge programme to establish a targeted bilateral Netherlands–UK 
+Quantum Technology End-User Engagement Programme. The Programme shall support a cohort of  Quantum technology 
+providers and End-users from the Netherlands and the United Kingdom. Other organisations, including research 
+organisations, may also be involved in specific Programme activities where relevant. 
+ 
+The Programme shall have a total duration of fifteen (15) to eighteen (18) months, comprising: 
+• a preparation phase of approximately three (3) months; 
+• a programme implementation phase of six (6) to nine (9) months; and 
+• a reporting and evaluation phase of approximately three (3) months. 
+ 
+The Contractor shall design and deliver a coherent Programme tailored to the needs, capabilities and potential application 
+opportunities of the Participating organisations. The Tenderer shall identify and define clear milestones for each phase of 
+the Programme, specifying the key deliverables and conditions that must be met to enable progression to the subsequent 
+phase. 
+ 
+The bilateral Netherlands–UK Quantum Technology End-User Engagement Programme shall: 
+• engage Quantum technology providers and End-users from both the Netherlands and the United Kingdom; 
+• support Participating organisations in developing knowledge, skills and capabilities required to assess and explore 
+the potential adoption of quantum technologies; 
+• identify and develop potential application opportunities (Bilateral use cases) by connecting challenges identified 
+by Dutch and UK End-users with the capabilities of Quantum technology providers from either country; 
+• identify relevant research expertise, technological capabilities and research and testing infrastructure in both 
+countries, and facilitate cross-border access where appropriate and feasible; 
+• strengthen bilateral connections and opportunities for research and development (R&D) collaboration between 
+the Dutch and UK Participating  organisations; and 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 10 of 38 
+ 
+• support participating Quantum technology providers from both countries, in exploring opportunities for 
+commercialisation and market development in the Netherlands, the United Kingdom, and, where relevant, other 
+markets in other countries. 
+The Programme shall primarily focus on developing End-user understanding of quantum technologies and identifying and 
+assessing potential applications. Activities supporting commercialisation, market development and access to research or 
+testing infrastructure shall be tailored to the needs and maturity of Participating organisations and pursued where relevant 
+and feasible. 
+ 
+The Programme shall promote meaningful bilateral engagement between Dutch and UK Participating organisations 
+throughout its activities, rather than treating bilateral collaboration solely as a separate programme outcome. 
+ 
+The broader objective of the Programme is to contribute to a more competitive and better-connected Netherlands–UK 
+quantum technology ecosystem by: 
+• supporting the development of opportunities for Dutch and UK Participating organisations to participate in 
+international research and innovation collaborations in quantum technologies; 
+• improving the understanding and visibility of quantum technologies among relevant industrial stakeholders; and 
+• supporting the commercialisation and early internationalisation of Dutch quantum technology companies. 
+ 
+These broader objectives are intended to be supported through the Programme, but are not guaranteed outcomes of the 
+Contract. 
+2.3 Expected outputs and deliverables 
+The Netherlands–UK Quantum Technology End-user Engagement Programme is intended to create tangible opportunities 
+for collaboration between Dutch and UK Quantum technology providers and End-users, while improving participants’ 
+understanding of the potential applications, opportunities and limitations of quantum technologies. 
+ 
+Given the size of the cohort and the duration of the Programme, the Contractor shall be assessed primarily on the quality 
+and timely delivery of the agreed Programme deliverables, the progress made by Participating organisations, and the 
+extent to which concrete opportunities for follow-up collaboration and application development have been identified. 
+ 
+The Contractor shall deliver the following results: 
+a. Participant engagement 
+Establish and engage a cohort comprising 4 to 6 quantum technology providers and 5 to 10 end-users from the 
+Netherlands and the United Kingdom. The cohort shall include at least two (2) quantum technology providers 
+and at least two (2) end-users from each country, ensuring meaningful participation from both national 
+ecosystems. Other organisations, including research organisations, may also be involved in specific Programme 
+activities where relevant. Such organisations shall not count towards the numbers specified for the core cohort 
+unless otherwise agreed with the Contracting Authority. 
+ 
+The Contractor shall coordinate the participant selection process with the Contracting Authority and, where 
+appropriate, engage with relevant stakeholders representing the Dutch and UK quantum technology ecosystems 
+to support outreach and identify potential participants. The selection process shall be open and transparent, with 
+the aim of identifying the most promising quantum technologies, End-user challenges and potential application 
+opportunities, as well as the organisations best placed to contribute to their development through bilateral 
+Netherlands–UK collaboration. The selection approach and criteria shall be agreed with the Contracting 
+Authority. 
+ 
+The selection criteria shall take account of the relevance of participants’ technological capabilities and End-user 
+challenges, the potential for application development, their willingness and capacity to engage in bilateral 
+Netherlands–UK collaboration, and the overall complementarity of the proposed cohort. The Tenderer’s 
+proposed selection methodology, criteria, outreach activities and final cohort composition shall be subject to 
+agreement with the Contracting Authority. 
+ 
+b. Identification and development of application opportunities 
+Identify and document relevant End-user challenges and potential applications of quantum technologies through 
+bilateral collaboration between Participating organisations.  
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 11 of 38 
+ 
+The Contractor shall develop at least four (4) documented Bilateral use cases, with five (5) as a target. Each 
+Bilateral use case shall demonstrate a substantive Netherlands–UK collaboration component, connecting an End-
+user challenge, capability or application opportunity in one country with relevant quantum technology expertise 
+or capabilities in the other country. 
+ 
+The target of five (5) Bilateral use cases shall be pursued where suitable opportunities can reasonably be 
+identified within the agreed scope and duration of the Programme. The Contractor shall prioritise the quality, 
+relevance and potential for further development of the Bilateral use cases over the achievement of a numerical 
+target where suitable opportunities cannot reasonably be identified. Any anticipated shortfall against the target 
+shall be discussed with the Contracting Authority and supported by a documented rationale. 
+ 
+Each use-case description shall, as appropriate to its stage of development, include: 
+• the End-user challenge or problem to be addressed; 
+• the potential application of quantum technology and its relevance to the challenge; 
+• the Participating organisations and the nature of their bilateral collaboration; 
+• the capabilities and expertise required to explore the application; 
+• relevant technical, organisational and practical constraints; 
+• potential routes towards further investigation, validation or testing; and 
+• recommended next steps. 
+ 
+The Programme aims to identify and develop promising Bilateral use cases with potential for further application, 
+validation or commercial development. The Contractor shall actively support the progression of identified 
+opportunities through substantive exploration and development, with a view to identifying viable applications 
+and concrete opportunities for follow-up collaboration. 
+ 
+A Bilateral use case may count towards the minimum target of four (4) where it has progressed through the 
+relevant stages of exploration and development within the Programme, and the agreed activities to investigate 
+the End-user challenge and the potential application of quantum technology have been carried out and 
+documented. This also applies where such exploration demonstrates that further development is technically, 
+organisationally or otherwise unsuitable or not justified. In such cases, the Contractor shall document the 
+assessment, its rationale and relevant lessons learned, including the reasons why further development is not 
+recommended. 
+ 
+An initial identification or preliminary assessment of a potential application, without substantive exploration of 
+the End-user challenge and its potential application through bilateral collaboration, shall not qualify as a 
+completed Bilateral Use Case for the purpose of the minimum target of four (4) Bilateral use cases. 
+ 
+Bilateral use cases may vary in maturity and the extent of exploration undertaken, depending on their nature and 
+the opportunities identified. The Programme shall not require the development of a fully validated technical 
+solution or commercial product during the Contract period. 
+ 
+c. Knowledge development and exchange 
+Design and deliver a structured Programme of knowledge-sharing and engagement activities tailored to the 
+needs and capabilities of the Participating organisations. Activities may include but are not limited to 
+introductory and advanced knowledge sessions, exchanges between Quantum technology providers and End-
+users, technical workshops, demonstrations, expert consultations and peer learning, as appropriate to the 
+cohort.  
+ 
+The Contractor shall document the activities delivered, participant engagement and feedback, and the extent to 
+which the activities have contributed to participants’ understanding of quantum technologies and their potential 
+applications.  
+ 
+d. Access to expertise and infrastructure 
+Identify relevant research expertise, Quantum technology providers, research infrastructure and testing facilities 
+in the Netherlands and the United Kingdom. The Contractor shall facilitate introductions and discussions 
+regarding potential access to relevant expertise and infrastructure where appropriate and feasible. Relevant 
+access conditions, technical requirements, costs and other barriers shall be documented where these can 
+reasonably be established.  
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 12 of 38 
+ 
+ 
+The Contractor shall not be responsible for securing access where this depends on decisions, availability or 
+conditions imposed by third-party organisations outside the Contractor’s reasonable control. The Contractor 
+shall, however, document such constraints and identify alternative options where appropriate. 
+ 
+e. Bilateral collaboration opportunities 
+Bilateral collaboration shall be an integral part of the Programme and shall be pursued through participant 
+engagement, use-case development, knowledge exchange and follow-up planning. The Contractor shall facilitate 
+connections between relevant Dutch and UK Quantum technology providers, End-users, research organisations 
+and other stakeholders to support the identification and development of concrete opportunities for further 
+collaboration. 
+ 
+Relevant collaboration opportunities shall be documented as part of the Bilateral use cases under section (b) and 
+the follow-up planning under section (f), as appropriate. Documentation shall identify the organisations involved, 
+the proposed area of collaboration, intended next steps and any significant dependencies, barriers or conditions 
+affecting further development. 
+ 
+Collaboration opportunities may relate to further technical investigation, research, testing, validation, 
+commercial exploration or other relevant forms of cooperation. The Programme shall not require the parties to 
+enter into a formal agreement, secure funding or commence a joint R&D project during the Contract period. 
+ 
+f. Follow-up planning 
+Provide each Participating organisation with the opportunity to identify relevant follow-up actions based on its 
+participation in the Programme. The Contractor shall document the proposed actions, responsible parties, 
+indicative timelines and relevant dependencies, to the extent agreed with the Participating organisations.  
+ 
+Follow-up actions may include further technical investigation, engagement with research or testing facilities, 
+development of Bilateral use cases, identification of funding opportunities, commercial exploration or further 
+bilateral collaboration. The Contractor shall not be required to ensure that participants implement the proposed 
+actions after the Contract period. 
+ 
+g. Monitoring, evaluation and reporting 
+Conduct a proportionate baseline assessment and an end-of-programme evaluation to assess the Programme’s 
+implementation, outputs, outcomes and lessons learned. The assessment and evaluation shall be proportionate 
+to the size, duration and objectives of the Programme and shall draw, as appropriate, on participant feedback, 
+Programme records and documented outputs.  
+ 
+The evaluation document must, at a minimum, include: 
+• participation and engagement; 
+• changes in participants’ knowledge, understanding and confidence in identifying potential applications of 
+quantum technologies, based on the baseline assessment and end-of-programme feedback; 
+• progress in the identification, development and assessment of Bilateral use cases, including applications 
+found to be unsuitable or insufficiently mature; 
+• collaboration opportunities identified and the status of proposed follow-up actions; 
+• opportunities and barriers relating to access to relevant expertise, research infrastructure and testing 
+facilities; 
+• lessons learned and factors that supported or constrained the achievement of Programme objectives and 
+intended results; and 
+• recommendations for future programme activities or follow-up support. 
+ 
+The Contractor shall provide supporting evidence for the outputs delivered and outcomes observed, including Programme 
+materials, use-case descriptions, records of relevant engagement activities, documented collaboration opportunities and a 
+final evaluation report. 
+ 
+The evaluation shall distinguish between outputs delivered, outcomes observed and potential longer-term impacts that 
+cannot reasonably be assessed within the Contract period. 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 13 of 38 
+ 
+The specific deliverables, acceptance criteria, submission deadlines and reporting requirements shall be agreed in the 
+Contract or the approved programme plan. 
+2.4 Expected outcomes 
+The Programme is expected to contribute to the following outcomes among Participating organisations: 
+• improved understanding among End-users of the potential applications, limitations and requirements of 
+quantum technologies; 
+• better alignment between End-user challenges and the capabilities of Quantum technology providers; 
+• improved understanding of the technical, organisational and practical steps, requirements and dependencies 
+involved in investigating, validating or progressing potential applications of quantum technologies;; 
+• stronger connections between Dutch and UK Quantum technology providers, End-users, research organisations 
+and relevant infrastructure; 
+• more clearly defined opportunities for bilateral research, development, testing and commercial collaboration; 
+and 
+• improved understanding among participating Quantum technology providers of End-user needs and potential 
+routes towards market development and internationalisation. 
+ 
+These outcomes shall be assessed using proportionate monitoring and evaluation methods, including baseline and end-of-
+programme assessments, participant feedback, documented use-case development and evidence of follow-up 
+opportunities. Where relevant, the evaluation shall also consider whether Participating organisations have identified 
+concrete next steps towards further investigation, application or commercialisation, including key dependencies, barriers 
+and areas where further support may be needed. 
+ 
+The evaluation shall take account of the size and composition of the cohort, the maturity of the participating technologies 
+and the duration of the Programme. It shall distinguish between outcomes achieved, progress towards outcomes and 
+opportunities that remain dependent on further action by participants or third parties.  
+2.5 Contribution to Longer-Term Objectives 
+The Programme is intended to contribute to the broader objectives of strengthening the Dutch quantum technology 
+ecosystem and its international position, while fostering a stronger and more connected Netherlands–UK quantum 
+technology ecosystem. This includes increasing opportunities for Dutch and UK organisations to participate in international 
+research and innovation collaborations, improving the visibility and understanding of quantum technologies among 
+industrial stakeholders, and supporting the development, commercialisation and internationalisation of Dutch quantum 
+technology companies. These longer-term objectives depend on factors beyond the direct control of the Contractor, 
+including technological maturity, investment decisions, access to funding, market demand, regulatory and infrastructure 
+requirements, and the subsequent actions of Participating organisations. 
+ 
+Accordingly, these objectives shall be treated as longer-term objectives to which the programme is expected to contribute, 
+rather than guaranteed results of the Contract. 
+ 
+The Contractor shall demonstrate how the programme supports these objectives and identify opportunities for follow-up 
+activity.  
+ 
+As part of this work, the Contractor shall, where relevant, help Participating organisations identify and document the 
+indicative steps, requirements, dependencies and potential barriers involved in progressing suitable Bilateral use cases 
+towards practical application or commercialisation. This may include, as appropriate, further technical validation or testing, 
+access to infrastructure, intellectual property considerations, regulatory requirements, funding needs, business-model 
+development, market validation and engagement with potential customers or partners. The level of detail shall be 
+proportionate to the maturity and context of each Bilateral use case. 
+ 
+This requirement concerns the identification and documentation of potential routes towards application and 
+commercialisation; it does not require the Contractor or Participating organisations to implement those steps, secure 
+investment or funding, enter into commercial agreements, or achieve commercialisation during the Contract period. 
+ 
+The Contractor shall be assessed on the quality and timely delivery of the agreed outputs, the quality of its contribution to 
+the intended outcomes, and the evidence provided of progress and opportunities identified, rather than on the 
+achievement of longer-term impacts that depend primarily on decisions or circumstances outside its reasonable control. 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 14 of 38 
+ 
+2.6 Merging and lots 
+The Contracting Authority has decided not to divide the contract into lots. The assignment concerns the design, 
+establishment and delivery of the complete programme, and the Contracting Authority intends to award the contract to a 
+single Contractor. 
+ 
+The Contracting Authority considers that the various elements of the assignment are logically interconnected and cannot 
+be meaningfully separated without creating additional complexity and potential overlap in responsibilities. Dividing the 
+contract into lots could result in multiple parties being responsible for different parts of the Programme, leading to 
+additional coordination requirements and less clarity regarding accountability and points of contact. 
+ 
+With regard to the composition of the relevant market and the influence of combining these elements on access to the 
+Contract, the Contracting Authority has established that Tenderers that qualify for this assignment are, in general, 
+specialised providers capable of delivering integrated programmes of this nature and of this size. Combining the various 
+elements into a single contract therefore matches the way in which this market is organised and does not unnecessarily 
+restrict access to the Contract, including for small and medium-sized enterprises. Smaller and specialised providers retain 
+access to the Contract: Tenderers may, where appropriate, engage subcontractors or partners for specific activities, and 
+cooperation between undertakings, including by means of a consortium or another form of joint tendering, is expressly 
+permitted. In this way, the decision not to divide the contract into lots does not unduly limit the number of potential 
+Tenderers or the opportunities for small and medium-sized enterprises to participate in the contract. 
+ 
+For reasons of manageability, continuity and clear accountability, the Contracting Authority therefore intends to contract 
+one (1) Contractor that will hold overall responsibility for the delivery of the Programme.  
+ 
+2.7 Contract Period 
+The Contracting Authority intends to conclude a Contract for an initial period of maximum fifteen (15) months. The 
+anticipated start date of the Contract is 1 March 2027, with an expected initial contract period until 1 June 2028. 
+ 
+The programme consists of the following phases: 
+• a three (3)-month preparation phase; 
+• a six (6)- to nine (9)-month programme implementation phase; and 
+• a three (3)-month reporting and evaluation phase. 
+ 
+The duration of the programme implementation phase may vary between six (6) and nine (9) months, depending on the 
+programme design and implementation. 
+ 
+If additional time is required to successfully complete the preparation phase, the Contracting Authority may, at its sole 
+discretion, approve an extension of the preparation phase by a maximum of three (3) additional months. Any such 
+extension shall require the prior written approval of the Contracting Authority. 
+ 
+The maximum duration of the Contract, including any approved extension of the preparation phase, shall not exceed 
+eighteen (18) months. The Contract shall therefore expire no later than 1 September 2028, or as long as the results of the 
+Services have been received and accepted by the Contracting Authority. 
+ 
+Under no circumstances shall the Contracting Authority be liable for any compensation, damages or additional costs if the 
+programme or any of its phases is not fully completed within the maximum contract duration. 
+ 
+Any potential adjustments to the Contract duration due to unforeseen operational circumstances during the execution of 
+the Contract may only be considered in accordance with the specific modification provisions set out in the (draft) Contract 
+(see Annex 3). Further provisions regarding termination, default, and the rights and obligations of the parties in this regard 
+are set out in the (draft) Contract. 
+ 
+ 
+2.8 Scope of the assignment 
+The Contracting Authority has set a maximum total contract value of EUR 413,223, excluding NL VAT but including (if 
+applicable) the amount of any VAT and charges outside the EU and EUR 500,000, including NL VAT. This amount constitutes 
+the maximum contract value under the Agreement and may not be exceeded. The maximum total price submitted by the 
+Tenderer will be the maximum total value under the Contract.   
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 15 of 38 
+ 
+The maximum total contract value is based on the information and requirements available to the Contracting Authority at 
+the time of preparing this Tender Document. The actual amount payable will be based on the actual hours worked and 
+costs incurred by the Contractor, in accordance with the approved budget, agreed prices and rates, and the provisions set 
+out in section 3.3. No rights may be derived from the maximum contract value, and the Contracting Authority does not 
+guarantee that the maximum amount will be fully utilised. 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 16 of 38 
+ 
+3. Requirements to this assignment 
+ 
+This section includes the requirements set by the Tendering Authority concerning the requested services and the prices 
+and rates.  
+  
+By submitting a Tender, you as Tenderer, explicitly consent to all requirements and conditions specified in this Tender 
+document and declare that you will continue to comply with these throughout the entirety of the contract period and 
+that you agree to the statement in Annex 7, arising from EU Regulation 2022/576 of 8 April 2022. Furthermore, you 
+confirm that you will comply with all of the specified prices and rates, including any agreed indexation. Failure to comply 
+with one or more requirements will result in your Tender being disqualified from the assessment process and therefore 
+excluded from the tendering process. 
+3.1 Team composition and governance 
+3.1.1 The Tenderer shall propose a team with the expertise and experience required to deliver the assignment. The 
+proposed team shall collectively demonstrate relevant expertise in: 
+• programme management and coordination of multi-stakeholder programmes; 
+• quantum technologies and the identification of potential applications and Bilateral use cases; 
+• industry engagement and collaboration between Quantum technology providers and End-users; and 
+• facilitating cross-border collaboration between organisations in the Netherlands and the United Kingdom. 
+ 
+The Tenderer shall submit a CV for each proposed key team member, describing their relevant qualifications, 
+experience, expertise and proposed role in the assignment. The Tenderer shall also indicate the expected 
+involvement of each key team member throughout the different phases of the Programme as described in 
+paragraph 5.2.1 and 5.2.3 of this Tender Document. 
+ 
+3.1.2 The Contractor shall appoint a Programme Lead who will be responsible for overall coordination, delivery of the 
+agreed results and communication with the Contracting Authority. The Contractor shall maintain a Programme 
+Plan setting out the main activities, milestones, responsibilities, deliverables and schedule. 
+ 
+3.1.3 The Contractor shall organise monthly progress meetings with the Contracting Authority throughout the Contract 
+period and formal review meetings following completion of each programme phase (preparation and design, 
+implementation, and reporting and evaluation). These meetings shall cover progress, deliverables, budget 
+utilisation, risks and any issues requiring attention. 
+ 
+3.1.4 The Contractor shall promptly inform the Contracting Authority of any significant risks, delays or other issues that 
+may affect delivery of the assignment or achievement of the agreed results. 
+ 
+3.1.5 Any replacement of key team members shall require the prior written approval of the Contracting Authority. 
+Replacement personnel shall have equivalent or better relevant qualifications and experience. 
+3.2 Sustainability requirements 
+3.2.1 The Contractor shall minimise travel movements undertaken in connection with the performance of the 
+assignment, insofar as reasonably practicable and without compromising the quality and effectiveness of the 
+Programme. Online meetings and other digital collaboration methods shall be used where physical attendance is 
+not necessary to achieve the objectives of the programme. Where physical attendance is required, the Tenderer 
+shall, where possible, combine meetings and activities to reduce the number of journeys. 
+ 
+3.2.2 The Tenderer shall prioritise lower-emission modes of transport when travelling in connection with the 
+performance of the assignment. For journeys between the Netherlands and the United Kingdom, and for 
+domestic journeys within either country, rail travel shall be preferred over air travel where a practical rail 
+connection is available and the total journey time, including necessary transfers, is reasonable in relation to the 
+purpose of the journey. 
+ 
+3.2.3 Air travel shall be limited to journeys for which a reasonable alternative is not available or for which alternative 
+modes of transport would disproportionately affect the effective delivery of the programme. Where air travel is 
+necessary, the Tenderer shall, where reasonably practicable, select available options that contribute to reducing 
+the greenhouse gas emissions associated with air travel. 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 17 of 38 
+ 
+3.2.4 The Contractor shall take sustainability into account when organising and delivering programme activities, 
+including workshops, meetings, networking events and visits to research and testing facilities. The Contractor 
+shall, where appropriate, minimise the use of printed materials and unnecessary single-use products, and make 
+efficient use of existing facilities and infrastructure. 
+3.3 Requirements relating to the budget: prices, rates and costs 
+3.3.1 The Tenderer will provide a detailed budget overview of the prices, rates, and costs applicable to this assignment 
+by filling in the Annex 2 entitled ‘Prices/Rates’. 
+ 
+3.3.2 This budget must break down all estimated costs and resource allocation for the execution of the assignment 
+including i.e. expenses for the organisation of (online) meetings and/or activities for the dissemination of 
+knowledge. The Tenderer must specify the projected number of hours or days and the corresponding rates, as 
+well as all other budgeted expenses such as the organisation of programme activities and necessary travels in the 
+context of the program execution. , including but not limited to: wage costs, overheads (e.g., accommodation and 
+wage costs for support staff), costs relating to the use of equipment and machinery, insurance costs, any 
+applicable costs for e-invoicing, and local travel and accommodation expenses. 
+ 
+3.3.3 The Contracting Authority reserves the right to verify any budgeted prices, rates, or costs that appear to be 
+abnormally low, including any zero or negative values. In such cases, the Tenderer will be requested to provide a 
+written explanation. The Contracting Authority reserves the right to reject the offer if the explanation fails to 
+satisfactorily demonstrate that the proposed budget is economically viable and compliant with applicable 
+regulations. This may result in exclusion from the Tendering process. 
+ 
+3.3.4  The Tenderer must state a maximum total price excluding and including Dutch VAT for the assignment in the 
+offer using the Annex 2 entitled ‘Prices/Rates’, which constitutes the final ceiling of the budget. This maximum 
+total price is final and cannot be exceeded. Invoicing and payment will be based on actual realized and 
+demonstrably incurred hours and costs, up to the maximum total price submitted. 
+ 
+3.3.5 The maximum total price submitted by the Tenderer may not exceed EUR 413,223, excluding NL VAT but 
+including (if applicable) the amount of any VAT and charges outside the EU and EUR 500,000, including NL VAT. 
+The maximum total price submitted by the Tenderer will be the maximum total price of the Contract. 
+ 
+3.3.6 The price/rates must be all inclusive. In any event, they must include all of the following: wage costs, overheads 
+(e.g. accommodation and wage costs for support staff), costs relating to the use of equipment and machinery 
+during the assignment, insurance costs, any applicable costs for e-invoicing, and local travel and accommodation 
+expenses for the Contractor. 
+ 
+3.3.7 The agreed (maximum) rates are fixed and invariable for the duration of this Agreement. 
+3.4  Tax-related requirements 
+3.4.1  The Tenderer indemnifies the Contracting Authority against any claims from the Dutch Tax and Customs 
+Administration (Belastingdienst) or other tax authorities. 
+ 
+3.4.2  The Tenderer will quote the prices according to the following structure: 
+• the amount excluding Dutch VAT and any VAT due outside the EU; 
+• the amount of Dutch VAT due (if applicable) and the amount of any VAT due outside the EU, and; 
+• the amount including Dutch VAT (if applicable) and any VAT due outside the EU. 
+ 
+3.4.3 If the Tenderer indicates that no VAT is applicable, then he agrees to provide documentary proof of the grounds 
+for this to the Contracting Authority within fifteen calendar days of the request to do so. 
+ 
+3.4.4 You are liable for any extra costs for Dutch and/or foreign VAT due if you incorrectly charge no VAT or an 
+incorrect amount of VAT to the Contracting Authority. If applicable, you are liable for accurate payment of VAT in 
+the Netherlands and outside the EU, with the exception of the case stipulated in the following sentence. If the 
+Contracting Authority procures a service from a foreign business and Dutch tax law considers the work to have 
+been performed in the Netherlands, then the Contracting Authority is liable for the payment of VAT to the Dutch 
+Tax and Customs Administration for this/these service(s) performed in the Netherlands. 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 18 of 38 
+ 
+3.4.5 You guarantee that the amounts specified in the quotation are inclusive of all taxes and levies (including amounts 
+considered equivalent to taxes or levies), regardless of their description and wherever in the world they may 
+have been levied. 
+ 
+3.4.6 You indemnify the Contracting Authority against any claims from any tax authority for any taxes, levies or 
+contributions considered equivalent to taxes or levies, originating from either the Netherlands or outside the 
+Netherlands. 
+ 
+3.4.7 If you believe that your work is being taxed simultaneously (in part or in full) in both the Netherlands and a 
+foreign country (outside the EU), then you agree to provide evidence from the foreign tax authorities in question 
+that prove VAT has been levied on one of the services/amounts substantiated by you in the quotation. You will 
+provide this statement in English. If the statement from the foreign tax authorities is not in English, then you 
+agree to provide a sworn translation of this statement, the costs of which will be borne by you. 
+ 
+3.5 Invoicing, cost justification and audit rights 
+3.5.1 The Contracting Authority will make payments based on the actual hours worked and costs incurred by the 
+Contractor in the performance of the Contract, in accordance with the approved budget and the agreed prices 
+and rates. The total amount invoiced and paid under the Contract shall not exceed the maximum contract price 
+agreed between the Contracting Authority and the Contractor, including NL VAT, which shall in no event exceed 
+EUR 413,223, excluding NL VAT but including (if applicable) the amount of any VAT and charges outside the EU 
+and EUR 500,000, including NL VAT. 
+ 
+3.5.2 Payments will be made following the completion of each of the following phases: 
+• Preparation phase (three months); 
+• Programme implementation phase (six to nine months); and 
+• Reporting and evaluation phase (three months). 
+ 
+Following completion of each phase, the Contractor shall submit an invoice accompanied by a detailed cost 
+justification statement covering the hours worked and costs incurred during the relevant phase. 
+ 
+3.5.3 The cost justification statement shall include, at a minimum, a comprehensive overview of the actual hours or 
+days worked, the applicable rates, and all other demonstrably incurred costs, in accordance with the approved 
+budget and the agreed prices and rates. The Contractor shall retain appropriate supporting documentation, 
+including timesheets, receipts, invoices or other relevant evidence, and shall provide such documentation to the 
+Contracting Authority upon request. 
+ 
+3.5.4 The Contracting Authority reserves the right to audit and verify any invoiced hours and expenses and to request 
+additional supporting documentation or information where required. The Contractor shall provide the requested 
+documentation or information without undue delay. 
+ 
+3.5.5 Only hours and costs that are actually incurred, demonstrably justified and in accordance with the approved 
+budget and the agreed prices and rates will be eligible for payment. Any hours or costs that cannot be 
+satisfactorily verified, are insufficiently substantiated, or do not comply with the approved budget and the agreed 
+prices and rates will be excluded from payment.  
+ 
+3.5.6  The Contractor shall submit the invoice and accompanying cost justification within thirty (30) calendar days 
+following completion of the relevant phase. The cost justification shall contain the information specified in this 
+section. Supporting documentation shall be provided to the Contracting Authority upon request in accordance 
+with section 3.3.3. 
+ 
+3.5.7  If the submitted cost justification or supporting documentation is incomplete or insufficient, the Contracting 
+Authority may request additional information or documentation. The Contractor shall provide the requested 
+information or documentation without undue delay. 
+ 
+3.5.8 For companies established in the Netherlands only: 
+ 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 19 of 38 
+ 
+E-invoicing 
+The general terms and conditions that apply to this contract contain a provision that invoices must be sent 
+electronically (not in pdf). This can be done in the following ways: 
+• Through the supplier portal; 
+• Through a service provider; 
+• Through Digipoort; 
+• Through accounting software. 
+For a more detailed explanation, please visit: www.helpdesk-efactureren.nl. 
+ 
+For companies not established in the Netherlands: 
+The paragraph concerning e invoicing does not apply to companies located outside of the Netherlands. 
+3.6 Mandatory Non-Disclosure Agreement  
+3.6.1 The winning Tenderer shall be required to enter into a Non-Disclosure Agreement (NDA) prior to the 
+commencement of the Contract and before being granted access to confidential, technology and/or business-
+sensitive information in connection with the performance of the Contract. 
+ 
+3.6.2 The NDA shall apply to all confidential, technology and business-sensitive information that the Contractor may 
+receive or have access to in the course of performing the Contract, including information relating to Participating 
+organisations, technologies, applications, Bilateral use cases and other commercially sensitive matters. 
+ 
+3.6.3  The NDA shall require the Contractor to handle, use, store and protect such information in accordance with the 
+applicable security rules, policies and requirements of the Contracting Authority, and to prevent unauthorised 
+access, use or disclosure. 
+ 
+3.6.4  The Contractor shall ensure that its employees, subcontractors and other parties involved in the performance of 
+the Contract who have access to such information are subject to confidentiality and information security 
+obligations equivalent to those applicable to the successful Tenderer. 
+ 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 20 of 38 
+ 
+4.  Requirements concerning the Tenderer 
+ 
+4.1 Introduction 
+In this section you can find the requirements set by the Tendering Authority to determine whether particular Tenderers are 
+suitable to be awarded the Contract. For this purpose, Exclusion Grounds and Suitability Requirements have been set. 
+ 
+You can indicate whether or not the Exclusion Grounds apply to you and whether or not you are in compliance with the 
+Suitability Requirements by completing the ‘European Single Procurement Document’ (See Annex 1). 
+ 
+The ‘European Single Procurement Document’ is a PDF file that has been partially filled in for you. You must fill in the rest 
+of the form, legally sign it, submit it together with your Tender via TenderNed (see paragraph 7.4.16).  
+ 
+4.2 Exclusion Grounds 
+You can find the ‘European Single Procurement Document’ within the invitation to tender in TenderNed. In this document, 
+you will find the following Exclusion Grounds: 
+ 
+• all Exclusion Grounds specified in Part III A and B; 
+• the Exclusion Grounds in Part III C that have been selected by the Tendering Authority by means of the tick boxes.  
+ 
+Go to the invitation to tender in TenderNed, select ‘Answers to Requirements’ and then tick ‘Yes’ or ‘No’ for the 
+‘Tenderer’s Statement’ requirement. 
+ 
+See Section 7 for information on how to submit a Tender in collaboration with other organisations. This section specifies 
+who must provide a completed and signed European Single Procurement Document during the process of submitting a 
+Tender. 
+ 
+The evidence relating to the Exclusion Grounds does not have to be submitted together with the Tender: it is 
+only required once the Tendering Authority requests it.  
+ 
+Please note: The process of applying for a GVA (certificate of conduct) can take several weeks. 
+ 
+For information on types of evidence, see Section 2.89 of the Public Procurement Act. 
+wetten.nl - Regeling - Aanbestedingswet 2012 - BWBR0032203 
+ 
+The evidence consists of:  
+1. Extract of Trade Register (no older than 6 months, dated from the registration date for the Tender) 
+2. ‘Certificate of Conduct for procurement’ (‘Gedragsverklaring Aanbesteden’ -no older than 2 years, dated 
+from the registration date for the Tender) 
+3. Tax statement (no older than 6 months, dated from the registration date for the Tender) 
+ 
+Please refer to eCertis 
+eCertis is the information system that helps you identify different certificates requested in procurement 
+procedures across the EU. 
+ 
+The Tendering Authority, to which a Tenderer submits data in order to prove that the exclusion grounds 
+referred to in Article 2.86 or Article 2.87 do not apply to the Tenderer, also accepts data and documents from 
+another Member State, from the country of origin of the Tenderer or from the country where the Tenderer is 
+established, that serve an equivalent purpose or that show that the exclusion ground does not apply to 
+Tenderer. 
+ 
+4.3  Suitability Requirements 
+The purpose of the Suitability Requirements is to assess whether the Tenderer is suitable to fulfil the Contract in the 
+opinion of the Tendering Authority.  
+ 
+By signing the annex ‘European Single Procurement Document’ (which uses the term ‘Selection Criteria’ to refer to the 
+Suitability Requirements), the Tenderer declares that he complies with the Suitability Requirements as specified in this 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 21 of 38 
+ 
+subsection of the Tender document. These Suitability Requirements are further specified in the subsequent paragraphs in 
+this section.  
+ 
+4.3.1 Financial and economic standing  
+By signing the ‘European Single Procurement Document’, the Tenderer declares: 
+a. That he possesses sufficient financial and economic capacity to fulfil the contractual obligations. 
+b. That the Tenderer is unaware of any possible claims against him that may compromise his organisation’s financial-
+economic capacity or continuity, and that no investment is required during the Contract period that may have a 
+similar compromising effect. 
+c. That the most recently issued auditor’s report (or, if applicable, a review report or compilation report) does not 
+include a ‘continuity section’ that expresses doubt concerning the viability of the organisation. 
+d. That the Tenderer has a sufficient level of professional and/or statutory liability insurance for the fulfilment of the 
+assignment and that in the event of the Contract being awarded to him, will remain sufficiently insured throughout 
+the duration of the assignment(s). 
+ 
+Evidence (do not submit together with the Tender – only submit it when requested to do so): 
+Proof of the economic operator’s economic and financial standing may, as a general rule, be furnished by one 
+or more of the following references: 
+a. appropriate statements from banks or, where appropriate, evidence of relevant professional risk 
+indemnity insurance; 
+b. the presentation of financial statements or extracts from the financial statements, where publication of 
+financial statements is required under the law of the country in which the economic operator is 
+established;  
+c. a statement of the undertaking’s overall turnover and, where appropriate, of turnover in the area covered 
+by the contract for a maximum of the last three financial years available, depending on the date on which 
+the undertaking was set up or the economic operator started trading, as far as the information on these 
+turnovers is available.  
+ 
+If the data of the Tenderer’s parent/holding company is used in relation to the aspect of financial-economic 
+capacity, then the Tenderer must provide a statement from the parent/holding company that specifies that the 
+parent/holding company unconditionally acts as a guarantor for the obligations to be undertaken by the 
+subsidiary company and any debts arising from the Contract incurred by the subsidiary company. The 
+statement by the parent/holding company must be signed by a legally authorised representative. 
+ 
+ 
+4.3.2 Technical qualifications (reference data) 
+The Tendering Authority has established the following core competences as minimum suitability requirements. These 
+requirements establish whether the Tenderer has experience with essential aspects of the assignment: 
+ 
+• Core competence 1 – Programme design and delivery 
+The Tenderer must demonstrate relevant professional experience in designing and delivering a comparable 
+programme in the field of quantum technology, involving at least ten (6) unique stakeholders and/or 
+organisations. This experience must include connecting Quantum technology providers, and End-users at a 
+national and/or international level.  
+ 
+• Core competence 2 – Knowledge and expertise UK quantum technology ecosystem 
+The Tenderer must demonstrate relevant professional experience in the UK quantum technology ecosystem, to 
+identify and involving relevant Quantum technology providers, End-users, research organisations and/or other 
+ecosystem stakeholders. 
+ 
+Reference assignments 
+To demonstrate compliance with these core competences, the Tenderer must provide one (1) reference assignment for 
+Core competence 1 and one (1) reference assignment for Core competence 2. The same reference assignment may be 
+used to demonstrate both core competences, provided that it meets all requirements applicable to each competence. 
+ 
+For Core competence 1, the reference assignment must describe the programme, its objectives, the activities performed, 
+the types and number of stakeholders involved, and the Tenderer's role in designing and delivering the programme. 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 22 of 38 
+ 
+ 
+For Core competence 2, the reference assignment must demonstrate relevant professional experience in the UK quantum 
+technology ecosystem. The reference assignment must describe the nature and scope of the professional engagement, the 
+relevant ecosystem stakeholders involved, and the quantum technology developments, applications and/or market 
+developments addressed. 
+ 
+The reference assignment(s) must contain sufficient detail to enable the Contracting Authority to verify compliance with 
+the applicable requirements. 
+ 
+Minimum requirements for reference assignments 
+By signing the European Single Procurement Document (ESPD), the Tenderer declares that the submitted reference 
+assignment(s) meet the following minimum requirements: 
+ 
+• The subject of each reference assignment must be relevant to, and sufficiently comparable with, the core 
+competence it is intended to demonstrate.  
+• The reference assignment(s) must have been executed or completed within the past three (3) years prior to the 
+closing date for the submission of Tenders. If the Tenderer uses an ongoing assignment, only results fully 
+achieved up to the submission deadline will be considered; projected or future results will not be taken into 
+account. 
+• The reference assignment(s) demonstrating Core competence 1 and Core competence 2 must have a total 
+combined contract value of at least € 200,000, excluding VAT. For the purpose of this requirement, only the value 
+attributable to services comparable to the scope of this procurement shall be counted. 
+• Assignments involving one or more subcontractors may only be used as reference assignments if the 
+subcontractor(s) in question will be actively involved in the execution of this Contract and the Tenderer will 
+demonstrably utilise their knowledge and experience during the performance of the assignment. 
+ 
+If required, the Contracting Authority reserves the right to check the accuracy and completeness of the references and to 
+contact one or more of the reference parties without the Tenderer’s involvement or permission. 
+ 
+Evidence (Submit together with the Tender): 
+ 
+You must use Annex 6 to testify that you comply with the core competences. For each core competence you 
+may use 1 reference assignment. The same reference assignment may be used to demonstrate both core 
+competences, provided that it meets all requirements applicable to each competence. The reference(s) must 
+be signed by the referee (the client in question). 
+ 
+The reference assignments must also demonstrate that they have a total value of at least € 200,000,- excluding 
+VAT.  
+ 
+If required, the Tendering Authority reserves the right to check the accuracy and completeness of the 
+references and to contact one or more of the reference parties without the Tenderer’s involvement or 
+permission. 
+ 
+4.4 Professional/trade register extract 
+The Tendering Authority expects the Tenderer to be authorised to practise his trade. For this reason, the Tendering 
+Authority reserves the right to ask the Tenderer to demonstrate that he is registered in the professional register or in the 
+trade register referred to in Annex XI of EU Directive 2014/24/EU in accordance with the regulations applicable in the 
+country in which he is established. 
+ 
+It is also vital that the signed documents included in the Tender have been signed by a legally authorised representative of 
+the Tenderer. For this reason, the Tendering Authority can also ask the Tenderer who is awarded the contract to 
+demonstrate the legal validity of the signature. 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 23 of 38 
+ 
+Evidence (do not submit together with the Tender – only submit when requested by the Tendering Authority). 
+ 
+In order to establish the legal validity of the signed statements, declarations and other evidence, it is vital that a 
+recent and up-to-date (max. six months old, counted from the time of submission of the Tender) extract from 
+the professional register or trade register is provided in compliance with the provisions stipulated in Section 
+2.98 of the Public Procurement Act. The extract must demonstrate the legal authorisation of the signatory. 
+ 
+If the signatory of the statements, declarations and other evidence is not featured on the extract, then 
+authorisation of the signatory must be provided by one of the parties featured on the extract, in the form of a 
+statement declaring that the signatory was authorised to legally bind the Tenderer at the time that he signed 
+the documents. 
+ 
+In the event that the Tender involves a collaboration (consortium), then every member of this collaboration 
+must provide the aforementioned evidence separately. 
+ 
+ 
+Tender for bilateral NL-UK quantum technology End-user engagement programme Page 24 of 38 
+ 
+5.  Award criteria and assessment 
+ 
+5.1  Introduction 
+ 
+This Section concerns the award criteria. Tenders will be assessed based on the award criteria specified below. The 
+Tenderer's response to these criteria must be included in the Tender and submitted to TenderNed. In its response, the 
+Tenderer must take into account the assignment description and requirements set out in Sections 2 and  3. 
+ 
+A maximum of 100 points can be obtained for the response to the qualitative award criteria. To ensure a minimum level of 
+quality, minimum quality thresholds apply to each qualitative award criterion. The division of points and the minimum 
+quality threshold is shown in the table below.  
+ 
+Paragraph 
+number 
+Award criteria relating to Maximum number of 
+points  
+Minimum quality 
+threshold 
+§ 5.2.1 Application of Quantum Technology expertise and 
+ecosystem access 
+30 18 
+§ 5.2.2 Programme design and development of Bilateral use 
+cases 
+30 18 
+§ 5.2.3 Programme organisation, implementation and 
+governance 
+20 12 
+§ 5.2.4  Programme monitoring, evaluation and 
+sustainability of outcomes 
+20 12 
+   Total 100  60 
+ 
+In this Tender the ‘weighted price per point’ will be used to assess the best price-quality ratio. The Tenderer with the 
+lowest weighted price per point, will be the Tenderer with the best price-quality ratio. To determine the lowest weighted 
+price per point, the offered maximum total price with a weight of 0.2 will be divided by your score for the qualitative award 
+criteria which will be weighted with 0.8. For more information about the formula and scoring please see paragraph 5.4 of 
+this Tender document.  
+ 
+5.1.1 Exclusion based on quality thresholds 
+Tenders that score below the minimum quality threshold on one or more of the qualitative criteria (§ 5.2.1 to § 5.2.4) will 
+be considered non-compliant. Such Tenders will be immediately excluded from further participation in this procurement 
+procedure, will not be evaluated further, and will be excluded from the final ranking. Consequently, they are ineligible for 
+the award of the Contract. 
+ 
+For the avoidance of doubt, non-compliant Tenders that fail to meet any of the minimum quality thresholds will be 
+excluded from the procedure prior to the evaluation of § 5.3 (Prices/rates). 
+ 
+5.2 Quality criteria 
+ 
+The Tenderer may submit a maximum of twenty (30) A4 pages in total for its responses to the four (4) qualitative award 
+criteria set out in Sections 5.2.1 to 5.2.4. The following maximum page limits apply to the individual award criteria: 
+• Section 5.2.1 – Application of Quantum Technology Expertise and Ecosystem Access: six (9) pages; 
+• Section 5.2.2 – Programme Design and Development of Bilateral Use Cases: six (9) pages; 
+• Section 5.2.3 – Programme Organisation, Implementation and Governance: four (6) pages; 
+• Section 5.2.4 – Programme Monitoring, Evaluation and Sustainability of Outcomes: four (6) pages. 
+ 
+The page limits apply separately to each aw
+
+=== Document: annex 3 draft  public service contract arvodi-2025 ===
+Annex 3 – DRAFT Public Service Contract (ARVODI 2025) relating to the NL-UK bilateral Quantum Technology 
+End-User Engagement Programme 
+ 
+ 
+Annex 3 – DRAFT Public Service Contract (ARVODI 2025) relating to the NL-UK 
+bilateral Quantum Technology End-User Engagement Programme 
+Contract number: [...] 
+ 
+ 
+The undersigned: 
+ 
+1. The State of the Netherlands, which has its seat in The Hague,  
+represented by the Minister of Economic Affairs and Climate Policy, 
+legally represented in this matter by 
+Ellen Jacobs, director Innovation and Entrepreneurship, of the Netherlands Enterprise 
+Agency,  
+hereinafter referred to as: the Contracting Authority, 
+ 
+and 
+ 
+2.  [Contractor’s full name and legal form], 
+which has its registered office in [...], 
+represented in this matter by 
+[signatory’s name],  
+hereinafter referred to as: the Contractor, 
+ 
+ 
+ 
+WHEREAS: 
+ 
+Organisation and procurement needs of the Contracting Authority 
+- The Contracting Authority is responsible for the management, implementation and 
+monitoring of the TechBridge programme, including the TechBridge Quantum 
+Technology United Kingdom track; 
+- In performing its duties the Contracting Authority needs to establish a bilateral 
+Quantum Technology End-User Engagement Programme;  
+- [Name of company] has sufficiently familiarised itself with what the Contracting 
+Authority wishes to achieve by means of the contract; 
+ 
+ 
+Course of the procurement procedure 
+- In connection with the above recitals, the Contracting Authority conducted an EU 
+contract award procedure according to the Public Procurement Act for the procurement 
+of a NL-UK bilateral quantum technology end-user engagement programme; 
+- the Contracting Authority awarded the contract to the Contractor on [date]; 
+ 
+ 
+AGREE AS FOLLOWS:  
+ 
+A number of terms in this Contract are written with initial capitals. These terms are defined in 
+article 1 of the General Government Terms and Conditions for Public Service Contracts 2025 
+(ARVODI 2025). In derogation therefrom or in addition thereto, the following terms are defined as 
+follows for the purposes of this Contract: 
+ 
+Tender Document: the Contracting Authority’s document dated [date], ref. …,; 
+ 
+Services: the work that the Contractor is to perform for the Contracting Authority. 
+ 
+Tender: the tender dated xxx, submitted by the Contractor on the basis of the Tender Document in 
+the context of the EU contract award procedure dated …. 
+ 
+ 
+ 
+ 
+ 
+ 
+Annex 3 – DRAFT Public Service Contract (ARVODI 2025) relating to the NL-UK bilateral Quantum Technology 
+End-User Engagement Programme 
+ 
+ 
+1. Subject of the Contract 
+ 
+1.1 The Contracting Authority engages the Contractor to perform Services as described in the 
+Contracting Authority’s Tender Document dated [date], reference [...] (Schedule ...)  and 
+the Contractor’s tender dated [date], reference [...] (Schedule ...). 
+ 
+1.2 This Contract is governed exclusively by the ARVODI 2025 (of which the Parties already 
+possess a copy), unless this Contract contains provisions to the contrary. Any general and 
+special terms and conditions of the Contractor do not apply. 
+ 
+1.3 The following documents are an integral part of this Contract. In the event of 
+inconsistencies, the document that is higher in the list takes precedence: 
+ 
+1. this document; 
+2. the Data Processing Agreement (Data Processing Agreement Schedule); 
+3. the Non-Disclosure Agreement; 
+4. the ARVODI 2025; 
+5. the Memorendum of Information dated [date]; 
+6. the Tender Document, dated [date] with Reference 202604115; 
+7. the Tender submitted by the Contractor to the Contracting Authority dated [date], 
+  reference [...].  
+ 
+1.4 Derogations from this Contract are binding only if this has been explicitly agreed in writing 
+or by email between the Parties.  
+Any agreements previously made by the Parties about the Services expire upon the signing 
+of this contract. 
+ 
+1.5 The Services will be delivered in the form of a final report. The final report will in any event 
+include the results achieved, the methods and techniques used to do so, and the 
+conclusions based on them. The final report must be submitted digitally.  
+ 
+1.6 A draft report will be submitted before the final report. The Parties will consult on the form 
+in which and the date on which the final report will be submitted. 
+ 
+1.7 The final report will state that the Contracting Authority owns the copyright. 
+ 
+ 
+2 Contract formation, timetable or duration 
+ 
+2.1 This Contract is formed when it has been signed by the last Party to sign it. 
+ 
+2.2  The Services will be performed in the period from 1 March 2027 until 1 June 2028 at the 
+latest, depending on the duration of the implementation phase, or as long as the results of 
+the Services have been received and accepted by the Contracting Authority.  
+ 
+The Services consists of the following phases:  
+• a three (3)-month preparation phase; 
+• a six (6)- to nine (9)-month programme implementation phase; and 
+• a three (3)-month reporting and evaluation phase. 
+ 
+The Contracting Authority may extend the Contract on the same terms and conditions for a 
+period of 3 additional months for the preparation phase. If the Contracting Authority uses 
+the extension option, the Contracting Authority will inform the Contractor in writing or by 
+email no later than two weeks before the end of the preparation phase.   
+ 
+If the Contracting Authority grants the extension of the preparation phase, the Contract will 
+have an expiration date of 1 September 2028, or as long as the results of the Services 
+have been received and accepted by the Contracting Authority. 
+ 
+The Contract continues until the Contracting Authority has accepted result of the Services. 
+ 
+3 Price and other financial provisions 
+ 
+Annex 3 – DRAFT Public Service Contract (ARVODI 2025) relating to the NL-UK bilateral Quantum Technology 
+End-User Engagement Programme 
+ 
+ 
+ 
+3.1 The Contractor will invoice retrospectively based on the actual number of hours worked  
+and costs incurred in the performance of the Contract.  
+ 
+The Contractor will charge a maximum amount of €[…] (excluding VAT) and guarantees 
+that this sum will not be exceeded. 
+ 
+3.2 If the Contractor does not charge VAT but some or all of the Services prove not to be 
+exempt from VAT, the Contractor cannot subsequently charge this VAT. 
+ 
+3.3 The price covers all Services to be performed by the Contractor under this Contract, plus 
+any materials needed for this purpose.  
+ 
+3.4 The agreed rates are fixed and invariable during the duration of this Contract. 
+ 
+3.5 The Contractor will invoice following the completion of each of the following phases: 
+• Preparation phase; 
+• Programme implementation phase; and 
+• Reporting and evaluation phase and delivery of Final report. 
+ 
+3.6 The Contractor will in any event include the order reference […] and the applicable 
+Organisation Identification Number (OIN) in the e-invoice. The Contractor will invoice in the 
+manner stipulated [in the financiële bijsluiter (financial instructions) OR on www.helpdesk-
+efactureren.nl]  
+ 
+OR 
+ 
+3.6 <OPTIONAL> Notwithstanding the provisions of article 15.1 of the ARVODI 2025 on 
+electronic invoicing, the Contractor will send the invoice/invoices to the Contracting 
+Authority on paper. The Contractor will send the invoice/invoices, quoting order reference 
+[...], to: 
+ 
+ Ministry of […] 
+ (Directorate-General for […]) 
+ […] Department 
+ Postbus […] [Den Haag] 
+ 
+3.7 The Contractor will claim expenses which are eligible for reimbursement under the 
+Contract, deducting the VAT it has paid on those expenses. The Contractor may charge the 
+applicable VAT rate on that net amount to the Contracting Authority. 
+ 
+3.8 Article 17 of the ARVODI 2025 (bank guarantee) does not apply. 
+ 
+ 
+4 Contacts  
+ 
+4.1 The contact for the Contracting Authority is [name and job title]. 
+ The contact for the Contractor is [name and job title]. 
+  
+4.2 The contacts will hold consultations on the performance and progress of the Contractor’s 
+work as frequently as the Contracting Authority demands and at least once per month. 
+  
+4.3  Notwithstanding article 8.2 of the ARVODI 2025, the contacts named cannot bind the 
+Parties. 
+ 
+5  Intellectual property rights 
+ 
+As provided in articles 23.1, 23.4 and 23.5 of the ARVODI 2025, the copyrights and 
+database rights that can be exercised in respect of the results of the Services are assigned 
+to the Contracting Authority.  
+ 
+ 
+ 
+Annex 3 – DRAFT Public Service Contract (ARVODI 2025) relating to the NL-UK bilateral Quantum Technology 
+End-User Engagement Programme 
+ 
+ 
+6  Integrity 
+ 
+ The Contractor declares that the Contracting Authority’s Staff have not been given and 
+are not being given any benefit with a view to being awarded the contract. 
+ 
+ 
+7 Other terms and conditions 
+ 
+7.1 If the duties of confidentiality that apply to the Contractor and its Staff pursuant to article 
+11 of the ARVODI 2025 are breached, a penalty of a maximum € 25,000, per breach, with 
+a maximum of the contract value, is payable by the Contractor to the Contracting Authority 
+(See Annex Non-Disclosure Agreement). 
+ 
+7.2 By way of addition to article 21 of the ARVODI 2025 on ending the Contract, the 
+Contracting Authority may cancel the Contract in writing or by email with immediate effect 
+without recourse to the courts and without being required to send any prior demand or 
+notice of default, in the following cases:  
+a.        if the Contractor has been convicted, by final and unappealable judgment, of 
+discrimination within the meaning of articles 137c to 137g and article 429 quater of the 
+Criminal Code; or  
+b.        if a member of the Contractor’s Staff has been convicted, by final and unappealable 
+judgment, of discrimination within the meaning of articles 137c to 137g and article 429 
+quater of the Criminal Code and that person is a member of the Contractor’s 
+administrative, management or supervisory board or has powers of representation, decision 
+or control therein. 
+            
+In the cases set out under (a) and (b) the right to cancellation expires three years after the 
+judgment becomes final and unappealable. 
+ 
+7.3 The Parties agree, as the occasion arises, to exclude application of the deemed employment 
+relationship of homeworkers or persons treated as such as referred to in articles 2b and 2c 
+of the Salaries Tax Implementation Decree 1965 and articles 1 and 5 of the Working 
+Relationship (Designation as Employment) Decree (Decree of 24 December 1986, Bulletin 
+of Acts and Decrees 1986, no. 655).  
+ 
+ 
+ 
+ 
+ 
+The Hague, [date]     [place], [date] 
+ 
+ 
+For the Minister Economic Affairs and Climate Policy,    [Contractor’s name] 
+legally represented in this matter by 
+Ellen Jacobs, director Innovation and Entrepreneurship,  
+of the Netherlands Enterprise Agency, 
+on behalf of,    
+            
+ 
+ 
+ 
+[signatory’s position] 
+Team management procurement office              [signatory’s name and position] 
+ 
+Schedule(s):    
+ - Data Processing Agreement (ARVODI 2025) (if applicable)] 
+ - Non-Disclosure Agreement   
+ - Tender
+
+=== Document: annex 3a draft data processing agreement ===
+Vertrouwelijk 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data processing agreement 
+ 
+ 
+Netherlands Enterprise Agency (RVO)-directorate Innovation and  
+Entrepreneurship (I&O)- International Innovation & Cooperation 
+Department - Team IRIS marktgerichte innovatie 
+/ 
+[name Processor/Contractor] 
+ 
+ 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 1 of 12 
+ 
+Vertrouwelijk 
+ 
+Annex 3a – Draft Data processing agreement ARVODI-2025 
+Contract number: 202604115 
+ 
+ 
+The undersigned: 
+ 
+1. The State of the Netherlands, whose registered office is in The Hague,  
+hereby represented by the Minister of Economic Affairs and Climate Policy, 
+on behalf of these, 
+Ellen Jacobs, Director Innovation and Entrepreneurship, the Netherlands Enterprise Agency,  
+hereinafter referred to as: Client, 
+ 
+and 
+ 
+2. [full name and legal form of the Contractor], 
+(statutory) with its registered office in [...], 
+represented by 
+[name of signatory] 
+hereinafter referred to as: Contractor, 
+ 
+ 
+ 
+WHEREAS: 
+ 
+• insofar as the Contractor Processes Personal Data on behalf of the Client in the context of the 
+Agreement, the Client qualifies as the Controller for the Processing of Personal Data and the 
+Contractor as the Processor; 
+• insofar as an organization contracted by the Contractor Processes Personal Data on behalf of 
+the Client in the context of the Agreement and the Contractor does not Processes Personal 
+Data on behalf of the Client in the context of the Agreement, the Client qualifies as the 
+Controller for the Processing of Personal Data and the organization contracted by Contractor as 
+the Processor, in which case the Contractor guarantees and is responsible to the Client for 
+ensuring that the Processor complies with the provisions below and from this point onwards in 
+the Data processing agreement for Contractor the Processor will be read; 
+• The parties in this Data Processing Agreement, as referred to in Article 28, third paragraph, of 
+the Regulation, wish to record their agreements about the Processing of Personal Data by the 
+Contractor. 
+ 
+ 
+ 
+AGREE:  
+Article 1. Concepts 
+In this Data Processing Agreement, a number of terms are used with an initial capital letter. These 
+terms have the meaning given to them in the ARVODI-2025 or the Regulation, on the 
+understanding that a number of terms are focused on the Data Processing Agreement. Thus, and in 
+addition thereto, the following terms, regardless of whether they are used in the plural or singular, 
+or as a verb or noun, are understood in this Data Processing Agreement to mean: 
+  
+ 
+1.1 ARVODI-2025: General Government Terms and Conditions for the Granting of Assignments 
+to Perform Services 2025. 
+ 
+1.2  Person concerned: the person to whom Personal Data relates. 
+ 
+1.3 EEA: European Economic Area, i.e. all EU countries plus Liechtenstein, Norway and Iceland. 
+ 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 2 of 12 
+ 
+Vertrouwelijk 
+1.4 Personal Data Breach: a breach of security that accidentally or unlawfully leads to the 
+destruction, loss, alteration, unauthorized disclosure of, or unauthorized access to, data 
+transmitted, stored or otherwise processed.  
+ 
+1.5  Recipient: a natural or legal person, public authority, agency or other body, whether a third 
+party or not, to whom the Personal Data are disclosed. However, public authorities that 
+may receive Personal Data in the context of a particular investigation in accordance with 
+Union or Member State law do not qualify as Recipients; the Processing of such data by 
+those public authorities is in accordance with the data protection rules applicable to the 
+respective Processing purpose. 
+ 
+1.6 Agreement: the agreement between the Client and the Contractor named ‘NL-UK bilateral 
+quantum technology end-user engagement programme’ of [date], with reference 
+202604115. 
+ 
+1.7  Personal data: all information about an identified or identifiable natural person that the 
+Contractor Processes on behalf of the Client in the context of the Agreement.  
+ 
+1.8 Supervisory authority: an independent public authority established by a Member State 
+pursuant to Article 51 of the Regulation. 
+ 
+1.9 Regulation: Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 
+April 2016 on the protection of natural persons with regard to the processing of personal 
+data and on the free movement of such data, and repealing Directive 95/46/EC (General 
+Data Protection Regulation). 
+ 
+1.10 Processor: a natural or legal person, public authority, agency or other body which 
+Processes Personal Data on behalf of the Controller. 
+  
+1.11 Data processing agreement: this Agreement including recitals and its appendices. 
+ 
+1.12 Processing: any operation or set of operations carried out under the Agreement on Personal 
+Data, or a set of Personal Data, whether or not by automated means, such as collection, 
+recording, organisation, structuring, storage, adaptation or alteration, retrieval, 
+consultation, use, disclosure by transmission, dissemination or otherwise making available, 
+alignment or combination,  blocking, erasing or destroying data. 
+ 
+1.13 Data controller: a natural or legal person, public authority, agency or other body which, 
+alone or jointly with others, determines the purposes and means of the Processing of 
+Personal Data; where the purposes and means of such Processing are determined by Union 
+or Member State law, the Controller may be identified or the criteria for its designation. 
+ 
+Article 2. Object of this Data Processing Agreement  
+2.1 This Data Processing Agreement regulates the Processing by the Contractor in the context 
+of the Agreement and is inextricably linked to the Agreement.  
+ 
+2.2 The nature and purpose of the Processing, the type of Personal Data and the categories of 
+Personal Data, Data Subjects and Recipients are described in Appendix 1.  
+ 
+2.3 The Contractor guarantees the application of appropriate technical and organizational 
+measures to ensure that the Processing meets the requirements of the Regulation and the 
+protection of the rights of the Data Subject is guaranteed. 
+ 
+2.4 The Contractor guarantees to comply with the requirements of the applicable laws and 
+regulations regarding the Processing. 
+ 
+Article 3. Entry into force and duration 
+3.1 This Data Processing Agreement enters into force at the time it is signed by the Parties. 
+ 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 3 of 12 
+ 
+Vertrouwelijk 
+3.2  This Data Processing Agreement ends after the Contractor has erased and returned all 
+Personal Data and has deleted existing copies with due observance of Article 10 of this 
+Data Processing Agreement. 
+ 
+3.3 This Data Processing Agreement cannot be terminated prematurely.  
+ 
+Article 4. Scope of processing authority of the Contractor  
+4.1 The Contractor Processes the Personal Data exclusively on behalf of and on the basis of 
+written instructions from the Client, unless a statutory provision applicable to the 
+Contractor obliges the Contractor to Process. In that case, the Contractor will notify the 
+Client of that legal provision prior to the Processing, unless that legal provision prohibits 
+this notification for important reasons of public interest.  
+  
+4.2  The Contractor has no control over the purpose of and the means of the Processing as 
+referred to in the Regulation.  
+ 
+Article 5. Security of the Processing  
+5.1 Without prejudice to Article 2.3 of this Data Processing Agreement, the Contractor shall 
+take the technical and organisational security measures as described in Appendix 2. 
+ 
+5.2 The parties acknowledge that ensuring an appropriate level of security may constantly force 
+additional security measures to be taken. The Contractor guarantees a level of security 
+appropriate to the risk. 
+ 
+5.3 Insofar as the Client expressly requests this in writing, the Contractor will take additional 
+measures with a view to the security of the Personal Data.  
+ 
+5.4 The Contractor shall not Process Personal Data outside the EEA, unless it has obtained 
+explicit written permission from the Client, if necessary accompanied by further conditions, 
+and subject to deviating legal obligations.  
+ 
+5.5 The Contractor will inform the Client without unreasonable delay as soon as it has become 
+aware of unlawful Processing of Personal Data or fails to comply with (the compliance with) 
+technical and organisational security measures as referred to in the first and second 
+paragraphs.  
+ 
+5.6 The Contractor shall assist the Client in ensuring compliance with the obligations pursuant 
+to Articles 32 to 36 of the Regulation.  
+ 
+Article 6. Confidentiality by Contractor Personnel 
+6.1 The Personal Data are of a confidential nature as referred to in Article 11.1 of the ARVODI-
+2025.  
+ 
+6.2 The Contractor guarantees that its Personnel have undertaken to observe confidentiality as 
+referred to in Article 11.2 of the ARVODI-2025.   
+ 
+Article 7. Sub-processor 
+If, with due observance of the provisions of Article 6 of the ARVODI-2025, the Contractor engages 
+another Processor to perform processing activities on behalf of the Client, the same data protection 
+obligations shall be imposed on this other Processor by means of an agreement as those included 
+in this Processing Agreement.  
+ 
+Article 8. Assistance due to rights of the Data Subject 
+8.1 To the extent possible and taking into account the nature of the Processing by means of 
+appropriate technical and organisational measures, the Contractor shall assist the Client in 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 4 of 12 
+ 
+Vertrouwelijk 
+fulfilling its duty to respond to requests for the exercise of the rights of the Data Subject as 
+laid down in Chapter III of the Regulation.  
+ 
+8.2 The parties each bear the costs they themselves incur in connection with the first 
+paragraph. 
+ 
+8.3 The Contractor will send a request from a Data Subject to the Client as soon as possible. 
+ 
+Article 9. Personal Data Breach 
+9.1  The Contractor will inform the Client without unreasonable delay as soon as it has become 
+aware of a Personal Data Breach, in accordance with the agreements as laid down in 
+Appendix 3.  
+ 
+9.2 The Contractor will also inform the Client about developments regarding the Personal Data 
+Breach after a notification pursuant to the first paragraph.  
+ 
+9.3 The parties shall each bear the costs incurred by themselves in connection with the 
+Personal Data Breach. 
+ 
+Article 10. Return or delete Personal Data 
+10.1  After the end of the Agreement, or as soon as agreed, the Contractor will ensure that, at 
+the Client's choice, it deletes or returns all Personal Data to the Client and deletes existing 
+copies, unless storage of the Personal Data is required by law.  
+ 
+10.2 The parties may agree on retention periods for individual or categories of Personal Data. 
+After the agreed retention period has expired, the Contractor will ensure the deletion or 
+return and the removal of copies of the Personal Data in question, unless the storage of 
+this Personal Data is required by law. 
+ 
+10.3 Contractor deletes the Personal Data within 4 weeks after the end of the Agreement, or as 
+soon as agreed, failing which the Contractor will owe a penalty of € 500 per day, with a 
+maximum of the project value. Payment of the fine does not affect the obligations under 
+Article 10 and the Contractor's obligation to compensate the damage resulting from the 
+violation. 
+ 
+Article 11. Information obligation and audit 
+11.1 The Contractor will make all information available that is necessary to demonstrate that the 
+obligations under this Data Processing Agreement have been and will be fulfilled.  
+ 
+11.2 The Client may carry out an audit of the processing activities covered by this Data 
+Processing Agreement (or have it carried out) if concrete circumstances give cause to do 
+so. The Contractor will fully cooperate with audits, including audits of Contractor Personnel, 
+unless this cannot reasonably be expected of it. 
+ 
+11.3 The Contractor will immediately notify the Client if, in its opinion, an instruction from the 
+Client in the context of Article 11, first and/or second paragraph of this Processing 
+Agreement, constitutes a violation of a statutory provision on data protection. 
+ 
+11.4 The parties themselves bear the costs they incur in connection with the provision of 
+information and audits referred to in this article, including the costs of third parties 
+engaged by them. 
+ 
+11.5 The Client is at all times entitled to propose further measures in response to the 
+information obtained on the basis of this article. The Contractor is obliged to implement 
+these measures in a reasonable manner. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 5 of 12 
+ 
+Vertrouwelijk 
+The Hague, [date]                         [Location], [date] 
+ 
+ 
+FOR THE MINISTER/STATE SECRETARY FOR [CONTRACTOR/PARTY 2 AT 
+OF ECONOMIC AFFAIRS AND CLIMATE POLICY  ”THE UNDERSIGNED”], 
+on behalf of and commissioned by these 
+Netherlands Enterprise Agency 
+Directorate Innovation and Entrepreneurship 
+Ellen Jacobs, director Innovation and Entrepreneurship 
+     
+on behalf of these, 
+ 
+ 
+ 
+ 
+ 
+E. Zandt, signatory’s name   
+Team manager IUC EZK/LVVN     signatory’s position 
+      
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 6 of 12 
+ 
+Vertrouwelijk 
+Appendix 1. The Processing of Personal Data 
+ 
+In any case, this Annex shall specify: 
+ 
+To be completed by the Client (The Controller) 
+Name of Controller including contact details The Minister of Economic Affairs and Climate 
+Policy, on behalf of these the Interim Director-
+General of the Netherlands Enterprise Agency 
+(RVO): 
+Mr. G.J.C.M. Bakker 
+PO Box 93144, 2509 AC The Hague 
+Contact details of the Controller's representative Directorate Innovation and Entrepreneurship 
+Ellen Jacobs, director Innovation and 
+Entrepreneurship 
+PO Box 93144, 2509 AC The Hague 
+Contact details DPO of the Controller Data Protection Officer of the Ministry of 
+Economic Affairs and Climate Policy 
+Bureau Bestuursraad 
+PO Box 20401 
+2500 EK The Hague 
+ 
+PbFG@minezk.nl 
+The subject/nature and purpose of the Processing Description of the processing activity: The 
+processing activities include collecting, receiving, 
+accessing, consulting, recording, storing, 
+updating and, where necessary, sharing personal 
+data with authorised Contractor employees and, 
+subject to Article 7, subcontractors, consultants 
+and professional advisers who have a legitimate 
+need to access such information for the 
+performance of the Contract and/or the execution 
+the Programme. Personal data may also be 
+deleted in accordance with Article 10.  
+ 
+Purpose:  
+1. Designing and delivering a coherent 
+bilateral Netherlands-UK Quantum 
+Technology End-User Engagement 
+Programme (referred to as the 
+“Programme”) tailored to the needs, 
+capabilities and potential application 
+opportunities of the participating 
+organisations; 
+2. Identifying and communicating with 
+relevant individuals; 
+3. Providing the agreed services and 
+managing the related business 
+relationships. 
+ 
+ 
+ 
+The kinds (regular, sensitive, special, criminal, 
+legal identification number), categories and types 
+of Personal Data 
+ 
+Regular personal data: 
+• Name (first name, last name, prefix, initials) 
+• Nationality  
+• Signature (of authorized signatories on 
+requested documents in the context of the 
+Programme) 
+• Work-related details (job title and position, 
+department, team, business email address, 
+business phone number and website) 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 7 of 12 
+ 
+Vertrouwelijk 
+• Communication data (email correspondence, 
+chat messages, telephone notes, enquiries 
+and complaints, questionnaires). 
+Description of categories Data subjects - RVO employees/Client; 
+- Employees of Netherlands Innovation 
+Network; 
+- Representatives of participating organisations 
+(Quantum technology providers and End-users 
+participating in the Programme); 
+- Representatives of Quantum Technology 
+ecosystem stakeholders involved in the 
+Programme. 
+ 
+Description of (categories of) recipients of 
+Personal Data 
+- RVO employees involved in the execution of 
+the Programme; 
+- Participating (NL and UK) organisations in the 
+Programme, limited to the business contact 
+details necessary for the Programme. 
+ 
+ 
+Location Processing Personal Data Netherlands and/or United Kingdom – To be 
+confirmed once Processor is known 
+ 
+ 
+To be completed by the Contractor (the Processor) 
+Name Processor including contact details  
+Contact details of Processor representative  
+Contact details DPO of the Processor  
+Will the data be transferred to one or more countries 
+outside the EEA? 
+ 
+ 
+ 
+Sub-processor (s) 
+Name and contact details of sub-processor  
+Trade register number of sub-processor  
+The subject/nature and purpose of the Processing  
+The type of Personal Data  
+Description of categories of Personal Data  
+Description of categories Data subjects  
+Description of categories Recipients of Personal Data  
+Location Processing Personal Data  
+ 
+The information in the controller's records, obligatory under article 30 of the Regulation, can be 
+used to complete this schedule.  
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 8 of 12 
+ 
+Vertrouwelijk 
+Appendix 2 Appropriate technical and organisational measures  
+ 
+• Within the national government, the Government Information Security Baseline (BIO) serves as 
+the basis for the organization of information security. 
+• The Contractor's security must meet at least the same requirements as the BIO prescribes for 
+the following components: BBN-2. 
+• The Government Information Security Baseline (BIO) and BBN-2 may be replaced by ISO-27001. 
+• The Contractor implements additional measures based on the risk of the Processing, which 
+have been determined, for example, as a result of a Data Protection Impact Assessment 
+(DPIA). An overview of these measures is included below. 
+ 
+ 
+To be completed by the Contractor: <To be completed if the Contractor is known> 
+Processor 
+certificates 
+Organizational 
+unit/service to which 
+the certificate relates 
+Certificate validity 
+period 
+Statement of 
+Applicability 
+    
+    
+ 
+Other qualifications: 
+ 
+ 
+Additional security Requirements, to be completed by the Client: 
+<Optional, only applicable if there is a (new/extension) SaaS application> 
+ 
+The requirements, as stated in the Cloud Policy of the Netherlands Enterprise Agency (RVO), 
+apply: 
+ 
+1. The supplier has a valid ISO-27001 or equal certification and the entire lifecycle of the 
+cloud application falls within the scope of this certification. 
+2. There are agreements on how data and/or software will be transferred in the event of 
+termination of the agreement and what obligations the supplier has in this regard (exit 
+strategy). 
+3. The supplier undertakes to report security incidents relevant to the services provided to 
+RVO directly to the RVO Security Office (rvoinformatiebeveiliging@rvo.nl) within 4 hours of 
+discovery, stating the client within RVO. 
+4. The supplier undertakes to resolve any security issues identified with regard to the public 
+cloud application they supply. To this end, the supplier reports to RVO within 48 hours the 
+period within which the solution has been realized. 
+5. The supplier undertakes to cooperate with audits in the field of information security and 
+privacy initiated by the client. 
+6. The supplier undertakes to provide insight into which other parties are involved in the 
+implementation of the agreement. Changes in the parties involved are communicated in 
+writing to the client within RVO and to the ‘RVO IMP Service Desk’. 
+7. There are agreements in place how the supplier passes on data to third parties within the 
+contractual purpose of the client (e.g. backups, log files, telemetry, etc.). Explicit 
+permission from the client is required for the transfer of data within the contractual 
+purpose limitation to processors outside the EU/EEA area. 
+8. There are agreements on how the supplier participates in the crisis organization set up by 
+RVO. 
+ 
+If the explicit risk analysis shows that availability (B), integrity (I) or confidentiality (V) results 
+in a score of medium or higher, the following additional requirements apply: 
+ 
+9. The supplier can demonstrate that ISO-27017 is complied with. 
+10. The supplier applies encryption to the data. Encryption is used for data-in-rest, data-in-use 
+and data-in-transit. Explicit agreements have been made with the supplier about 
+management of the encryption keys. 
+11. An SLA must be concluded with the supplier with periodic reporting (frequency depends on 
+risk profile). The SLA reporting must at least pay attention to the following points: 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 9 of 12 
+ 
+Vertrouwelijk 
+a) (serious) security incidents and their handling 
+b) security scans performed (pentest, vulnerability scan, etc.) 
+c) changes in third parties involved in the provision of services 
+ 
+This can be supplemented with the following topics: 
+d) backups made and verification of these backups 
+e) examination of log files and results from them 
+f) use of diagnostic data and logs by third parties. 
+ 
+If there is a cloud application with which personal data is processed, the following additional 
+requirement applies: 
+ 
+12. The supplier can demonstrate that it complies with ISO-27018. 
+ 
+ 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 10 of 12 
+ 
+Vertrouwelijk 
+ 
+Appendix 3: Arrangements on Breaches involving Personal Data 
+ 
+Background 
+The data breach reporting obligation has been in force since 1 January 2016. This reporting 
+obligation requires organizations (both businesses and government agencies) to report any serious 
+data breach to the Dutch Data Protection Authority (Autoriteit Persoonsgegevens) without delay. 
+Under specific circumstances, they are obliged to report the data breach to the Data Subjects (the 
+individuals whose Personal Data are involved in the breach) as well. 
+ 
+As the Contractor will be processing Personal Data within the framework of performing the 
+agreement, the Contractor is obliged to report a breach involving personal data to the Client as 
+soon as it is discovered, without unreasonable delay (Article 33(2) of the GDPR).  
+ 
+Cooperation  
+The Data Breach Response Team (DRT) coordinates the handling of the data breach for the 
+Ministry of Economic Affairs and Climate Policy as well as the reporting thereof to the Dutch Data 
+Protection Authority and – where necessary – the Data Subjects. The Contractor must cooperate 
+fully by providing the DRT with all the requested information. 
+  
+Among other things, the Client will request the following information: 
+ 
+• details of its organisation (name of organisation, address, postal code, place of business, 
+professional register or trade register registration); 
+• details of the person reporting the breach (name, position, email address, telephone 
+number(s)); 
+• details of the data breach (short summary of the incident in which there was a Breach of 
+the security of Personal Data, the minimum and maximum number of Data Subjects to 
+whom the Breach of the Personal Data pertains, a description of the group of Data Subjects 
+to whom the Breach pertains, the moment that the Breach took place (exact date or 
+period), the moment the breach was discovered); 
+• information on the nature of the Breach (reading, copying, alteration, deletion, destruction, 
+theft); 
+• type of Personal Data (address details, telephone numbers, email addresses or other 
+addresses for electronic communication, access or identification details, financial details, 
+citizen service number, passport or copies of other identity documents, gender, data of 
+birth and/or age, special personal data such as ethnicity, political views, ideological beliefs, 
+trade union membership, genetic details, biometric identification, health, sexual life and 
+criminal details); 
+• technical and organisational measures which have been taken to deal with the data breach 
+and prevent further Breaches; 
+• technical security measures (whether the Personal Data were partially or fully encrypted, 
+hashed or otherwise rendered incomprehensible or inaccessible to unauthorised persons at 
+the time of the data breach and how the Personal Data were rendered incomprehensible or 
+inaccessible). 
+ 
+Even if not all of the above information is available yet, the Client’s contact person for data 
+breaches must be contacted without delay.  
+ 
+Examples of data breaches: 
+ 
+• loss or theft of a laptop, smartphone, flash drive, and so on, also if it concerns encrypted 
+data; 
+• accidental publication of Personal Data. 
+• sending an email with names in the CC rather than in the BCC if the addressees have 
+nothing to do with each other, or sending an email to the wrong address; 
+• being the victim of a phishing email or hack; 
+• illegal transfer of usernames/login codes or having access to files which you are not (or no 
+longer) authorised to access; 
+• destruction of a data base containing Personal Data as a result of human error, without the 
+presence of a back-up. 
+ 
+ 
+ 
+Data processing agreement International Innovation Cooperation department – team IRIS marktgerichte 
+innovatie / [name Processor] Page 11 of 12 
+ 
+Vertrouwelijk 
+ 
+ 
+To be completed by the Contractor: 
+ 
+Contact details for data breaches: 
+E:  
+T:  
+Availability:    
+ 
+To be completed by the Client: 
+ 
+Contact details for data breaches 
+E: rvoinformatiebeveiliging@rvo.nl 
+Availability: Monday to Friday from 07:30 to 17:00 CET
+
+=== Document: annex 3b non disclosure agreement ===
+Annex 3b Non-Disclosure Agreement 1 
+Annex 3b Non-disclosure agreement 
+IUC reference: 202604115 
+ 
+ 
+The undersigned: 
+ 
+1. The State of the Netherlands, whose seat is established in The Hague, 
+legally represented in this matter by the Minister of Economic Affairs and Climate Policy, 
+on whose behalf, 
+Ellen Jacobs, director Innovation and Entrepreneurship, of the Netherlands Enterprise Agency,   
+hereinafter referred to as: the Contracting Authority, 
+ 
+and 
+ 
+2. [full name and legal form of contractor], 
+having its [registered] office in …, 
+legally represented in this matter by 
+… (and …) [name of signatory] 
+hereinafter referred to as: the Contractor, 
+ 
+ 
+WHEREAS: 
+ 
+- The Contracting Authority intends to award the Contract with reference 202604115 for the 
+design, preparation, delivery, reporting and evaluation of the Netherlands–UK Quantum 
+Technology End-User Engagement Programme under the TechBridge programme (the 
+“Programme”); 
+ 
+- The information disclosed or made available in connection with the Programme may be highly 
+sensitive, including technical, commercial, scientific and other confidential information relating 
+to the Contracting Authority, Participating Organisations and other stakeholders. The 
+Contracting Authority therefore requires the Contractor to enter into this Non-Disclosure 
+Agreement; 
+ 
+- The purpose of this Agreement is to ensure that Confidential Information disclosed or made 
+available to the Contractor in connection with the Programme is handled securely, kept 
+confidential and used solely for the purposes of performing the Contract; 
+ 
+- This Agreement applies in addition to the confidentiality, information security and data 
+protection obligations set out in the Contract. In the event of any inconsistency, the Parties 
+shall apply the provisions of the Contract and this Agreement in accordance with the applicable 
+order of precedence established in the Contract. 
+ 
+ 
+THE PARTIES AGREE AS FOLLOWS: 
+ 
+Article 1. Confidentiality 
+1.1. The Contractor shall treat all Confidential Information as strictly confidential and shall 
+comply with the obligations set out in this Agreement in respect of all Confidential 
+Information received, obtained or accessed in connection with the Programme. 
+ 
+1.2  The Contractor shall store and handle Confidential Information securely and implement 
+appropriate technical and organisational measures to prevent unauthorised access, loss, 
+alteration, use or disclosure, whether the information is stored physically or electronically. 
+ 
+1.3 The Contractor shall: 
+- use Confidential Information solely for the performance of the Contract and the delivery 
+of the Programme; 
+- not disclose Confidential Information to any third party except as permitted under this 
+Agreement; 
+- protect Confidential Information against unauthorised access, loss, alteration, use or 
+disclosure; 
+Annex 3b Non-Disclosure Agreement 2 
+- limit access to Confidential Information to persons authorised under Article 3 who 
+require access for the performance of the Contract and the Programme; and 
+- notify the Contracting Authority without undue delay upon becoming aware of any 
+actual or reasonably suspected unauthorised access, use, loss or disclosure of 
+Confidential Information, provide relevant information about the incident and 
+reasonably cooperate in containing and mitigating its effects. 
+ 
+ 
+Article 2. Definition and scope of Confidential Information 
+2.1  The Contractor acknowledges that, in connection with the Programme, it may receive, 
+obtain or access Confidential Information belonging to or relating to the Contracting 
+Authority, Participating Organisations, research organisations, quantum technology 
+providers, end-users and other stakeholders involved in the Programme. 
+ 
+2.2 “Confidential Information” means any non-public information disclosed or made available, 
+directly or indirectly, to the Contractor, or accessed by the Contractor, in connection with 
+the Programme, whether before, on or after the date of this Agreement and whether in 
+written, oral, electronic, visual or any other form. 
+ 
+2.3 Confidential Information includes, without limitation: 
+- information concerning participating organisations, quantum technology providers, end-
+users, research organisations and other stakeholders; 
+- technical information, research results, inventions, designs, algorithms, software, 
+source code, prototypes, experimental results, test data and technical documentation; 
+- business plans, commercial strategies, pricing information, financial information, 
+intellectual property, trade secrets and commercially sensitive information; 
+- potential applications of quantum technology, use cases, feasibility assessments, 
+project proposals and business opportunities; 
+- information relating to research infrastructure, test facilities, access arrangements and 
+technical capabilities; 
+- personal data and other protected information, to the extent disclosed in connection 
+with the Programme; and 
+- notes, analyses, reports, summaries and other materials derived from or reflecting such 
+information. 
+ 
+2.4 Information shall be treated as Confidential Information where its confidential nature is 
+apparent from its content, the circumstances of disclosure or the context in which it is 
+made available. Information need not be marked or otherwise identified as confidential. 
+ 
+2.5 Confidential Information may belong to or relate to the Contracting Authority, Participating 
+Organisations, third parties or other stakeholders involved in the Programme. 
+ 
+ 
+Article 3. Authorised access and personnel 
+3.1 The Contractor shall limit access to Confidential Information to its employees, 
+subcontractors, consultants and professional advisers who have a legitimate need to access 
+such information for the performance of the Contract and the Programme. 
+ 
+3.2. Before granting access, the Contractor shall ensure that such persons are bound by 
+confidentiality obligations under contract, law or professional rules that provide a level of 
+protection at least equivalent to that required under this Agreement. 
+ 
+3.3 The Contractor shall remain responsible for ensuring compliance with this Agreement by 
+persons to whom it discloses Confidential Information or grants access to it, to the extent 
+permitted by applicable law. 
+ 
+ 
+Article 4. Confidentiality Obligations and Duration 
+4.1 The Contractor shall keep all Confidential Information strictly confidential and shall not 
+disclose, communicate, make available or otherwise provide such information to any third 
+party, except where:  
+- the Contractor has obtained the prior written consent of the Contracting Authority or, 
+where the Confidential Information belongs to or relates to a Participating Organisation 
+Annex 3b Non-Disclosure Agreement 3 
+or other stakeholder, the prior written consent of that organisation or stakeholder, 
+provided that the person or entity giving such consent is duly authorised to do so in 
+respect of the relevant Confidential Information; 
+- disclosure is required by applicable law or a binding order of a competent court or 
+authority, provided that, to the extent legally permitted, the Contractor gives the 
+Contracting Authority prior written notice of such disclosure and limits the disclosure to 
+the information strictly required to be disclosed; or 
+- the Contractor can demonstrate that the relevant Confidential Information was lawfully 
+in the public domain before it was received, obtained or accessed by the Contractor, or 
+subsequently enters the public domain through no act or omission of the Contractor or 
+any person for whose conduct the Contractor is responsible under this Agreement. 
+ 
+4.2 The confidentiality obligations set out in this Article shall survive the expiry or termination 
+of the Contract and this Agreement and shall continue indefinitely, unless otherwise agreed 
+in writing by the Parties or to the extent that an exception under Article 4.1 applies. 
+ 
+ 
+Article 5. Permitted use of Confidential Information 
+5.1 The Contractor shall use Confidential Information solely to perform the Contract and deliver 
+the Programme. The Contractor shall not exploit, commercially use or otherwise use 
+Confidential Information for its own benefit or for the benefit of any third party, except with 
+the prior written consent of the Contracting Authority and, where the information belongs 
+to or relates to a Participating Organisation or other stakeholder, the prior written consent 
+of the person or entity duly authorised to approve such use.  
+ 
+5.2 Nothing in this Agreement shall be interpreted as granting the Contractor any ownership 
+rights, licence or other intellectual property rights in or to the Confidential Information, 
+except for the limited right to use such information to the extent necessary to perform the 
+Contract and deliver the Programme. 
+ 
+ 
+Article 6. Return and Destruction of Confidential Information 
+6.1 Upon request by the Contracting Authority, or upon expiry or termination of the Contract or 
+this Agreement, the Contractor shall promptly return or securely destroy all Confidential 
+Information in its possession or control, including copies and materials derived from such 
+information, unless retention is required by applicable law. 
+ 
+6.2 Upon request, the Contractor shall confirm in writing that it has complied with this 
+obligation. Any Confidential Information retained pursuant to a legal obligation shall remain 
+subject to the confidentiality obligations set out in this Agreement and shall not be used for 
+any other purpose. 
+ 
+6.3 Confidential Information contained in routine backup systems need not be immediately 
+deleted where deletion is not reasonably practicable, provided that such information is not 
+accessed or restored except where necessary for disaster recovery, system integrity or 
+compliance with applicable law, remains subject to the confidentiality obligations under this 
+Agreement and is securely deleted in accordance with the Contractor's ordinary backup 
+retention cycle. 
+ 
+ 
+Article 7. Contractual penalty and compensation 
+7.1 In the event of any breach of this Agreement attributable to the Contractor, the Contractor 
+shall be liable to pay the Contracting Authority a contractual penalty of € 25,000 per 
+breach, with a maximum of the contract value, without the need for the Contracting 
+Authority to prove actual damage. 
+ 
+7.2  In determining the number of breaches, the nature of the relevant acts or omissions and 
+the circumstances of the incident shall be taken into account. Multiple disclosures arising 
+from the same underlying incident shall not automatically constitute separate breaches. 
+ 
+7.3  The Contracting Authority may, at its discretion and taking into account the nature, 
+severity and consequences of the breach, as well as any remedial action taken by the 
+Contractor, agree in writing to impose a reduced penalty, a conditional penalty or another 
+appropriate remedial arrangement. 
+Annex 3b Non-Disclosure Agreement 4 
+ 
+7.4  Any decision by the Contracting Authority under Article 7.3 shall be made on a case-by-
+case basis and shall not constitute a waiver of its rights in respect of any other breach or 
+future breach of this Agreement. 
+ 
+7.5  Payment of a contractual penalty shall not release the Contractor from its obligations under 
+this Agreement or prevent the Contracting Authority from seeking appropriate measures to 
+stop, contain or remedy the breach. 
+ 
+7.6  To the extent permitted by applicable law, the Contracting Authority may claim 
+compensation for damage exceeding the amount of the contractual penalty. Any 
+contractual penalty paid in respect of the same damage shall be taken into account when 
+determining the remaining compensation payable. 
+ 
+ 
+Article 8. Applicable law 
+This agreement shall be governed by and construed in accordance with Dutch law. 
+ 
+Agreed upon and signed in duplicate, 
+ 
+The Hague, [Town/city], 
+Date: Date: 
+ 
+ 
+ 
+The Minister of Economic Affairs and Climate [name Client] 
+Policy, on whose behalf, 
+Ellen Jacobs, director Innovation and Entrepreneurship  
+of the Netherlands Enterprise Agency, 
+ 
+ 
+ 
+E. Zandt [position and name of signatory] 
+Team Manager Procurement Office
+
+=== Document: annex 5 complaints-procedure ===
+Page 1 of 2 
+Annex 5 Complaints procedure 
+Annex 5 Complaints procedure 
+ 
+Complaint 
+A complaint is a written notification by an enterprise with an interest in the tender1 to the contracting authority, 
+in which the entrepreneur specifies with reasons on what points he disagrees with the tender or any part of it. 
+ 
+The complaint must at least contain:  
+• The date. 
+• The name and address of the entrepreneur. 
+• The name of the tender. 
+• The content of the complaint in which the complaint is clearly defined as such. 
+• How the complaint could be resolved according to the entrepreneur. 
+ 
+Not every question by an entrepreneur in a tendering procedure needs to lead to a complaint and not every 
+complaint requires going through the entire complaints procedure. The following principle applies: “first ask, 
+then complain”. Questions and requests relating to clarification of aspects of the tendering procedure must be 
+submitted by the entrepreneur to the contracting authority in time, in accordance with the provisions in the 
+tender document. This also applies to a request to make a non-essential change in the tender documents. If the 
+entrepreneur continues to disagree with the response from the contracting authority, or if a response is not 
+forthcoming, he may file a complaint with the contracting authority. The entrepreneur may also file a complaint  
+if, according to the tender document, there is no (more) opportunity to ask questions.  
+ 
+ 
+What can a complaint be about? 
+Complaints must relate to aspects of the tender that fall within the scope of the Public Procurement Act 2012. 
+Complaints may not question the tender policy of the contracting authority in general. 
+ 
+The entrepreneur may file a complaint about all types of tendering procedures (regardless of the threshold 
+value) concerning:  
+- the phase before the deadline for submission of an expression of interest/a tender in an ongoing 
+tendering procedure;  
+- the selection or award decision of an ongoing tendering procedure;  
+- the situation in which the contracting authority has not put out a contract to tender when, according to 
+the entrepreneur, it should have done so. 
+ 
+ 
+Who can file a complaint? 
+A complaint may be filed by entrepreneurs with an interest in being awarded a specific tender. This 
+includes: 
+- interested entrepreneurs  
+- (potential) tenderers and candidates 
+- industry associations and industry-related advice centres of entrepreneurs. 
+ 
+Complaints may not be filed anonymously. However, an industry association may file a complaint in its private 
+capacity if this complaint relates to a specific tender which concerns one or more entrepreneurs in the industry. 
+ 
+1 Tender also refers to the ‘request for proposal’ procedure. 
+Page 2 of 2 
+Annex 5 Complaints procedure 
+ 
+What is the final date for submitting a complaint? 
+The entrepreneur is advised to file the complaint at the earliest possible opportunity. If the complaint is 
+submitted very late or too late, the contracting authority will not be able to resolve the complaint during the 
+ongoing procedure. 
+ 
+Submitting a complaint does not stop a tender procedure. The contracting authority may or may not decide to 
+suspend the procedure. 
+ 
+ 
+Where should you submit your complaint?  
+Complaints should be submitted in writing to: 
+KlachtenmeldpuntAanbesteden@minezk.nl  
+ 
+The complaint will be dealt with by one or more persons who have not been involved with the tender to which 
+the complaint relates. 
+ 
+ 
+The complaints handling procedure 
+a. Complaints submitted to the ‘Klachtenmeldpunt’ (‘complaints office’) will be handled on the basis of this 
+complaint procedure and not on the basis of the Awb (General Administrative Law Act). 
+b. After receiving the complaint in the manner described above, the complaints office immediately confirms it 
+has received the complaint. 
+c. The complaints office subsequently investigates if the complaint is legitimate, if necessary on the basis of 
+information provided by the entrepreneur and the contracting authority. The complaints office starts this 
+investigation as soon as possible, proceeds expeditiously, while taking account of the schedule of the 
+tender procedure. 
+d. If, after the complaint has been investigated by the complaints office, the contracting authority concludes 
+that the complaint is (partially) legitimate and the contracting authority takes corrective and/or preventive 
+measures, the contracting authority will inform the entrepreneur of this in writing as soon as possible. The 
+other (potential) tenderers and candidates are also informed. Depending on the stage of the tender 
+procedure, the contact person of the tender of the contracting authority may communicate the measures to 
+the persons involved in the tender at the same time as the person who made the complaint is informed. 
+This is to prevent giving undue preference to any of the parties.  
+e. If, after the investigation, the contracting authority concludes that the complaint is not legitimate, it will 
+reject the complaint giving its reasons for doing so and inform the entrepreneur. 
+f. At the request of the entrepreneur or the contracting authority, the complaints office may propose, before 
+the contracting authority makes a decision, to have the complaint submitted to the Committee of 
+Tendering Experts (article 4.27 Aanbestedingswet (Public Procurement Act) 2012). 
+g. When the contracting authority has informed the entrepreneur of the decision it has reached, or if the 
+contracting authority fails to respond to the complaint within a reasonable term, the complainant may 
+submit the complaint to the Committee of Tendering Experts (except if the complaint relates to a selection 
+or award decision) or to the competent judge in summary proceedings.

@@ -1,16 +1,16 @@
 # Marktrapport: Kwantitatieve beleidsevaluatie Nederland
-*Gegenereerd op 14-11-2026 op basis van 929 geclassificeerde aanbestedingen*
+*Gegenereerd op 30-11-2026 op basis van 933 geclassificeerde aanbestedingen*
 
 ---
 
 ## 1. Omvang van de geselecteerde markt
 
-Totaal geanalyseerde aanbestedingen: **929**
+Totaal geanalyseerde aanbestedingen: **933**
 Waarvan door AI als kwantitatief ingedeeld: **286** (31%)
 
-Publicatiedatums: **2019-01-15 t/m 2026-11-08**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
-Europees: **862**; nationaal: **67**; onbekend: **0**.
-Met bekende (mede)winnaars: **544** van **929**.
+Publicatiedatums: **2019-01-15 t/m 2026-11-29**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
+Europees: **865**; nationaal: **68**; onbekend: **0**.
+Met bekende (mede)winnaars: **544** van **933**.
 
 De selectie is gebaseerd op onderzoek- en adviescodes in TenderNed. Niet alle opdrachten zijn beleidsevaluaties.
 Onderhandse opdrachten en nadere opdrachten onder raamovereenkomsten zijn niet volledig zichtbaar.
@@ -25,28 +25,28 @@ Het laatste jaar is onvolledig. Vergelijk jaartotalen daarom voorzichtig.
 - 2023: 133 opdrachten, 42.1% kwantitatief
 - 2024: 196 opdrachten, 28.1% kwantitatief
 - 2025: 154 opdrachten, 24.0% kwantitatief
-- 2026: 161 opdrachten, 19.9% kwantitatief
+- 2026: 165 opdrachten, 19.4% kwantitatief
 
 ## 2. Verdeling naar thema
 
-- **Energie & klimaat**: 209 opdrachten (22.5%), waarvan 36.4% kwantitatief
-- **Wonen & ruimte**: 183 opdrachten (19.7%), waarvan 18.0% kwantitatief
-- **Bestuur & uitvoering**: 99 opdrachten (10.7%), waarvan 22.2% kwantitatief
-- **Economie & innovatie**: 94 opdrachten (10.1%), waarvan 24.5% kwantitatief
-- **Overig / onduidelijk**: 88 opdrachten (9.5%), waarvan 5.7% kwantitatief
+- **Energie & klimaat**: 209 opdrachten (22.4%), waarvan 36.4% kwantitatief
+- **Wonen & ruimte**: 183 opdrachten (19.6%), waarvan 18.0% kwantitatief
+- **Bestuur & uitvoering**: 99 opdrachten (10.6%), waarvan 22.2% kwantitatief
+- **Economie & innovatie**: 97 opdrachten (10.4%), waarvan 23.7% kwantitatief
+- **Overig / onduidelijk**: 89 opdrachten (9.5%), waarvan 5.6% kwantitatief
 - **Zorg & welzijn**: 69 opdrachten (7.4%), waarvan 50.7% kwantitatief
-- **Onderwijs & talentontwikkeling**: 62 opdrachten (6.7%), waarvan 53.2% kwantitatief
+- **Onderwijs & talentontwikkeling**: 62 opdrachten (6.6%), waarvan 53.2% kwantitatief
 - **Arbeidsmarkt & sociale zekerheid**: 55 opdrachten (5.9%), waarvan 61.8% kwantitatief
 - **Veiligheid & justitie**: 43 opdrachten (4.6%), waarvan 39.5% kwantitatief
 - **Internationaal & EU-fondsen**: 23 opdrachten (2.5%), waarvan 30.4% kwantitatief
 
 ## 3. Verdeling naar methodiek
 
-- **Onduidelijk / niet gespecificeerd**: 413 (44.5%), waarvan 10 als kwantitatief ingedeeld
+- **Onduidelijk / niet gespecificeerd**: 417 (44.7%), waarvan 10 als kwantitatief ingedeeld
 - **Mixed methods**: 162 (17.4%), waarvan 82 als kwantitatief ingedeeld
-- **Doeltreffendheidsevaluatie (beschrijvend)**: 112 (12.1%), waarvan 68 als kwantitatief ingedeeld
-- **Systeemevaluatie / beleidsdoorlichting**: 90 (9.7%), waarvan 13 als kwantitatief ingedeeld
-- **Statistisch / econometrisch**: 61 (6.6%), waarvan 61 als kwantitatief ingedeeld
+- **Doeltreffendheidsevaluatie (beschrijvend)**: 112 (12.0%), waarvan 68 als kwantitatief ingedeeld
+- **Systeemevaluatie / beleidsdoorlichting**: 90 (9.6%), waarvan 13 als kwantitatief ingedeeld
+- **Statistisch / econometrisch**: 61 (6.5%), waarvan 61 als kwantitatief ingedeeld
 - **Procesevaluatie**: 32 (3.4%), waarvan 3 als kwantitatief ingedeeld
 - **MKBA**: 16 (1.7%), waarvan 16 als kwantitatief ingedeeld
 - **Quasi-experimenteel**: 14 (1.5%), waarvan 14 als kwantitatief ingedeeld
@@ -58,10 +58,10 @@ Het laatste jaar is onvolledig. Vergelijk jaartotalen daarom voorzichtig.
 
 ## 4. Top opdrachtgevers
 
-- **RVO Nederland**: 79 opdrachten, 18 kwantitatief, voornaamste thema: Economie & innovatie
+- **RVO Nederland**: 80 opdrachten, 18 kwantitatief, voornaamste thema: Economie & innovatie
 - **Ministerie van Sociale Zaken en Werkgelegenheid**: 47 opdrachten, 25 kwantitatief, voornaamste thema: Arbeidsmarkt & sociale zekerheid
+- **Rijkswaterstaat Water, Verkeer en Leefomgeving**: 46 opdrachten, 29 kwantitatief, voornaamste thema: Energie & klimaat
 - **BIJ12**: 46 opdrachten, 17 kwantitatief, voornaamste thema: Energie & klimaat
-- **Rijkswaterstaat Water, Verkeer en Leefomgeving**: 45 opdrachten, 29 kwantitatief, voornaamste thema: Energie & klimaat
 - **NWO**: 38 opdrachten, 23 kwantitatief, voornaamste thema: Onderwijs & talentontwikkeling
 - **Ministerie van Volksgezondheid, Welzijn en Sport**: 33 opdrachten, 17 kwantitatief, voornaamste thema: Zorg & welzijn
 - **Provincie Gelderland**: 18 opdrachten, 7 kwantitatief, voornaamste thema: Energie & klimaat
