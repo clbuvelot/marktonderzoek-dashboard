@@ -235,13 +235,16 @@ def classificeer_batch(client: anthropic.AnthropicFoundry, records: list[dict], 
     prompt = bouw_classificatieprompt(records)
 
     try:
-        response = client.messages.create(
+        # De SDK vereist streaming voor deze maximale antwoordlengte.
+        # Verzamel eerst het volledige antwoord; valideer en sla pas daarna op.
+        with client.messages.stream(
             model=MODEL,
             max_tokens=30000,
             output_config={"effort": "medium"},
             system=SYSTEEM_PROMPT,
             messages=[{"role": "user", "content": prompt}],
-        )
+        ) as stream:
+            response = stream.get_final_message()
         # content[0] kan een thinking-blok zijn — pak expliciet het tekstblok.
         ruwe_output = next((b.text for b in response.content if b.type == "text"), "").strip()
 

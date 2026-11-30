@@ -2,6 +2,7 @@ import copy
 import json
 import tempfile
 import unittest
+from contextlib import nullcontext
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -66,7 +67,9 @@ class PipelineTests(unittest.TestCase):
 
     def test_ongeldige_ai_json_maakt_geen_nepclassificaties(self):
         client = SimpleNamespace(messages=SimpleNamespace(
-            create=lambda **kwargs: SimpleNamespace(content=[SimpleNamespace(type="text", text="geen JSON")])
+            stream=lambda **kwargs: nullcontext(SimpleNamespace(
+                get_final_message=lambda: SimpleNamespace(content=[SimpleNamespace(type="text", text="geen JSON")])
+            ))
         ))
         with patch.object(classify, "bouw_classificatieprompt", return_value="test"):
             with self.assertRaises(RuntimeError):
