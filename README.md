@@ -123,8 +123,11 @@ python controleer.py
 
 Voor nieuwe classificaties moet `AZURE_FOUNDRY_API_KEY` in de procesomgeving
 staan. `AZURE_FOUNDRY_RESOURCE` is optioneel; standaard is dit `nl-ai-fndry`.
-Het model is `claude-sonnet-5-5`, zoals ingesteld in `classify.py`. De sleutel
-wordt niet automatisch uit een tekstbestand gelezen. Analyse en broncontrole
+Het model is `claude-sonnet-5-5`, zoals ingesteld in `classify.py`. De classificatie
+gebruikt streaming en verwerkt alleen een volledig antwoord. De geteste versie van
+de Anthropic-bibliotheek staat vast in `requirements.txt`, zodat dagelijkse runs
+niet ongemerkt overstappen op een nieuwe hoofdversie.
+De sleutel wordt niet automatisch uit een tekstbestand gelezen. Analyse en broncontrole
 hebben geen AI-sleutel nodig.
 
 `update.py` haalt uitvragen op vanaf de laatste geslaagde update. Zonder
