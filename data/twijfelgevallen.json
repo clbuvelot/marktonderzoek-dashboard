@@ -1,5 +1,343 @@
 [
   {
+    "id": "452347",
+    "tenderned_kenmerk": "618472",
+    "bron": "tenderned",
+    "publicatie_type": "lopend",
+    "type_publicatie_code": "AAO",
+    "type_publicatie_omschrijving": "Aankondiging opdracht",
+    "publicatiecode_code": "EF18",
+    "publicatiecode_omschrijving": "Aankondiging van een opdracht - defensierichtlijn, standaardregeling",
+    "publicatiestatus": "PUB",
+    "is_vroegtijdige_beeindiging": false,
+    "is_eforms_wijziging": false,
+    "digitaal": true,
+    "europees": true,
+    "titel": "Labwerkzaamheden voor NLNCSA Basic en Medium Assurance Producten",
+    "omschrijving": "De aanbestedingsprocedure betreft dienstverlening voor BSPA's (Baseline Security Product Assessments), Dep V. en PP's (Protection Profiles). Jaarlijks wordt maximaal ca. € 850.000 geraamd voor alle diensten onder de voorgenomen raamovereenkomst. Over de volledige looptijd van de raamovereenkomst (5 jaar) wordt een bedrag geschat tussen € 3.000.000 en € 5.250.000.- excl. btw.",
+    "aanbestedende_dienst": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+    "type_opdracht_code": "D",
+    "type_opdracht_omschrijving": "Diensten",
+    "procedure_type": "Niet-openbaar",
+    "procedure_code": "NOP",
+    "publicatiedatum": "2026-12-05",
+    "gunningsdatum": "",
+    "sluitingsdatum": "2026-12-18T13:30:00",
+    "gunningswaarde": null,
+    "winnaar": "",
+    "cpv_codes": [
+      "71900000",
+      "73111000"
+    ],
+    "url": "https://www.tenderned.nl/aankondigingen/overzicht/452347",
+    "tsender_link": "https://www.tenderned.nl/aankondigingen/overzicht/452347",
+    "documenten_geladen": true,
+    "classificatie": {
+      "opdrachtprofiel": {
+        "vraag": "Uitvoeren van labwerkzaamheden (BSPA, Medium Assurance, Protection Profiles) voor NLNCSA onder raamovereenkomst",
+        "object": "Beveiligingsassessments en penetratietesten van beveiligingsproducten voor AIVD",
+        "producten": [
+          "BSPA-assessments",
+          "Medium Assurance-evaluaties",
+          "Protection Profiles",
+          "Evaluation Technical Report"
+        ]
+      },
+      "units_afwegingen": [
+        {
+          "unit": "Resilient Economies",
+          "oordeel": "niet_passend",
+          "reden": "Technische beveiligingstests, geen economisch of regulatoir beleidsonderzoek.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Social and Health",
+          "oordeel": "niet_passend",
+          "reden": "Geen sociaal, zorg- of arbeidsmarktonderwerp.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Natural Resources",
+          "oordeel": "niet_passend",
+          "reden": "Geen warmte-, circulaire of elektriciteitsthematiek.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Regions & cities",
+          "oordeel": "niet_passend",
+          "reden": "Penetratietesten zijn geen economische of beleidsstudie.",
+          "bewijs": ""
+        },
+        {
+          "unit": "TIM",
+          "oordeel": "niet_passend",
+          "reden": "Geen transport- of mobiliteitsonderwerp.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Security & Justice",
+          "oordeel": "niet_passend",
+          "reden": "Penetratietests en technische beveiliging vallen expliciet buiten afbakening.",
+          "bewijs": ""
+        }
+      ],
+      "teams_afwegingen": [
+        {
+          "team": "Evaluaties",
+          "oordeel": "niet_passend",
+          "reden": "Geen beleidsevaluatie; productbeveiligingsassessment.",
+          "bewijs": ""
+        },
+        {
+          "team": "Brede Welvaart",
+          "oordeel": "niet_passend",
+          "reden": "Geen maatschappelijke afweging of MKBA.",
+          "bewijs": ""
+        },
+        {
+          "team": "Sustainable Transitions",
+          "oordeel": "niet_passend",
+          "reden": "Geen energie-, klimaat- of circulair onderwerp.",
+          "bewijs": ""
+        },
+        {
+          "team": "Visitaties",
+          "oordeel": "niet_passend",
+          "reden": "Geen woningcorporatie.",
+          "bewijs": ""
+        }
+      ],
+      "teams_toelichting": "Technische IT-beveiligingstests passen op geen van de vier R&C-teams.",
+      "thema": "Veiligheid & justitie",
+      "thema_betrouwbaarheid": 0.6,
+      "subthema": "IT-beveiligingsassessments penetratietesten",
+      "methodiek": "Onduidelijk / niet gespecificeerd",
+      "methodiek_betrouwbaarheid": 0.5,
+      "methodiek_kwantitatief": false,
+      "skills": [
+        "Interviews / kwalitatief"
+      ],
+      "skills_betrouwbaarheid": 0.2,
+      "evaluatiefase": "Onduidelijk",
+      "evaluatiefase_betrouwbaarheid": 0.5,
+      "databronnen": [
+        "Geen specifieke databron vermeld"
+      ],
+      "databronnen_betrouwbaarheid": 0.5,
+      "opdrachtgrootte": "Groot (> €200k)",
+      "opdrachtgrootte_betrouwbaarheid": 1.0,
+      "gunningscriterium": "Onduidelijk",
+      "looptijd_maanden": 60,
+      "causaliteitsvraag": false,
+      "herhalingskans": "hoog",
+      "consortiumkans": false,
+      "toelichting": "Technische labwerkzaamheden voor AIVD; raamovereenkomst 5 jaar, geen beleidsonderzoek.",
+      "teams": [],
+      "teams_matches": [],
+      "teams_status": "buiten_scope",
+      "units": [],
+      "units_matches": [],
+      "units_status": "buiten_scope",
+      "teams_versie": "teams-v4-189b9e99ce73",
+      "betrouwbaarheid": 0.53
+    },
+    "koppeling_metadata": {
+      "publicatie_id": "452347",
+      "http_status": 200,
+      "geraadpleegd_op": "2026-12-05T15:10:23.296513+00:00",
+      "kenmerk": "618472",
+      "referentie_nummer": "",
+      "project_sleutel": "",
+      "project_url": "",
+      "titel": "Labwerkzaamheden voor NLNCSA Basic en Medium Assurance Producten",
+      "opdrachtgever": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+      "publicatiedatum": "2026-12-05T15:19:13.08119",
+      "cpv_codes": [
+        "71900000",
+        "73111000"
+      ],
+      "publicatie_type_bron": "Aankondiging van een opdracht - defensierichtlijn, standaardregeling",
+      "vroegtijdig_beeindigd": false,
+      "procedure_uuid": "3829777d-5f35-4588-8e45-de9e2ee24d90",
+      "voornemen": false
+    }
+  },
+  {
+    "id": "452195",
+    "tenderned_kenmerk": "628141",
+    "bron": "tenderned",
+    "publicatie_type": "lopend",
+    "type_publicatie_code": "AAO",
+    "type_publicatie_omschrijving": "Aankondiging opdracht",
+    "publicatiecode_code": "EF16",
+    "publicatiecode_omschrijving": "Aankondiging van een opdracht - algemene richtlijn, standaardregeling",
+    "publicatiestatus": "PUB",
+    "is_vroegtijdige_beeindiging": false,
+    "is_eforms_wijziging": false,
+    "digitaal": true,
+    "europees": true,
+    "titel": "Onderzoeken en verkenningen standaarden Forum Standaardisatie",
+    "omschrijving": "Het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, de Dienst Logius, zoekt voor het Bureau van het Forum Standaardisatie (BFS) één partij (Opdrachtnemer) die meerdere bekwame consultants kan inzetten om meerdere toetsingsprocedures voor aangemelde standaarden, aanvullende onderzoeken en verkenningen (de Nadere opdrachten) parallel te kunnen uitvoeren (coördineren, onderzoek doen en documenteren). De totale geraamde opdrachtwaarde gedurende de gehele looptijd (4 jaar) van de Overeenkomst wordt geschat op €1.460.000,- exclusief btw en exclusief indexeringen. Per jaar schatten wij een waarde in tussen de circa €225.000,- en circa €365.000,- per jaar exclusief btw en exclusief indexeringen. De raming is gebaseerd op de weegfactor in Bijlage 3: Prijsopgaveformulier. De weegfactor is het aantal geschatte onderzoeken op basis van het aantal gemiddelde onderzoeken van de laatste 4 jaren. De maximale totale opdrachtwaarde is €1.800.000,- exclusief btw, en fungeert hierbij als een plafondbedrag (rekening houdend met indexeringen en eventueel toenemende aantal aanmeldingen van standaarden, aanvullende onderzoeken en verkenningen).",
+    "aanbestedende_dienst": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+    "type_opdracht_code": "D",
+    "type_opdracht_omschrijving": "Diensten",
+    "procedure_type": "Openbaar",
+    "procedure_code": "OPE",
+    "publicatiedatum": "2026-12-04",
+    "gunningsdatum": "",
+    "sluitingsdatum": "2027-02-02T12:00:00",
+    "gunningswaarde": null,
+    "winnaar": "",
+    "cpv_codes": [
+      "72222100",
+      "79419000",
+      "79421000"
+    ],
+    "url": "https://www.tenderned.nl/aankondigingen/overzicht/452195",
+    "tsender_link": "https://www.tenderned.nl/aankondigingen/overzicht/452195",
+    "documenten_geladen": true,
+    "classificatie": {
+      "opdrachtprofiel": {
+        "vraag": "Uitvoeren van toetsingsprocedures, aanvullende onderzoeken en verkenningen naar ICT-standaarden voor Forum Standaardisatie",
+        "object": "Open standaarden en digitale overheid (Logius/BFS)",
+        "producten": [
+          "Toetsingsprocedures aangemelde standaarden",
+          "Aanvullende onderzoeken",
+          "Verkenningen",
+          "Evaluaties standaarden"
+        ]
+      },
+      "units_afwegingen": [
+        {
+          "unit": "Resilient Economies",
+          "oordeel": "onduidelijk",
+          "reden": "Digitale transitie en regulering, maar gaat om ICT-standaarden, beperkt economisch.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Social and Health",
+          "oordeel": "niet_passend",
+          "reden": "Geen sociaal of zorgonderwerp.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Natural Resources",
+          "oordeel": "niet_passend",
+          "reden": "Geen energie- of circulair onderwerp.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Regions & cities",
+          "oordeel": "passend",
+          "reden": "Digitale overheid en publieke data: standaarden, digitale infrastructuur, onderzoek en verkenningen.",
+          "bewijs": "toetsingsprocedures voor aangemelde standaarden, aanvullende onderzoeken en verkenningen"
+        },
+        {
+          "unit": "TIM",
+          "oordeel": "niet_passend",
+          "reden": "Geen mobiliteit.",
+          "bewijs": ""
+        },
+        {
+          "unit": "Security & Justice",
+          "oordeel": "niet_passend",
+          "reden": "Geen veiligheids- of justitieonderwerp.",
+          "bewijs": ""
+        }
+      ],
+      "teams_afwegingen": [
+        {
+          "team": "Evaluaties",
+          "oordeel": "onduidelijk",
+          "reden": "Evaluatie van 'Pas toe of leg uit'-standaarden genoemd, maar overwegend toetsing en verkenning.",
+          "bewijs": ""
+        },
+        {
+          "team": "Brede Welvaart",
+          "oordeel": "niet_passend",
+          "reden": "Geen maatschappelijke afweging of MKBA.",
+          "bewijs": ""
+        },
+        {
+          "team": "Sustainable Transitions",
+          "oordeel": "niet_passend",
+          "reden": "Geen transitiethema.",
+          "bewijs": ""
+        },
+        {
+          "team": "Visitaties",
+          "oordeel": "niet_passend",
+          "reden": "Geen woningcorporatie.",
+          "bewijs": ""
+        }
+      ],
+      "teams_toelichting": "Digitale-overheidsstandaarden passen bij unit R&C; alleen Evaluaties deels (evaluatie standaarden) maar onduidelijk; overige teams niet.",
+      "thema": "Bestuur & uitvoering",
+      "thema_betrouwbaarheid": 0.8,
+      "subthema": "ICT-standaarden digitale overheid toetsing",
+      "methodiek": "Mixed methods",
+      "methodiek_betrouwbaarheid": 0.4,
+      "methodiek_kwantitatief": false,
+      "skills": [
+        "Literatuuronderzoek / meta-analyse",
+        "Interviews / kwalitatief"
+      ],
+      "skills_betrouwbaarheid": 0.6,
+      "evaluatiefase": "Onduidelijk",
+      "evaluatiefase_betrouwbaarheid": 0.5,
+      "databronnen": [
+        "Literatuur / bestaande studies",
+        "Interviews / kwalitatief veldwerk"
+      ],
+      "databronnen_betrouwbaarheid": 0.7,
+      "opdrachtgrootte": "Groot (> €200k)",
+      "opdrachtgrootte_betrouwbaarheid": 1.0,
+      "gunningscriterium": "Beste prijs-kwaliteitverhouding (BPKV)",
+      "looptijd_maanden": 48,
+      "causaliteitsvraag": false,
+      "herhalingskans": "hoog",
+      "consortiumkans": false,
+      "toelichting": "Raamovereenkomst Logius, €1,46M over 4 jaar; consultants voor toetsingen en verkenningen standaarden.",
+      "teams": [],
+      "teams_matches": [],
+      "teams_status": "onduidelijk",
+      "units": [
+        "Regions & cities"
+      ],
+      "units_matches": [
+        {
+          "unit": "Regions & cities",
+          "reden": "Digitale overheid en publieke data: standaarden, digitale infrastructuur, onderzoek en verkenningen.",
+          "bewijs": "toetsingsprocedures voor aangemelde standaarden, aanvullende onderzoeken en verkenningen"
+        }
+      ],
+      "units_status": "passend",
+      "teams_versie": "teams-v4-189b9e99ce73",
+      "betrouwbaarheid": 0.57
+    },
+    "koppeling_metadata": {
+      "publicatie_id": "452195",
+      "http_status": 200,
+      "geraadpleegd_op": "2026-12-05T15:10:23.280850+00:00",
+      "kenmerk": "628141",
+      "referentie_nummer": "201865002.084.022",
+      "project_sleutel": "",
+      "project_url": "",
+      "titel": "Onderzoeken en verkenningen standaarden Forum Standaardisatie",
+      "opdrachtgever": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+      "publicatiedatum": "2026-12-04T04:04:26.297679",
+      "cpv_codes": [
+        "72222100",
+        "79419000",
+        "79421000"
+      ],
+      "publicatie_type_bron": "Aankondiging van een opdracht - algemene richtlijn, standaardregeling",
+      "vroegtijdig_beeindigd": false,
+      "procedure_uuid": "f6beac47-ebfa-440c-8239-ae3d248a4c6b",
+      "voornemen": false
+    }
+  },
+  {
     "id": "451278",
     "tenderned_kenmerk": "626931",
     "bron": "tenderned",
@@ -7761,7 +8099,7 @@
     "id": "434997",
     "tenderned_kenmerk": "604345",
     "bron": "tenderned",
-    "publicatie_type": "lopend",
+    "publicatie_type": "gegund",
     "type_publicatie_code": "AAO",
     "type_publicatie_omschrijving": "Aankondiging opdracht",
     "publicatiecode_code": "EF16",
@@ -7779,7 +8117,7 @@
     "procedure_type": "Openbaar",
     "procedure_code": "OPE",
     "publicatiedatum": "2026-07-30",
-    "gunningsdatum": "",
+    "gunningsdatum": "2026-12-03",
     "sluitingsdatum": "2026-10-01T12:00:09",
     "gunningswaarde": null,
     "winnaar": "",
@@ -7928,7 +8266,29 @@
     },
     "winnende_organisaties": [],
     "winnaars": [],
-    "extra_winnaars": []
+    "extra_winnaars": [],
+    "gunning_publicatie_ids": [
+      "452020"
+    ],
+    "gekoppelde_kenmerken": [
+      "628852"
+    ],
+    "gunning_koppelingen": [
+      {
+        "gunning_publicatie_id": "452020",
+        "gunning_kenmerk": "628852",
+        "methoden": [
+          "procedure_uuid"
+        ],
+        "procedure_uuid": "f122a186-3eeb-41ab-93e9-f1ca095db0e5",
+        "referentie_nummer": "fe2f1b0d-70a7-4434-a285-590d8f9c5da7",
+        "project_sleutel": "",
+        "record_id": "434997",
+        "publicatiedatum": "2026-12-03",
+        "bron": "TenderNed API"
+      }
+    ],
+    "gunning_publicatie_id": "452020"
   },
   {
     "id": "434962",
@@ -11988,7 +12348,7 @@
     "id": "424495",
     "tenderned_kenmerk": "589319",
     "bron": "tenderned",
-    "publicatie_type": "lopend",
+    "publicatie_type": "gegund",
     "type_publicatie_code": "AAO",
     "type_publicatie_omschrijving": "Aankondiging opdracht",
     "publicatiecode_code": "EF16",
@@ -12006,7 +12366,7 @@
     "procedure_type": "Niet-openbaar",
     "procedure_code": "NOP",
     "publicatiedatum": "2026-05-10",
-    "gunningsdatum": "",
+    "gunningsdatum": "2026-12-02",
     "sluitingsdatum": "2026-06-17T12:00:00",
     "gunningswaarde": null,
     "winnaar": "",
@@ -12146,7 +12506,30 @@
     },
     "winnende_organisaties": [],
     "winnaars": [],
-    "extra_winnaars": []
+    "extra_winnaars": [],
+    "gunning_publicatie_ids": [
+      "451701"
+    ],
+    "gekoppelde_kenmerken": [
+      "589319"
+    ],
+    "gunning_koppelingen": [
+      {
+        "gunning_publicatie_id": "451701",
+        "gunning_kenmerk": "589319",
+        "methoden": [
+          "procedure_uuid",
+          "tenderned_kenmerk"
+        ],
+        "procedure_uuid": "92dc4bca-bf72-4ad4-83e2-af6db6487a73",
+        "referentie_nummer": "30313",
+        "project_sleutel": "",
+        "record_id": "424495",
+        "publicatiedatum": "2026-12-02",
+        "bron": "TenderNed API"
+      }
+    ],
+    "gunning_publicatie_id": "451701"
   },
   {
     "id": "424072",
@@ -62578,7 +62961,7 @@
     "koppeling_metadata": {
       "publicatie_id": "284996",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:43.116244+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:14.594740+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -74662,7 +75045,7 @@
     "koppeling_metadata": {
       "publicatie_id": "227229",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:43.099748+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:14.620384+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -75362,7 +75745,7 @@
     "koppeling_metadata": {
       "publicatie_id": "226690",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:43.080823+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:14.586631+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -75533,7 +75916,7 @@
     "koppeling_metadata": {
       "publicatie_id": "225195",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:42.439506+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:13.947829+00:00"
     },
     "winnende_organisaties": [
       {
@@ -75940,7 +76323,7 @@
     "koppeling_metadata": {
       "publicatie_id": "224512",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:42.121501+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:13.637490+00:00"
     },
     "winnende_organisaties": [
       {
@@ -76501,7 +76884,7 @@
     "koppeling_metadata": {
       "publicatie_id": "223973",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:42.088276+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:13.617131+00:00"
     },
     "winnende_organisaties": [
       {
@@ -76716,7 +77099,7 @@
     "koppeling_metadata": {
       "publicatie_id": "223586",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:42.085420+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:13.614528+00:00"
     },
     "winnende_organisaties": [
       {
@@ -77329,7 +77712,7 @@
     "koppeling_metadata": {
       "publicatie_id": "221780",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:41.462332+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:12.973047+00:00"
     },
     "winnende_organisaties": [
       {
@@ -77784,7 +78167,7 @@
     "koppeling_metadata": {
       "publicatie_id": "219922",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:41.102908+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:12.666309+00:00"
     },
     "winnende_organisaties": [
       {
@@ -78036,7 +78419,7 @@
     "koppeling_metadata": {
       "publicatie_id": "218200",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:40.463669+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:12.030736+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -78175,7 +78558,7 @@
     "koppeling_metadata": {
       "publicatie_id": "216940",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:40.107419+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:11.709434+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -78322,7 +78705,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214541",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:39.431675+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:11.043104+00:00"
     },
     "winnende_organisaties": [
       {
@@ -78536,7 +78919,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213527",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:39.074063+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:10.712134+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -78683,7 +79066,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213251",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:39.064440+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:10.679429+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -79231,7 +79614,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213056",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:38.770825+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:10.406250+00:00"
     },
     "winnende_organisaties": [
       {
@@ -79470,7 +79853,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212964",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:38.768973+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:10.385314+00:00"
     },
     "winnende_organisaties": [
       {
@@ -79685,7 +80068,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212360",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:38.738093+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:10.355761+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -79988,7 +80371,7 @@
     "koppeling_metadata": {
       "publicatie_id": "210784",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:38.408611+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:10.037383+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -80403,7 +80786,7 @@
     "koppeling_metadata": {
       "publicatie_id": "209860",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:38.085214+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:09.722900+00:00"
     },
     "winnende_organisaties": [
       {
@@ -81603,7 +81986,7 @@
     "koppeling_metadata": {
       "publicatie_id": "216660",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:40.109863+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:11.695699+00:00"
     },
     "winnende_organisaties": [
       {
@@ -81820,7 +82203,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214691",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:39.760429+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:11.378557+00:00"
     },
     "winnende_organisaties": [
       {
@@ -82039,7 +82422,7 @@
     "koppeling_metadata": {
       "publicatie_id": "210554",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:38.081648+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:09.729497+00:00"
     },
     "winnende_organisaties": [
       {
@@ -82872,7 +83255,7 @@
     "koppeling_metadata": {
       "publicatie_id": "195524",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:38.078897+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:09.714690+00:00"
     },
     "winnende_organisaties": [
       {
@@ -83682,7 +84065,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214717",
       "http_status": 404,
-      "geraadpleegd_op": "2026-11-30T08:55:39.784984+00:00"
+      "geraadpleegd_op": "2026-12-05T15:10:11.362017+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
