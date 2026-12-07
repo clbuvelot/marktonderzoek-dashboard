@@ -160,7 +160,10 @@
       "vroegtijdig_beeindigd": false,
       "procedure_uuid": "3829777d-5f35-4588-8e45-de9e2ee24d90",
       "voornemen": false
-    }
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
   },
   {
     "id": "452393",
@@ -325,7 +328,10 @@
       "vroegtijdig_beeindigd": false,
       "procedure_uuid": "60bc729b-f6fa-47a3-9ff0-2a0b0b85338a",
       "voornemen": false
-    }
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
   },
   {
     "id": "452123",
@@ -490,7 +496,10 @@
       "vroegtijdig_beeindigd": false,
       "procedure_uuid": "cc283dca-750f-4f9d-9f01-2b21ec2b21f9",
       "voornemen": false
-    }
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
   },
   {
     "id": "452195",
@@ -665,7 +674,10 @@
       "vroegtijdig_beeindigd": false,
       "procedure_uuid": "f6beac47-ebfa-440c-8239-ae3d248a4c6b",
       "voornemen": false
-    }
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
   },
   {
     "id": "451971",
@@ -848,7 +860,10 @@
       "vroegtijdig_beeindigd": false,
       "procedure_uuid": "f1040b3f-f1bf-47fe-aeac-0c78989ccfe5",
       "voornemen": false
-    }
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
   },
   {
     "id": "452002",
@@ -1017,7 +1032,10 @@
       "vroegtijdig_beeindigd": false,
       "procedure_uuid": "1e554806-5e67-4727-94c9-5432825d79d3",
       "voornemen": false
-    }
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
   },
   {
     "id": "451727",
@@ -1188,7 +1206,10 @@
       "vroegtijdig_beeindigd": false,
       "procedure_uuid": "054c834b-ce5a-495d-aa20-697b192605c7",
       "voornemen": false
-    }
+    },
+    "winnende_organisaties": [],
+    "winnaars": [],
+    "extra_winnaars": []
   },
   {
     "id": "451278",
@@ -145371,7 +145392,7 @@
     "koppeling_metadata": {
       "publicatie_id": "284996",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:08.051811+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:25.854253+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -187988,7 +188009,7 @@
           "tenderned_kenmerk"
         ],
         "procedure_uuid": "",
-        "referentie_nummer": "Zaaknummer 31167184",
+        "referentie_nummer": "",
         "project_sleutel": "",
         "record_id": "229822",
         "publicatiedatum": "2021-06-10",
@@ -188222,8 +188243,8 @@
           "referentie_en_project"
         ],
         "procedure_uuid": "",
-        "referentie_nummer": "201865003.001.039",
-        "project_sleutel": "eu-supply:pid:291255",
+        "referentie_nummer": "",
+        "project_sleutel": "",
         "record_id": "229873",
         "publicatiedatum": "2021-06-10",
         "bronbestand": "tenderned-dcf16f1e52e35736.xlsx",
@@ -189347,7 +189368,7 @@
     "koppeling_metadata": {
       "publicatie_id": "227229",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:08.050339+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:25.764442+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -190047,7 +190068,7 @@
     "koppeling_metadata": {
       "publicatie_id": "226690",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:08.030806+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:25.788828+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -190197,7 +190218,7 @@
     "koppeling_metadata": {
       "publicatie_id": "226492",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.750089+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:25.332692+00:00"
     },
     "winnende_organisaties": [
       {
@@ -190415,7 +190436,7 @@
     "koppeling_metadata": {
       "publicatie_id": "226186",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.747603+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:25.298777+00:00"
     },
     "winnende_organisaties": [
       {
@@ -190935,7 +190956,7 @@
     "koppeling_metadata": {
       "publicatie_id": "226103",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.732571+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:25.218791+00:00"
     },
     "winnende_organisaties": [
       {
@@ -191180,7 +191201,7 @@
     "koppeling_metadata": {
       "publicatie_id": "225590",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.703010+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:25.217962+00:00"
     },
     "winnende_organisaties": [
       {
@@ -191660,7 +191681,7 @@
     "koppeling_metadata": {
       "publicatie_id": "225195",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.436580+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.744659+00:00"
     },
     "winnende_organisaties": [
       {
@@ -192056,7 +192077,7 @@
     "koppeling_metadata": {
       "publicatie_id": "225037",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.431723+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.676894+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -192216,7 +192237,7 @@
     "koppeling_metadata": {
       "publicatie_id": "224512",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.128743+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.247100+00:00"
     },
     "winnende_organisaties": [
       {
@@ -192623,7 +192644,7 @@
     "koppeling_metadata": {
       "publicatie_id": "224354",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.129186+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.205087+00:00"
     },
     "winnende_organisaties": [
       {
@@ -193605,7 +193626,7 @@
     "koppeling_metadata": {
       "publicatie_id": "223973",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.081900+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.129147+00:00"
     },
     "winnende_organisaties": [
       {
@@ -193820,7 +193841,7 @@
     "koppeling_metadata": {
       "publicatie_id": "223586",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.077467+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.108866+00:00"
     },
     "winnende_organisaties": [
       {
@@ -194282,7 +194303,7 @@
     "koppeling_metadata": {
       "publicatie_id": "222846",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.820675+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:23.646645+00:00"
     },
     "winnende_organisaties": [
       {
@@ -194863,7 +194884,7 @@
     "koppeling_metadata": {
       "publicatie_id": "221903",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.780582+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:23.583329+00:00"
     },
     "winnende_organisaties": [
       {
@@ -195128,7 +195149,7 @@
     "koppeling_metadata": {
       "publicatie_id": "221780",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.487710+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:23.133447+00:00"
     },
     "winnende_organisaties": [
       {
@@ -195356,7 +195377,7 @@
     "koppeling_metadata": {
       "publicatie_id": "221796",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.756517+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:23.539185+00:00"
     },
     "winnende_organisaties": [
       {
@@ -195823,7 +195844,7 @@
     "koppeling_metadata": {
       "publicatie_id": "221237",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.505973+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:23.034790+00:00"
     },
     "winnende_organisaties": [
       {
@@ -196373,7 +196394,7 @@
     "koppeling_metadata": {
       "publicatie_id": "220097",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.464533+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:22.986372+00:00"
     },
     "winnende_organisaties": [
       {
@@ -197049,7 +197070,7 @@
     "koppeling_metadata": {
       "publicatie_id": "220067",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.194589+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:22.590651+00:00"
     },
     "winnende_organisaties": [
       {
@@ -197309,7 +197330,7 @@
     "koppeling_metadata": {
       "publicatie_id": "219922",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.171838+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:22.523091+00:00"
     },
     "winnende_organisaties": [
       {
@@ -197723,7 +197744,7 @@
     "koppeling_metadata": {
       "publicatie_id": "218200",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.571110+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:21.497078+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -197871,7 +197892,7 @@
     "koppeling_metadata": {
       "publicatie_id": "219265",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.190433+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:22.438681+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -198032,7 +198053,7 @@
     "koppeling_metadata": {
       "publicatie_id": "218622",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.875767+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:21.980525+00:00"
     },
     "winnende_organisaties": [
       {
@@ -198295,7 +198316,7 @@
     "koppeling_metadata": {
       "publicatie_id": "218329",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.873272+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:21.896270+00:00"
     },
     "winnende_organisaties": [
       {
@@ -198515,7 +198536,7 @@
     "koppeling_metadata": {
       "publicatie_id": "218328",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.867221+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:21.916017+00:00"
     },
     "winnende_organisaties": [
       {
@@ -198741,7 +198762,7 @@
     "koppeling_metadata": {
       "publicatie_id": "217695",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.576007+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:21.429773+00:00"
     },
     "winnende_organisaties": [
       {
@@ -198960,7 +198981,7 @@
     "koppeling_metadata": {
       "publicatie_id": "217453",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.550242+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:21.347322+00:00"
     },
     "winnende_organisaties": [
       {
@@ -199463,7 +199484,7 @@
     "koppeling_metadata": {
       "publicatie_id": "225203",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.441237+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.786805+00:00"
     },
     "winnende_organisaties": [
       {
@@ -199673,7 +199694,7 @@
     "koppeling_metadata": {
       "publicatie_id": "216940",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.246451+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.874962+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -199838,7 +199859,7 @@
     "koppeling_metadata": {
       "publicatie_id": "216473",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.265057+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.805329+00:00"
     },
     "winnende_organisaties": [
       {
@@ -200055,7 +200076,7 @@
     "koppeling_metadata": {
       "publicatie_id": "215936",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.235355+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.808797+00:00"
     },
     "winnende_organisaties": [
       {
@@ -200290,7 +200311,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214619",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.646985+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.780822+00:00"
     },
     "winnende_organisaties": [
       {
@@ -200516,7 +200537,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214675",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.936089+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.266300+00:00"
     },
     "winnende_organisaties": [
       {
@@ -200733,7 +200754,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214541",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.649108+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.752583+00:00"
     },
     "winnende_organisaties": [
       {
@@ -200958,7 +200979,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214394",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.621370+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.714363+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -201110,7 +201131,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213993",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.347009+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.219168+00:00"
     },
     "winnende_organisaties": [
       {
@@ -201336,7 +201357,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213995",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.617278+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.717064+00:00"
     },
     "winnende_organisaties": [
       {
@@ -201603,7 +201624,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213991",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.352479+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.199524+00:00"
     },
     "winnende_organisaties": [
       {
@@ -202070,7 +202091,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213527",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.323560+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.173323+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -202217,7 +202238,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213251",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.307907+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:19.177546+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -202765,7 +202786,7 @@
     "koppeling_metadata": {
       "publicatie_id": "213056",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.025740+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.652434+00:00"
     },
     "winnende_organisaties": [
       {
@@ -203004,7 +203025,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212964",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.041093+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.638198+00:00"
     },
     "winnende_organisaties": [
       {
@@ -203230,7 +203251,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212675",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.029471+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.669422+00:00"
     },
     "winnende_organisaties": [
       {
@@ -203585,7 +203606,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212360",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.004178+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.635306+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -203733,7 +203754,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212117",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.706471+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.097647+00:00"
     },
     "winnende_organisaties": [
       {
@@ -204106,7 +204127,7 @@
     "koppeling_metadata": {
       "publicatie_id": "210784",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.691570+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.106048+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -204272,7 +204293,7 @@
     "koppeling_metadata": {
       "publicatie_id": "221297",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.508908+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:23.082578+00:00"
     },
     "winnende_organisaties": [
       {
@@ -204775,7 +204796,7 @@
     "koppeling_metadata": {
       "publicatie_id": "210128",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.382432+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:17.535865+00:00"
     },
     "winnende_organisaties": [
       {
@@ -205021,7 +205042,7 @@
     "koppeling_metadata": {
       "publicatie_id": "209860",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.392707+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:17.547773+00:00"
     },
     "winnende_organisaties": [
       {
@@ -205658,7 +205679,7 @@
     "koppeling_metadata": {
       "publicatie_id": "224566",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:07.397701+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:24.670363+00:00"
     },
     "winnende_organisaties": [
       {
@@ -206538,7 +206559,7 @@
     "koppeling_metadata": {
       "publicatie_id": "219028",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.889728+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:22.036799+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -207425,7 +207446,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214669",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.940190+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.262975+00:00"
     },
     "winnende_organisaties": [
       {
@@ -207973,7 +207994,7 @@
     "koppeling_metadata": {
       "publicatie_id": "219673",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.185917+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:22.475434+00:00"
     },
     "winnende_organisaties": [
       {
@@ -208196,7 +208217,7 @@
     "koppeling_metadata": {
       "publicatie_id": "217125",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.550634+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:21.346764+00:00"
     },
     "winnende_organisaties": [
       {
@@ -208576,7 +208597,7 @@
     "koppeling_metadata": {
       "publicatie_id": "216660",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:05.265928+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.951707+00:00"
     },
     "winnende_organisaties": [
       {
@@ -208793,7 +208814,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214691",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.947667+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.311804+00:00"
     },
     "winnende_organisaties": [
       {
@@ -209012,7 +209033,7 @@
     "koppeling_metadata": {
       "publicatie_id": "210554",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.396717+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:17.537493+00:00"
     },
     "winnende_organisaties": [
       {
@@ -209251,7 +209272,7 @@
     "koppeling_metadata": {
       "publicatie_id": "212132",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.710029+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.102806+00:00"
     },
     "winnende_organisaties": [
       {
@@ -210072,7 +210093,7 @@
     "koppeling_metadata": {
       "publicatie_id": "195524",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.373897+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:17.546363+00:00"
     },
     "winnende_organisaties": [
       {
@@ -210803,7 +210824,7 @@
     "koppeling_metadata": {
       "publicatie_id": "223365",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:06.822976+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:23.685984+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
@@ -211848,7 +211869,7 @@
     "koppeling_metadata": {
       "publicatie_id": "211965",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:03.684336+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:18.096099+00:00"
     },
     "winnende_organisaties": [
       {
@@ -212413,7 +212434,7 @@
     "koppeling_metadata": {
       "publicatie_id": "214717",
       "http_status": 404,
-      "geraadpleegd_op": "2026-12-06T15:11:04.949523+00:00"
+      "geraadpleegd_op": "2026-12-07T18:22:20.327060+00:00"
     },
     "winnende_organisaties": [],
     "winnaars": [],
