@@ -1,16 +1,16 @@
 # Marktrapport: Kwantitatieve beleidsevaluatie Nederland
-*Gegenereerd op 10-12-2026 op basis van 940 geclassificeerde aanbestedingen*
+*Gegenereerd op 11-12-2026 op basis van 941 geclassificeerde aanbestedingen*
 
 ---
 
 ## 1. Omvang van de geselecteerde markt
 
-Totaal geanalyseerde aanbestedingen: **940**
+Totaal geanalyseerde aanbestedingen: **941**
 Waarvan door AI als kwantitatief ingedeeld: **286** (30%)
 
-Publicatiedatums: **2019-01-15 t/m 2026-12-05**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
-Europees: **872**; nationaal: **68**; onbekend: **0**.
-Met bekende (mede)winnaars: **544** van **940**.
+Publicatiedatums: **2019-01-15 t/m 2026-12-11**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
+Europees: **873**; nationaal: **68**; onbekend: **0**.
+Met bekende (mede)winnaars: **544** van **941**.
 
 De selectie is gebaseerd op onderzoek- en adviescodes in TenderNed. Niet alle opdrachten zijn beleidsevaluaties.
 Onderhandse opdrachten en nadere opdrachten onder raamovereenkomsten zijn niet volledig zichtbaar.
@@ -25,24 +25,24 @@ Het laatste jaar is onvolledig. Vergelijk jaartotalen daarom voorzichtig.
 - 2023: 133 opdrachten, 42.1% kwantitatief
 - 2024: 196 opdrachten, 28.1% kwantitatief
 - 2025: 154 opdrachten, 24.0% kwantitatief
-- 2026: 172 opdrachten, 18.6% kwantitatief
+- 2026: 173 opdrachten, 18.5% kwantitatief
 
 ## 2. Verdeling naar thema
 
 - **Energie & klimaat**: 210 opdrachten (22.3%), waarvan 36.2% kwantitatief
-- **Wonen & ruimte**: 184 opdrachten (19.6%), waarvan 17.9% kwantitatief
+- **Wonen & ruimte**: 185 opdrachten (19.7%), waarvan 17.8% kwantitatief
 - **Bestuur & uitvoering**: 100 opdrachten (10.6%), waarvan 22.0% kwantitatief
 - **Economie & innovatie**: 97 opdrachten (10.3%), waarvan 23.7% kwantitatief
 - **Overig / onduidelijk**: 89 opdrachten (9.5%), waarvan 5.6% kwantitatief
 - **Zorg & welzijn**: 70 opdrachten (7.4%), waarvan 50.0% kwantitatief
 - **Onderwijs & talentontwikkeling**: 64 opdrachten (6.8%), waarvan 51.6% kwantitatief
-- **Arbeidsmarkt & sociale zekerheid**: 55 opdrachten (5.9%), waarvan 61.8% kwantitatief
+- **Arbeidsmarkt & sociale zekerheid**: 55 opdrachten (5.8%), waarvan 61.8% kwantitatief
 - **Veiligheid & justitie**: 44 opdrachten (4.7%), waarvan 38.6% kwantitatief
 - **Internationaal & EU-fondsen**: 23 opdrachten (2.4%), waarvan 30.4% kwantitatief
 
 ## 3. Verdeling naar methodiek
 
-- **Onduidelijk / niet gespecificeerd**: 421 (44.8%), waarvan 10 als kwantitatief ingedeeld
+- **Onduidelijk / niet gespecificeerd**: 422 (44.8%), waarvan 10 als kwantitatief ingedeeld
 - **Mixed methods**: 164 (17.4%), waarvan 82 als kwantitatief ingedeeld
 - **Doeltreffendheidsevaluatie (beschrijvend)**: 113 (12.0%), waarvan 68 als kwantitatief ingedeeld
 - **Systeemevaluatie / beleidsdoorlichting**: 90 (9.6%), waarvan 13 als kwantitatief ingedeeld
