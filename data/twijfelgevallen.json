@@ -16001,7 +16001,7 @@
     "id": "413832",
     "tenderned_kenmerk": "548858",
     "bron": "tenderned",
-    "publicatie_type": "lopend",
+    "publicatie_type": "gegund",
     "type_publicatie_code": "AAO",
     "type_publicatie_omschrijving": "Aankondiging opdracht",
     "publicatiecode_code": "EF16",
@@ -16137,7 +16137,7 @@
       "units_status": "buiten_scope",
       "teams_versie": "teams-v4-189b9e99ce73"
     },
-    "gunningsdatum": "",
+    "gunningsdatum": "2026-12-12",
     "koppeling_metadata": {
       "publicatie_id": "413832",
       "http_status": 200,
@@ -16161,7 +16161,30 @@
     },
     "winnende_organisaties": [],
     "winnaars": [],
-    "extra_winnaars": []
+    "extra_winnaars": [],
+    "gunning_publicatie_ids": [
+      "453433"
+    ],
+    "gekoppelde_kenmerken": [
+      "548858"
+    ],
+    "gunning_koppelingen": [
+      {
+        "gunning_publicatie_id": "453433",
+        "gunning_kenmerk": "548858",
+        "methoden": [
+          "procedure_uuid",
+          "tenderned_kenmerk"
+        ],
+        "procedure_uuid": "073db642-a936-4e2b-ac17-7bb953f3eaf2",
+        "referentie_nummer": "zaaknr.: 3702434",
+        "project_sleutel": "",
+        "record_id": "413832",
+        "publicatiedatum": "2026-12-12",
+        "bron": "TenderNed API"
+      }
+    ],
+    "gunning_publicatie_id": "453433"
   },
   {
     "id": "413576",
