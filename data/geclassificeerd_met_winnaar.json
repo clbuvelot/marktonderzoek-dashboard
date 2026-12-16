@@ -7973,7 +7973,7 @@
     "id": "438701",
     "tenderned_kenmerk": "610191",
     "bron": "tenderned",
-    "publicatie_type": "lopend",
+    "publicatie_type": "gegund",
     "type_publicatie_code": "AAO",
     "type_publicatie_omschrijving": "Aankondiging opdracht",
     "publicatiecode_code": "EF16",
@@ -7991,7 +7991,7 @@
     "procedure_type": "Openbaar",
     "procedure_code": "OPE",
     "publicatiedatum": "2026-09-06",
-    "gunningsdatum": "",
+    "gunningsdatum": "2026-12-16",
     "sluitingsdatum": "2026-10-19T13:00:00",
     "gunningswaarde": null,
     "winnaar": "",
@@ -8130,7 +8130,30 @@
     },
     "winnende_organisaties": [],
     "winnaars": [],
-    "extra_winnaars": []
+    "extra_winnaars": [],
+    "gunning_publicatie_ids": [
+      "453979"
+    ],
+    "gekoppelde_kenmerken": [
+      "610191"
+    ],
+    "gunning_koppelingen": [
+      {
+        "gunning_publicatie_id": "453979",
+        "gunning_kenmerk": "610191",
+        "methoden": [
+          "procedure_uuid",
+          "tenderned_kenmerk"
+        ],
+        "procedure_uuid": "e26c869f-19ac-4b85-b6e6-a6737077c590",
+        "referentie_nummer": "BD-EA-KV-IUCN26040160",
+        "project_sleutel": "",
+        "record_id": "438701",
+        "publicatiedatum": "2026-12-16",
+        "bron": "TenderNed API"
+      }
+    ],
+    "gunning_publicatie_id": "453979"
   },
   {
     "id": "438619",
