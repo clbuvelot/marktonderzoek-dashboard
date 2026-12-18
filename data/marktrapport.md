@@ -1,5 +1,5 @@
 # Marktrapport: Kwantitatieve beleidsevaluatie Nederland
-*Gegenereerd op 17-12-2026 op basis van 942 geclassificeerde aanbestedingen*
+*Gegenereerd op 18-12-2026 op basis van 942 geclassificeerde aanbestedingen*
 
 ---
 
