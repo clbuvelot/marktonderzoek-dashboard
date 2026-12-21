@@ -1,16 +1,16 @@
 # Marktrapport: Kwantitatieve beleidsevaluatie Nederland
-*Gegenereerd op 20-12-2026 op basis van 942 geclassificeerde aanbestedingen*
+*Gegenereerd op 21-12-2026 op basis van 943 geclassificeerde aanbestedingen*
 
 ---
 
 ## 1. Omvang van de geselecteerde markt
 
-Totaal geanalyseerde aanbestedingen: **942**
+Totaal geanalyseerde aanbestedingen: **943**
 Waarvan door AI als kwantitatief ingedeeld: **286** (30%)
 
-Publicatiedatums: **2019-01-15 t/m 2026-12-15**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
-Europees: **874**; nationaal: **68**; onbekend: **0**.
-Met bekende (mede)winnaars: **544** van **942**.
+Publicatiedatums: **2019-01-15 t/m 2026-12-20**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
+Europees: **875**; nationaal: **68**; onbekend: **0**.
+Met bekende (mede)winnaars: **544** van **943**.
 
 De selectie is gebaseerd op onderzoek- en adviescodes in TenderNed. Niet alle opdrachten zijn beleidsevaluaties.
 Onderhandse opdrachten en nadere opdrachten onder raamovereenkomsten zijn niet volledig zichtbaar.
@@ -25,7 +25,7 @@ Het laatste jaar is onvolledig. Vergelijk jaartotalen daarom voorzichtig.
 - 2023: 133 opdrachten, 42.1% kwantitatief
 - 2024: 196 opdrachten, 28.1% kwantitatief
 - 2025: 154 opdrachten, 24.0% kwantitatief
-- 2026: 174 opdrachten, 18.4% kwantitatief
+- 2026: 175 opdrachten, 18.3% kwantitatief
 
 ## 2. Verdeling naar thema
 
@@ -38,14 +38,14 @@ Het laatste jaar is onvolledig. Vergelijk jaartotalen daarom voorzichtig.
 - **Onderwijs & talentontwikkeling**: 64 opdrachten (6.8%), waarvan 51.6% kwantitatief
 - **Arbeidsmarkt & sociale zekerheid**: 56 opdrachten (5.9%), waarvan 60.7% kwantitatief
 - **Veiligheid & justitie**: 44 opdrachten (4.7%), waarvan 38.6% kwantitatief
-- **Internationaal & EU-fondsen**: 23 opdrachten (2.4%), waarvan 30.4% kwantitatief
+- **Internationaal & EU-fondsen**: 24 opdrachten (2.5%), waarvan 29.2% kwantitatief
 
 ## 3. Verdeling naar methodiek
 
-- **Onduidelijk / niet gespecificeerd**: 423 (44.9%), waarvan 10 als kwantitatief ingedeeld
+- **Onduidelijk / niet gespecificeerd**: 424 (45.0%), waarvan 10 als kwantitatief ingedeeld
 - **Mixed methods**: 164 (17.4%), waarvan 82 als kwantitatief ingedeeld
 - **Doeltreffendheidsevaluatie (beschrijvend)**: 113 (12.0%), waarvan 68 als kwantitatief ingedeeld
-- **Systeemevaluatie / beleidsdoorlichting**: 90 (9.6%), waarvan 13 als kwantitatief ingedeeld
+- **Systeemevaluatie / beleidsdoorlichting**: 90 (9.5%), waarvan 13 als kwantitatief ingedeeld
 - **Statistisch / econometrisch**: 61 (6.5%), waarvan 61 als kwantitatief ingedeeld
 - **Procesevaluatie**: 32 (3.4%), waarvan 3 als kwantitatief ingedeeld
 - **MKBA**: 16 (1.7%), waarvan 16 als kwantitatief ingedeeld

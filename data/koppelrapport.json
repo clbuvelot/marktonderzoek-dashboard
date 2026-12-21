@@ -1,6 +1,6 @@
 {
-  "opdrachten": 940,
-  "bronpublicaties_onderzocht": 964,
+  "opdrachten": 943,
+  "bronpublicaties_onderzocht": 965,
   "gekoppelde_gunningspublicaties": 524,
   "opdrachten_met_bronkoppeling": 523,
   "opdrachten_met_ander_gunningskenmerk": 104,
@@ -3432,7 +3432,6 @@
           "gunning_kenmerk": "467586",
           "methoden": [
             "publicatie_id",
-            "procedure_uuid",
             "bronverwijzing",
             "tenderned_kenmerk"
           ],
@@ -4366,6 +4365,11 @@
     {
       "record_id": "348868",
       "gunning_publicatie_id": "284131",
+      "reden": "gunning_voor_uitvraag"
+    },
+    {
+      "record_id": "453627",
+      "gunning_publicatie_id": "292044",
       "reden": "gunning_voor_uitvraag"
     },
     {
@@ -5722,9 +5726,9 @@
       "Stichting Natuur Onderzoek Nederland"
     ]
   },
-  "zonder_koppeling": 438,
+  "zonder_koppeling": 439,
   "toelichting_zonder_koppeling": "Bronpublicaties kunnen buiten de dataset vallen; titels zijn geen bewijs.",
-  "gecontroleerd_op": "2026-12-07T18:36:33.289077+00:00",
+  "gecontroleerd_op": "2026-12-21T14:48:40.733054+00:00",
   "bronbestanden": [
     "tenderned-dcf16f1e52e35736.xlsx"
   ]
