@@ -1,16 +1,16 @@
 # Marktrapport: Kwantitatieve beleidsevaluatie Nederland
-*Gegenereerd op 22-12-2026 op basis van 943 geclassificeerde aanbestedingen*
+*Gegenereerd op 23-12-2026 op basis van 944 geclassificeerde aanbestedingen*
 
 ---
 
 ## 1. Omvang van de geselecteerde markt
 
-Totaal geanalyseerde aanbestedingen: **943**
-Waarvan door AI als kwantitatief ingedeeld: **286** (30%)
+Totaal geanalyseerde aanbestedingen: **944**
+Waarvan door AI als kwantitatief ingedeeld: **287** (30%)
 
-Publicatiedatums: **2019-01-15 t/m 2026-12-20**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
-Europees: **875**; nationaal: **68**; onbekend: **0**.
-Met bekende (mede)winnaars: **544** van **943**.
+Publicatiedatums: **2019-01-15 t/m 2026-12-23**. Dit is de dekking van de records, niet de datum van de laatste broncontrole.
+Europees: **876**; nationaal: **68**; onbekend: **0**.
+Met bekende (mede)winnaars: **544** van **944**.
 
 De selectie is gebaseerd op onderzoek- en adviescodes in TenderNed. Niet alle opdrachten zijn beleidsevaluaties.
 Onderhandse opdrachten en nadere opdrachten onder raamovereenkomsten zijn niet volledig zichtbaar.
@@ -25,28 +25,28 @@ Het laatste jaar is onvolledig. Vergelijk jaartotalen daarom voorzichtig.
 - 2023: 133 opdrachten, 42.1% kwantitatief
 - 2024: 196 opdrachten, 28.1% kwantitatief
 - 2025: 154 opdrachten, 24.0% kwantitatief
-- 2026: 175 opdrachten, 18.3% kwantitatief
+- 2026: 176 opdrachten, 18.8% kwantitatief
 
 ## 2. Verdeling naar thema
 
-- **Energie & klimaat**: 210 opdrachten (22.3%), waarvan 36.2% kwantitatief
+- **Energie & klimaat**: 210 opdrachten (22.2%), waarvan 36.2% kwantitatief
 - **Wonen & ruimte**: 185 opdrachten (19.6%), waarvan 17.8% kwantitatief
 - **Bestuur & uitvoering**: 100 opdrachten (10.6%), waarvan 22.0% kwantitatief
 - **Economie & innovatie**: 97 opdrachten (10.3%), waarvan 23.7% kwantitatief
 - **Overig / onduidelijk**: 89 opdrachten (9.4%), waarvan 5.6% kwantitatief
 - **Zorg & welzijn**: 70 opdrachten (7.4%), waarvan 50.0% kwantitatief
 - **Onderwijs & talentontwikkeling**: 64 opdrachten (6.8%), waarvan 51.6% kwantitatief
-- **Arbeidsmarkt & sociale zekerheid**: 56 opdrachten (5.9%), waarvan 60.7% kwantitatief
+- **Arbeidsmarkt & sociale zekerheid**: 57 opdrachten (6.0%), waarvan 61.4% kwantitatief
 - **Veiligheid & justitie**: 44 opdrachten (4.7%), waarvan 38.6% kwantitatief
 - **Internationaal & EU-fondsen**: 24 opdrachten (2.5%), waarvan 29.2% kwantitatief
 
 ## 3. Verdeling naar methodiek
 
-- **Onduidelijk / niet gespecificeerd**: 424 (45.0%), waarvan 10 als kwantitatief ingedeeld
+- **Onduidelijk / niet gespecificeerd**: 424 (44.9%), waarvan 10 als kwantitatief ingedeeld
 - **Mixed methods**: 164 (17.4%), waarvan 82 als kwantitatief ingedeeld
 - **Doeltreffendheidsevaluatie (beschrijvend)**: 113 (12.0%), waarvan 68 als kwantitatief ingedeeld
 - **Systeemevaluatie / beleidsdoorlichting**: 90 (9.5%), waarvan 13 als kwantitatief ingedeeld
-- **Statistisch / econometrisch**: 61 (6.5%), waarvan 61 als kwantitatief ingedeeld
+- **Statistisch / econometrisch**: 62 (6.6%), waarvan 62 als kwantitatief ingedeeld
 - **Procesevaluatie**: 32 (3.4%), waarvan 3 als kwantitatief ingedeeld
 - **MKBA**: 16 (1.7%), waarvan 16 als kwantitatief ingedeeld
 - **Quasi-experimenteel**: 14 (1.5%), waarvan 14 als kwantitatief ingedeeld
@@ -59,7 +59,7 @@ Het laatste jaar is onvolledig. Vergelijk jaartotalen daarom voorzichtig.
 ## 4. Top opdrachtgevers
 
 - **RVO Nederland**: 80 opdrachten, 18 kwantitatief, voornaamste thema: Economie & innovatie
-- **Ministerie van Sociale Zaken en Werkgelegenheid**: 47 opdrachten, 25 kwantitatief, voornaamste thema: Arbeidsmarkt & sociale zekerheid
+- **Ministerie van Sociale Zaken en Werkgelegenheid**: 48 opdrachten, 26 kwantitatief, voornaamste thema: Arbeidsmarkt & sociale zekerheid
 - **Rijkswaterstaat Water, Verkeer en Leefomgeving**: 46 opdrachten, 29 kwantitatief, voornaamste thema: Energie & klimaat
 - **BIJ12**: 46 opdrachten, 17 kwantitatief, voornaamste thema: Energie & klimaat
 - **NWO**: 38 opdrachten, 23 kwantitatief, voornaamste thema: Onderwijs & talentontwikkeling
